@@ -69,6 +69,10 @@ For the auxiliary hypergraph function, Lean proves the exact values below. The l
 
 Deleting one vertex gives $(n-2)g(n+1;7,4)\le(n+1)g(n;7,4)$. At ten vertices this alone allows eight triples. Every vertex would then have degree at least two, and the sum of degrees would be 24, so at least six vertices would have degree two. No triple can meet two of those vertices, since deleting both would leave at least five triples on eight vertices. The six vertices would therefore require at least twelve different triples, a contradiction. The other upper bounds follow from deletion and the seven-vertex definition.
 
+The November 20 census includes a triple family for every order from 13 through 30. Lean checks that every four triples in each family span at least eight points. The strongest saved families on 24, 25 and 29 points have 40, 42 and 54 triples, respectively. [Witness data](../../bruteforce/results/2026-11-20/triple-constructions.json) · [Orders 13–20](CensusLower.lean) · [Orders 21–30](LargerTripleBounds.lean) · [Improved bounds](CensusImprovements.lean)
+
+If a family on 21 points has 32 triples, the largest sum of the three vertex degrees on one of its triples is 14 or 15. The proof uses incidence counting and Cauchy–Schwarz. [Degree-sum proof](CensusDegreeProfile.lean)
+
 ### Counting at a single triple
 
 For every $n\ge12$, the following inequality holds even when two triples share a pair.
@@ -89,6 +93,16 @@ Suppose $k\ge3$. The union of any two sets has size at least three. If all sets 
 Including $e$ itself gives $\sum_{x\in e}d(x)\le 1+\lfloor 2n/3\rfloor$. Summing over triples counts $\sum_x d(x)^2$. For $m$ triples, Cauchy–Schwarz gives $(3m)^2\le n\sum_x d(x)^2$, yielding the stated bound.
 
 Gishboliner and Solymosi give the same leading coefficient $2/27$ for linear triple systems. Their proof also projects the neighbors of a triple onto its complement and sums vertex degrees. Their stated finite threshold is $2n^2/27+n/3$. Keeping the exact complement size $n-3$ in their linear proof gives the sharper counting step above. The argument here also handles triples sharing a pair, where a projected neighbor can be a singleton. Priority of that extension and of the exact small values remains unverified. Santos and Tyomkyn previously reported the larger normalized threshold $4/7$ for four triples. In their normalization $2/27$ corresponds to $4/9$. [Gishboliner and Solymosi, Theorem 1.1 and §3](https://arxiv.org/html/2606.25931v1) · [Santos and Tyomkyn, §4](https://arxiv.org/abs/2508.09841)
+
+## Cyclic graph constructions
+
+Lean verifies all eight saved cyclic graphs, on 42, 53, 56, 63, 74, 85, 88 and 95 vertices. The 56-vertex construction gives $M(56)\ge 728$, and the 95-vertex construction gives $M(95)\ge 1710$. The proof counts the edges, checks every four-cycle through vertex zero and uses rotation to cover every vertex. [Orbit data](../../bruteforce/results/CYC/C4/solutions.json) · [Lean proofs](CyclicOrbitCertificate.lean)
+
+## Published graph constructions
+
+The two November 20 releases contain 137 colored graphs across 83 orders. `PublishedGraphCatalog` gives a lower-bound theorem for the largest saved edge count at each order. The unrestricted 56-vertex witness has 737 edges, and the 128-vertex witness has 2,952. Each order file records the source release and the SHA-256 of its colored edges. [Catalog proofs](PublishedGraphCatalog.lean) · [Midday improvements](SavedGraphBounds.lean)
+
+The smaller certificates encode neighborhoods as bitsets. For the larger certificates, the checker groups edges by color and proves that two equally colored edges cannot lie on a common four-cycle. Both checkers prove bounds for the same extremal function. [Neighborhood checker](BitsetGraphCertificate.lean) · [Color-class checker](ColorClassGraphCertificate.lean)
 
 ## What this gives for the open question
 

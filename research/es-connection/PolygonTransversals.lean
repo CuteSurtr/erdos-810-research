@@ -1,4 +1,6 @@
 import Mathlib.Data.Finset.Card
+import Mathlib.Algebra.Order.Ring.Int
+import Mathlib.Tactic.NormNum
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import Mathlib.Tactic.Ring
 
@@ -96,5 +98,133 @@ The three offsets are the differences from y = 2x². -/
 theorem lifted_det (i j k u v w : ℤ) :
     (j-i) * ((2*k^2+w) - (2*j^2+v)) - (k-j) * ((2*j^2+v) - (2*i^2+u)) =
     (k-i) * (2*(j-i)*(k-j)-v) + (k-j)*u + (j-i)*w := by ring
+
+/-! ## Sharpness of the six exceptional indices in the raised-parabola example -/
+
+def liftOffset (i : ℤ) : ℤ := if i = 1 ∨ i = 4 then 3 else 0
+
+def liftedHeight (i : ℤ) : ℤ := 2*i^2 + liftOffset i
+
+def liftedTurn (i j k : ℤ) : ℤ :=
+  (j-i) * (liftedHeight k - liftedHeight j) - (k-j) * (liftedHeight j - liftedHeight i)
+
+def exceptionalTriple (i j k : ℤ) : Prop :=
+  (i = 0 ∧ j = 1 ∧ k = 2) ∨ (i = 3 ∧ j = 4 ∧ k = 5)
+
+private theorem offset_bounds (i : ℤ) : 0 ≤ liftOffset i ∧ liftOffset i ≤ 3 := by
+  unfold liftOffset
+  split <;> decide
+
+private theorem turn_formula (i j k : ℤ) :
+    liftedTurn i j k =
+      (k-i) * (2*((j-i)*(k-j))-liftOffset j) + (k-j)*liftOffset i + (j-i)*liftOffset k := by
+  simpa only [liftedTurn, liftedHeight, mul_assoc] using
+    lifted_det i j k (liftOffset i) (liftOffset j) (liftOffset k)
+
+private theorem turn_positive_of_gap {i j k : ℤ} (ij : i < j) (jk : j < k)
+    (gap : liftOffset j < 2*((j-i)*(k-j))) : 0 < liftedTurn i j k := by
+  rw [turn_formula]
+  have main := mul_pos (show 0 < k-i by omega)
+    (show 0 < 2*((j-i)*(k-j))-liftOffset j by omega)
+  have left := mul_nonneg (show 0 ≤ k-j by omega) (offset_bounds i).1
+  have right := mul_nonneg (show 0 ≤ j-i by omega) (offset_bounds k).1
+  omega
+
+/-- Exactly the two exceptional triples turn clockwise. Each other ordered triple
+turns strictly counterclockwise, so every finite initial segment is in general position. -/
+theorem lifted_turn_sign {i j k : ℤ} (ij : i < j) (jk : j < k) :
+    (exceptionalTriple i j k → liftedTurn i j k = -2) ∧
+    (¬ exceptionalTriple i j k → 0 < liftedTurn i j k) := by
+  constructor
+  · rintro (⟨rfl,rfl,rfl⟩ | ⟨rfl,rfl,rfl⟩) <;> norm_num [liftedTurn, liftedHeight, liftOffset]
+  · intro ordinary
+    apply turn_positive_of_gap ij jk
+    by_cases high : j = 1 ∨ j = 4
+    · have apart : 2 ≤ j-i ∨ 2 ≤ k-j := by
+        unfold exceptionalTriple at ordinary
+        omega
+      have product : 2 ≤ (j-i)*(k-j) := by
+        rcases apart with left | right
+        · calc
+            2 ≤ (j-i)*1 := by omega
+            _ ≤ _ := mul_le_mul_of_nonneg_left (by omega) (by omega)
+        · calc
+            2 ≤ 1*(k-j) := by omega
+            _ ≤ _ := mul_le_mul_of_nonneg_right (by omega) (by omega)
+      have := (offset_bounds j).2
+      omega
+    · rw [liftOffset, if_neg high]
+      have := mul_pos (show 0 < j-i by omega) (show 0 < k-j by omega)
+      omega
+
+theorem lifted_general_position {i j k : ℤ} (ij : i < j) (jk : j < k) : liftedTurn i j k ≠ 0 := by
+  by_cases ex : exceptionalTriple i j k
+  · have := (lifted_turn_sign ij jk).1 ex
+    omega
+  · have := (lifted_turn_sign ij jk).2 ex
+    omega
+
+/-- A cup in the lifted configuration is an increasing-x subset whose triples turn left. -/
+def liftedCup (S : Finset ℤ) : Prop :=
+  ∀ i ∈ S, ∀ j ∈ S, ∀ k ∈ S, i < j → j < k → 0 < liftedTurn i j k
+
+theorem liftedCup_iff (S : Finset ℤ) :
+    liftedCup S ↔ ¬ ({0,1,2} : Finset ℤ) ⊆ S ∧ ¬ ({3,4,5} : Finset ℤ) ⊆ S := by
+  constructor
+  · intro h
+    constructor
+    · intro h012
+      have pos := h 0 (h012 (by decide)) 1 (h012 (by decide)) 2 (h012 (by decide))
+        (by decide) (by decide)
+      have neg := (lifted_turn_sign (i := 0) (j := 1) (k := 2) (by decide) (by decide)).1
+        (Or.inl ⟨rfl,rfl,rfl⟩)
+      omega
+    · intro h345
+      have pos := h 3 (h345 (by decide)) 4 (h345 (by decide)) 5 (h345 (by decide))
+        (by decide) (by decide)
+      have neg := (lifted_turn_sign (i := 3) (j := 4) (k := 5) (by decide) (by decide)).1
+        (Or.inr ⟨rfl,rfl,rfl⟩)
+      omega
+  · rintro ⟨left,right⟩ i hi j hj k hk ij jk
+    apply (lifted_turn_sign ij jk).2
+    rintro (⟨rfl,rfl,rfl⟩ | ⟨rfl,rfl,rfl⟩)
+    · exact left (by simp [Finset.insert_subset_iff, hi, hj, hk])
+    · exact right (by simp [Finset.insert_subset_iff, hi, hj, hk])
+
+/-- A cup omits at least two points as soon as the ground set contains both exceptional triples. -/
+theorem two_omissions_of_liftedCup {S V : Finset ℤ} (cup : liftedCup S) (inside : S ⊆ V)
+    (first : ({0,1,2} : Finset ℤ) ⊆ V) (second : ({3,4,5} : Finset ℤ) ⊆ V) :
+    S.card + 2 ≤ V.card := by
+  obtain ⟨a,ha,outA⟩ := Finset.not_subset.mp ((liftedCup_iff S).1 cup).1
+  obtain ⟨b,hb,outB⟩ := Finset.not_subset.mp ((liftedCup_iff S).1 cup).2
+  have distinct : a ≠ b := by
+    simp only [Finset.mem_insert, Finset.mem_singleton] at ha hb
+    omega
+  have sub : ({a,b} : Finset ℤ) ⊆ V \ S := by
+    simp [Finset.insert_subset_iff, first ha, second hb, outA, outB]
+  have count := Finset.card_le_card sub
+  rw [Finset.card_sdiff_of_subset inside] at count
+  have small := Finset.card_le_card inside
+  simp [distinct] at count
+  omega
+
+/-- Every choice of one omitted index from each triple yields a largest cup. -/
+theorem largest_liftedCup {V : Finset ℤ} (first : ({0,1,2} : Finset ℤ) ⊆ V)
+    (second : ({3,4,5} : Finset ℤ) ⊆ V) {a b : ℤ}
+    (ha : a ∈ ({0,1,2} : Finset ℤ)) (hb : b ∈ ({3,4,5} : Finset ℤ)) :
+    liftedCup (V \ {a,b}) ∧ (V \ {a,b}).card + 2 = V.card ∧
+    ∀ S ⊆ V, liftedCup S → S.card ≤ (V \ {a,b}).card := by
+  have distinct : a ≠ b := by
+    simp only [Finset.mem_insert, Finset.mem_singleton] at ha hb
+    omega
+  have sub : ({a,b} : Finset ℤ) ⊆ V := by simp [Finset.insert_subset_iff, first ha, second hb]
+  have size := Finset.card_sdiff_add_card_eq_card sub
+  simp [distinct] at size
+  refine ⟨(liftedCup_iff _).2 ⟨fun bad ↦ ?_,fun bad ↦ ?_⟩, size, ?_⟩
+  · exact (Finset.mem_sdiff.mp (bad ha)).2 (by simp)
+  · exact (Finset.mem_sdiff.mp (bad hb)).2 (by simp)
+  · intro S inside cup
+    have := two_omissions_of_liftedCup cup inside first second
+    omega
 
 end PolygonTransversals

@@ -1,10 +1,30 @@
 name = "erdos810_hall"
-defaultTargets = ["HallReduction", "DiamondRecoloring", "DiamondHub", "ShadowReduction", "ShadowCount", "DiamondDecomposition", "GraphGluing", "IsolatedBlocks", "BlockGadget", "TripleTransfer", "VertexDeletion", "DiamondDegree", "NearQuadratic", "Properification", "SmallTripleNumbers", "EndpointBound", "MatrixCertificate", "Certificate28", "Certificate34", "Certificate106", "Certificate128", "BlockTransfer", "RectangleBound", "GoldenRatio", "MatchingRectangle", "PositivePolynomial", "ProfileFormula", "RectangleProfile", "RectangleSample", "ProfileSigns", "RectangleLimit", "ProfileIteration", "ProfileInterpretation", "ProfileTerminal", "ProfileGlobal", "ProfilePartition", "CertifiedDensity", "WeightedSphere", "LayerBoard", "LayerDeletion", "WeightedDensity", "ProperificationLower", "SmallGraphCertificates", "StarGraph", "WeightedStars", "StarRestriction", "RestrictionMap", "StarTradeoff", "LiftRectangles", "IntegerChart", "LiftAlternation", "ConflictPacking", "AffinePlanePacking", "OptimizedSphere", "SphereBounds", "TripleCertificate", "DiamondPacking", "CensusLower", "FullCutContraction", "ShapeSigns", "ShapeAlgebra", "ShapeCurvature", "ShapeEndpoint", "ShapeFixedPoint", "ShapeDensity", "CertifiedProfiles", "FixedPointSigns", "ShapeTerminalSigns", "IntegerTerminal", "ShapeWeight", "IteratedFormula", "IteratedSigns7", "IteratedSigns8", "ImbalanceGain", "IteratedProfiles", "IteratedTerminal", "IteratedDensity", "TripleIncidence", "IntegerBox", "DirectionalRectangle", "DirectionalDensity", "ShadowGap", "ShadowFlags", "ShadowMoments", "ShadowLocal", "ShadowRoot", "ShadowArms", "ThinRectangle", "ShadowBlocks", "ShadowScatter", "ShadowThreshold", "ShadowUpper", "ShadowCuts", "ShadowDensity", "LinearCleanup", "SevenFourDensity", "ProportionalRectangle", "WidthContraction", "ContractionDensity", "ShadowWidth", "ShadowWidthDensity", "SupportSpectrum", "CutRayleigh", "SpectralDeletion", "RectangleObstructions", "AspectRectangle", "AspectDensity", "DyadicWidth", "MaskBoard", "ShadowTriangleCap", "WeightedMatchingCut", "KernelCutTransfer", "KernelShadowModel", "PartitionGain", "RowAveraging", "RowWeakRegularity", "RowBoard", "RowClasses", "RowGainProof", "QuarterDensity", "HalfBoundedModel", "LinearPalette", "ShadowDiscrepancy"]
+defaultTargets = ["HallReduction", "DiamondRecoloring", "DiamondHub", "ShadowReduction", "ShadowCount", "DiamondDecomposition", "GraphGluing", "IsolatedBlocks", "BlockGadget", "TripleTransfer", "VertexDeletion", "DiamondDegree", "NearQuadratic", "Properification", "SmallTripleNumbers", "EndpointBound", "MatrixCertificate", "CyclicOrbitCertificate", "SavedGraphBounds", "PublishedGraphCatalog", "Certificate28", "Certificate34", "Certificate106", "Certificate128", "BlockTransfer", "RectangleBound", "GoldenRatio", "MatchingRectangle", "PositivePolynomial", "ProfileFormula", "RectangleProfile", "RectangleSample", "ProfileSigns", "RectangleLimit", "ProfileIteration", "ProfileInterpretation", "ProfileTerminal", "ProfileGlobal", "ProfilePartition", "CertifiedDensity", "WeightedSphere", "LayerBoard", "LayerDeletion", "WeightedDensity", "ProperificationLower", "SmallGraphCertificates", "StarGraph", "WeightedStars", "StarRestriction", "RestrictionMap", "StarTradeoff", "LiftRectangles", "IntegerChart", "LiftAlternation", "ConflictPacking", "AffinePlanePacking", "OptimizedSphere", "SphereBounds", "TripleCertificate", "DiamondPacking", "CensusLower", "CensusImprovements", "LargerTripleBounds", "FullCutContraction", "ShapeSigns", "ShapeAlgebra", "ShapeCurvature", "ShapeEndpoint", "ShapeFixedPoint", "ShapeDensity", "CertifiedProfiles", "FixedPointSigns", "ShapeTerminalSigns", "IntegerTerminal", "ShapeWeight", "IteratedFormula", "IteratedSigns7", "IteratedSigns8", "ImbalanceGain", "IteratedProfiles", "IteratedTerminal", "IteratedDensity", "TripleIncidence", "CensusDegreeProfile", "DegreeDefect", "LinearDegreePacking", "CensusDegreeFourteen", "SaturatedPairs", "SaturatedTripleStar", "OddStarParity", "SixteenPointProfile", "SixteenPointStar", "SixteenPointNormalization", "SixteenPointCertificate", "SixteenPointOptions", "SixteenPointSymmetry", "SixteenPointRules", "SixteenPointSoundness", "SixteenPointNumbers", "EighteenPointProfile", "EighteenPointNeighborhood", "EighteenPointBridges", "EighteenPointNeighborhoodPairs", "EighteenPointNormalForm", "EighteenPointLabels", "EighteenPointOptions", "EighteenPointCertificate", "EighteenPointUpper", "IntegerBox", "DirectionalRectangle", "DirectionalDensity", "ShadowGap", "ShadowFlags", "ShadowMoments", "ShadowLocal", "ShadowRoot", "ShadowArms", "ThinRectangle", "ShadowBlocks", "ShadowScatter", "ShadowThreshold", "ShadowUpper", "ShadowCuts", "ShadowDensity", "LinearCleanup", "SevenFourDensity", "ProportionalRectangle", "WidthContraction", "ContractionDensity", "ShadowWidth", "ShadowWidthDensity", "SupportSpectrum", "CutRayleigh", "SpectralDeletion", "RectangleObstructions", "AspectRectangle", "AspectDensity", "DyadicWidth", "MaskBoard", "ShadowTriangleCap", "WeightedMatchingCut", "KernelCutTransfer", "KernelShadowModel", "PartitionGain", "RowAveraging", "RowWeakRegularity", "RowBoard", "RowClasses", "RowGainProof", "QuarterDensity", "HalfBoundedModel", "LinearPalette", "ShadowDiscrepancy"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "v4.24.0"
+
+[[input_file]]
+name = "sixteenCNF"
+path = "sixteen/core.cnf"
+text = true
+
+[[input_file]]
+name = "sixteenLRAT"
+path = "sixteen/core.lrat"
+text = true
+
+[[input_file]]
+name = "sixteenAtoms"
+path = "sixteen/atoms.txt"
+text = true
+
+[[input_file]]
+name = "sixteenRules"
+path = "sixteen/rules.txt"
+text = true
 
 [[lean_lib]]
 name = "BruteForce"
@@ -63,6 +83,24 @@ name = "EndpointBound"
 
 [[lean_lib]]
 name = "MatrixCertificate"
+
+[[lean_lib]]
+name = "BitsetGraphCertificate"
+
+[[lean_lib]]
+name = "ColorClassGraphCertificate"
+
+[[lean_lib]]
+name = "PublishedGraphCatalog"
+moreLeanArgs = ["-j1", "-s", "65536", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "CyclicOrbitCertificate"
+moreLeanArgs = ["-j1", "-s", "65536", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "SavedGraphBounds"
+moreLeanArgs = ["-j3", "-s", "65536"]
 
 [[lean_lib]]
 name = "Certificate28"
@@ -189,6 +227,12 @@ name = "DiamondPacking"
 [[lean_lib]]
 name = "CensusLower"
 
+[[lean_lib]]
+name = "CensusImprovements"
+
+[[lean_lib]]
+name = "LargerTripleBounds"
+
 
 [[lean_lib]]
 name = "FullCutContraction"
@@ -251,6 +295,106 @@ name = "IteratedDensity"
 
 [[lean_lib]]
 name = "TripleIncidence"
+
+[[lean_lib]]
+name = "CensusDegreeProfile"
+
+[[lean_lib]]
+name = "DegreeDefect"
+
+[[lean_lib]]
+name = "LinearDegreePacking"
+
+[[lean_lib]]
+name = "CensusDegreeFourteen"
+
+[[lean_lib]]
+name = "SaturatedPairs"
+
+[[lean_lib]]
+name = "SaturatedTripleStar"
+
+[[lean_lib]]
+name = "OddStarParity"
+
+[[lean_lib]]
+name = "SixteenPointProfile"
+
+[[lean_lib]]
+name = "SixteenPointStar"
+
+[[lean_lib]]
+name = "SixteenPointNormalization"
+
+[[lean_lib]]
+name = "SixteenPointCertificate"
+needs = ["sixteenCNF", "sixteenLRAT"]
+
+[[lean_lib]]
+name = "SixteenPointOptions"
+
+[[lean_lib]]
+name = "SixteenPointSymmetry"
+
+[[lean_lib]]
+name = "SixteenPointRules"
+needs = ["sixteenAtoms", "sixteenRules"]
+
+[[lean_lib]]
+name = "SixteenPointSoundness"
+
+[[lean_lib]]
+name = "SixteenPointNumbers"
+
+[[lean_lib]]
+name = "EighteenPointProfile"
+
+[[lean_lib]]
+name = "EighteenPointNeighborhood"
+
+[[lean_lib]]
+name = "EighteenPointBridges"
+
+[[lean_lib]]
+name = "EighteenPointNeighborhoodPairs"
+
+[[lean_lib]]
+name = "EighteenPointNormalForm"
+
+[[input_file]]
+name = "eighteenOptions"
+path = "eighteen/options.txt"
+text = true
+
+[[input_file]]
+name = "eighteenCNF"
+path = "eighteen/core.cnf"
+text = true
+
+[[input_file]]
+name = "eighteenLRAT"
+path = "eighteen/core.lrat"
+text = true
+
+[[input_file]]
+name = "eighteenAnnotations"
+path = "eighteen/annotations.txt"
+text = true
+
+[[lean_lib]]
+name = "EighteenPointLabels"
+
+[[lean_lib]]
+name = "EighteenPointOptions"
+needs = ["eighteenOptions"]
+
+[[lean_lib]]
+name = "EighteenPointCertificate"
+needs = ["eighteenCNF", "eighteenLRAT"]
+
+[[lean_lib]]
+name = "EighteenPointUpper"
+needs = ["eighteenAnnotations"]
 
 [[lean_lib]]
 name = "IntegerBox"

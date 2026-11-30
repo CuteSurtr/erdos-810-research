@@ -26,13 +26,56 @@ theorem bitCount_eq (n m : ℕ) : bitCount n m=(points n m).card := by
   rw [← eq,List.toFinset_card_of_nodup nd]
   rfl
 
+private theorem bitCount_zero (m : ℕ) : bitCount 0 m = 0 := rfl
+
+private theorem bitCount_succ (n m : ℕ) :
+    bitCount (n + 1) m = (if m.testBit 0 then 1 else 0) + bitCount n (m / 2) := by
+  unfold bitCount
+  rw [List.finRange_succ]
+  simp only [List.filter_cons, List.filter_map, Function.comp_def, Fin.val_zero, Fin.val_succ,
+    Nat.testBit_succ]
+  split <;> simp_all [Nat.add_comm]
+
+private theorem bitCount_four_more (n m : ℕ) :
+    bitCount (n + 4) m = bitCount 4 m + bitCount n (m / 16) := by
+  change bitCount (n + 1 + 1 + 1 + 1) m = bitCount (0 + 1 + 1 + 1 + 1) m + _
+  simp only [bitCount_succ, Nat.div_div_eq_div_mul, Nat.reduceMul, bitCount_zero,
+    Nat.zero_add, Nat.add_assoc]
+
+/-- The hexadecimal digit in position `i` is the number of set bits in the nibble `i`. -/
+private def nibbleCount (i : ℕ) : ℕ := (0x4332322132212110 >>> (4 * i)) % 16
+
+private theorem nibbleCount_mod (m : ℕ) : nibbleCount (m % 16) = bitCount 4 m := by
+  have table : ∀ i : Fin 16, nibbleCount i.val = bitCount 4 i.val := by decide +kernel
+  have eq : points 4 (m % 2 ^ 4) = points 4 m := by
+    ext i
+    simp only [points, Finset.mem_filter, Finset.mem_univ, true_and, Nat.testBit_mod_two_pow,
+      decide_eq_true i.isLt, Bool.true_and]
+  calc
+    nibbleCount (m % 16) = bitCount 4 (m % 16) := table ⟨_, Nat.mod_lt _ (by decide)⟩
+    _ = bitCount 4 m := by simpa only [bitCount_eq] using congrArg Finset.card eq
+
+/-- Count four bits per step so the kernel can check the larger finite witnesses. -/
+private def packedCount : ℕ → ℕ → ℕ
+  | 0, m => bitCount 0 m
+  | 1, m => bitCount 1 m
+  | 2, m => bitCount 2 m
+  | 3, m => bitCount 3 m
+  | n + 4, m => nibbleCount (m % 16) + packedCount n (m / 16)
+
+private theorem packedCount_eq : ∀ n m, packedCount n m = bitCount n m
+  | 0, _ | 1, _ | 2, _ | 3, _ => rfl
+  | n + 4, m => by
+    rw [packedCount, packedCount_eq, nibbleCount_mod]
+    exact (bitCount_four_more n m).symm
+
 /-- Check all k-element subsequences. Once a partial union has eight points,
 every continuation is admissible. -/
 def check (n : ℕ) (k mask : ℕ) (rows : List ℕ) : Bool :=
   match k, rows with
-  | 0, _ => decide (8 ≤ bitCount n mask)
+  | 0, _ => decide (8 ≤ packedCount n mask)
   | _+1, [] => true
-  | k+1, x::xs => decide (8 ≤ bitCount n mask) ||
+  | k+1, x::xs => decide (8 ≤ packedCount n mask) ||
     (check n k (mask ||| x) xs && check n (k+1) mask xs)
 termination_by structural rows
 
@@ -46,15 +89,15 @@ private theorem span_monotone (n m : ℕ) (f : List ℕ) :
 theorem check_sound (n k m : ℕ) (rows f : List ℕ) (hf : f.Sublist rows)
     (size : f.length=k) (test : check n k m rows=true) : 8 ≤ (points n (f.foldl (· ||| ·) m)).card := by
   induction hf generalizing k m with
-  | slnil => subst k; simpa [check,bitCount_eq] using test
+  | slnil => subst k; simpa [check,packedCount_eq,bitCount_eq] using test
   | @cons f rows h hs ih =>
     subst k
     cases f with
-    | nil => simpa [check,bitCount_eq] using test
+    | nil => simpa [check,packedCount_eq,bitCount_eq] using test
     | cons b bs =>
       have yes : 8 ≤ bitCount n m ∨
           (check n bs.length (m ||| h) rows=true ∧ check n (bs.length+1) m rows=true) := by
-        simpa only [List.length_cons,check,Bool.or_eq_true,decide_eq_true_eq,Bool.and_eq_true] using test
+        simpa only [List.length_cons,check,packedCount_eq,Bool.or_eq_true,decide_eq_true_eq,Bool.and_eq_true] using test
       rcases yes with enough | ⟨_,rest⟩
       · rw [bitCount_eq] at enough
         exact enough.trans (Finset.card_le_card (span_monotone _ _ _))
@@ -63,7 +106,7 @@ theorem check_sound (n k m : ℕ) (rows f : List ℕ) (hf : f.Sublist rows)
     subst k
     have yes : 8 ≤ bitCount n m ∨
         (check n f.length (m ||| h) rows=true ∧ check n (f.length+1) m rows=true) := by
-      simpa only [List.length_cons,check,Bool.or_eq_true,decide_eq_true_eq,Bool.and_eq_true] using test
+      simpa only [List.length_cons,check,packedCount_eq,Bool.or_eq_true,decide_eq_true_eq,Bool.and_eq_true] using test
     rcases yes with enough | ⟨take,_⟩
     · rw [bitCount_eq] at enough
       exact enough.trans (Finset.card_le_card (span_monotone _ _ _))

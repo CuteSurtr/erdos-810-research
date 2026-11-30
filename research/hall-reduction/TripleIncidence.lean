@@ -11,7 +11,7 @@ variable {ι α : Type*} [DecidableEq ι] [DecidableEq α]
 
 /-- In a graph in which three edges always span five vertices, a pair of
 touching edges uses three vertices that no further edge can touch. -/
-private theorem pair_packing (I : Finset ι) (V : Finset α) (f : ι → Finset α)
+theorem pair_packing (I : Finset ι) (V : Finset α) (f : ι → Finset α)
     (inside : ∀ i ∈ I, f i ⊆ V) (size : ∀ i ∈ I, (f i).card = 2)
     (two : ∀ i ∈ I, ∀ j ∈ I, i ≠ j → 3 ≤ (f i ∪ f j).card)
     (three : ∀ i ∈ I, ∀ j ∈ I, ∀ k ∈ I, i ≠ j → i ≠ k → j ≠ k →
@@ -124,11 +124,37 @@ variable {n : ℕ} {H : Finset (Finset (Fin n))}
 def degree (H : Finset (Finset (Fin n))) (x : Fin n) : ℕ :=
   (H.filter (fun t ↦ x ∈ t)).card
 
-private theorem sum_degrees (S : Finset (Fin n)) :
+/-- Count the incidences of the family on a specified set of points. -/
+theorem sum_degrees (S : Finset (Fin n)) :
     ∑ x ∈ S, degree H x = ∑ t ∈ H, (S ∩ t).card := by
   have h := Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow (s := S) (t := H)
     (fun (x : Fin n) (t : Finset (Fin n)) ↦ x ∈ t)
   exact h.trans (Finset.sum_congr rfl (fun t _ ↦ congrArg Finset.card (by ext x; simp)))
+
+/-- After a fixed triple is removed, three other distinct triples must cover at least five points. -/
+theorem three_outside_points (hn : 7 ≤ n) (hf : SevenFourFree H)
+    {e a b c : Finset (Fin n)} (he : e ∈ H) (ec : e.card = 3)
+    (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H) (ae : a ≠ e) (be : b ≠ e) (ce : c ≠ e)
+    (ab : a ≠ b) (ac : a ≠ c) (bc : b ≠ c) :
+    5 ≤ ((a \ e) ∪ (b \ e) ∪ (c \ e)).card := by
+  by_contra! small
+  let U := e ∪ ((a \ e) ∪ (b \ e) ∪ (c \ e))
+  have usmall : U.card ≤ 7 := (Finset.card_union_le e ((a \ e) ∪ (b \ e) ∪ (c \ e))).trans (by omega)
+  have extend (t : Finset (Fin n)) (h : (t \ e) ⊆ (a \ e) ∪ (b \ e) ∪ (c \ e)) : t ⊆ U := by
+    intro x hx
+    by_cases hxe : x ∈ e
+    · exact Finset.mem_union_left _ hxe
+    · exact Finset.mem_union_right _ (h (Finset.mem_sdiff.mpr ⟨hx,hxe⟩))
+  have included : ({e,a,b,c} : Finset _) ⊆ H.filter (fun t ↦ t ⊆ U) := by
+    simp only [Finset.insert_subset_iff,Finset.singleton_subset_iff,Finset.mem_filter]
+    exact ⟨⟨he,Finset.subset_union_left⟩,⟨ha,extend a (Finset.subset_union_left.trans
+        Finset.subset_union_left)⟩,⟨hb,extend b (Finset.subset_union_right.trans
+        Finset.subset_union_left)⟩,⟨hc,extend c Finset.subset_union_right⟩⟩
+  have four : ({e,a,b,c} : Finset _).card = 4 := by
+    simp [ae.symm,be.symm,ce.symm,ab,ac,bc]
+  have := Finset.card_le_card included
+  have := hf.card_filter_lt_four (by omega) U usmall
+  omega
 
 /-- At a triple the sum of its three vertex degrees is at most 1 + floor(2n/3). -/
 theorem degree_sum_on_triple (hn : 12 ≤ n) (uniform : ∀ t ∈ H, t.card = 3)
@@ -157,25 +183,9 @@ theorem degree_sum_on_triple (hn : 12 ≤ n) (uniform : ∀ t ∈ H, t.card = 3)
     have := parts t ht
     omega
   have three (a) (ha : a ∈ I) (b) (hb : b ∈ I) (c) (hc : c ∈ I)
-      (ab : a ≠ b) (ac : a ≠ c) (bc : b ≠ c) : 5 ≤ (f a ∪ f b ∪ f c).card := by
-    by_contra! small
-    let U := e ∪ (f a ∪ f b ∪ f c)
-    have usmall : U.card ≤ 7 := (Finset.card_union_le e (f a ∪ f b ∪ f c)).trans (by omega)
-    have extend (t : Finset (Fin n)) (h : f t ⊆ f a ∪ f b ∪ f c) : t ⊆ U := by
-      intro x hx
-      by_cases hxe : x ∈ e
-      · exact Finset.mem_union_left _ hxe
-      · exact Finset.mem_union_right _ (h (Finset.mem_sdiff.mpr ⟨hx,hxe⟩))
-    have included : ({e,a,b,c} : Finset _) ⊆ H.filter (fun t ↦ t ⊆ U) := by
-      simp only [Finset.insert_subset_iff,Finset.singleton_subset_iff,Finset.mem_filter]
-      exact ⟨⟨he,Finset.subset_union_left⟩,⟨(mem ha).2.1,extend a (Finset.subset_union_left.trans
-          Finset.subset_union_left)⟩,⟨(mem hb).2.1,extend b (Finset.subset_union_right.trans
-          Finset.subset_union_left)⟩,⟨(mem hc).2.1,extend c Finset.subset_union_right⟩⟩
-    have four : ({e,a,b,c} : Finset _).card = 4 := by
-      simp [(mem ha).1.symm,(mem hb).1.symm,(mem hc).1.symm,ab,ac,bc]
-    have := Finset.card_le_card included
-    have := hf.card_filter_lt_four (by omega) U usmall
-    omega
+      (ab : a ≠ b) (ac : a ≠ c) (bc : b ≠ c) : 5 ≤ (f a ∪ f b ∪ f c).card :=
+    three_outside_points (by omega) hf he ec (mem ha).2.1 (mem hb).2.1 (mem hc).2.1
+      (mem ha).1 (mem hb).1 (mem hc).1 ab ac bc
   have bound := footprint_packing I V f (by omega) inside size three
   have eq : ∑ t ∈ I, (3 - (f t).card) = ∑ t ∈ H.erase e, (e ∩ t).card := by
     calc

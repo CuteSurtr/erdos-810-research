@@ -141,9 +141,11 @@ increasing-$x$ chain whose triples all turn positively.
   the cup. Gons already meeting the cup stay hit.
 * Consequently **weak $D(5,n)$ holds through $2n$ points for $n\ge9$**.
   In a set with no five-cap and no convex $n$-gon, an $(n-2)$-cup leaves
-  at most $n+2$ outside. If there is no such cup, the project's Corollary SD
-  already supplies a weak $\Delta$. The previous written A4 guarantee in
-  the November 18 record was $2n-1$.
+  at most $n+2$ outside. If every cup has at most $n-3$ points, Corollary SD
+  shows that the points which do not end a four-cap meet every convex
+  $(n-1)$-gon. Lean proves both cases for real points in general position
+  with distinct horizontal coordinates. The November 18 record gave $2n-1$.
+  [Full Lean theorem](planar/WeakDeltaTwice.lean) · [Small-cup proof](planar/PlanarSmallCups.lean)
   [Corollary SD](https://github.com/CuteSurtr/erdos-szekeres-lean/blob/0ad8f6ee17a7003671e1e79e9b2a120597179934/archive/es7-2026-10-19/results/DELTA3N20261113/attack20261115/VERIFY_P1_CUPEXT.md)
 
 **The octagon exception is real.** The 17 points in the linked file have
@@ -267,14 +269,31 @@ python3 check_obstructions.py
 python3 check_delta.py
 python3 check_pivots.py
 (cd ../hall-reduction && lake env lean -j1 -M1000 -DwarningAsError=true ../es-connection/PolygonTransversals.lean)
+python3 -B planar/check.py --es-project "$ES_PROJECT" --tool-dir "$SAT_TOOLS"
+python3 -B planar/anchor/check_anchor.py --es-project "$ES_PROJECT"
 ```
 
-Omit `--sat` to run the finite proof using only Python. Lean checks the
-general transversal deduction from the stated local deletion hypothesis,
-the six-point certificate and its soundness, the incidence double count and
-the determinant identity. The ten-point theorem uses the written reduction
-and the finite checker. The cup consequence also uses Corollary SD. Historical
-priority and refereeing remain open. The sharp ten-point statement is a
+Omit `--sat` to run the representative calculation in Python. The
+`planar/check.py` command rebuilds the sharp ten-point theorem over the real plane, the
+integer witness, the octagon test, both transversal bounds, the large-cup
+extension and weak $D(5,n)$ through $2n$ points. It uses the Lean 4.24.0 Erdős–Szekeres checkout in `ES_PROJECT`
+and the CaDiCaL and lrat-trim executables in `SAT_TOOLS`. The recorded cases
+pin the geometric inputs and all sixteen regenerated refutations. The two
+smaller orientation proofs are included. Lean reimports the final theorems
+and checks their axioms. The convex-boundary decomposition and Corollary SD
+use only the three standard logical axioms. The combined theorem also uses
+Lean's native certificate checks for the sharp obstruction. The anchor
+checker independently reconstructs the 17-point example from its integer
+coordinates, checks all 131,072 subset masks, and imports the heptagon and
+cup claims and the counts of all 1,024 extensions.
+[Anchor theorems](planar/anchor/VerifiedAnchor.lean)
+
+Update of 1 December 2026: the record `PLANARTEN20261201` of the Erdős–Szekeres repository (branch
+`mac-finish-2026-12-01`) proves the same theorems without native evaluation and without solver input,
+with the three standard axioms only. The files in `planar/` are kept as they were on 24 November.
+[Record](https://github.com/CuteSurtr/erdos-szekeres-lean/tree/mac-finish-2026-12-01/archive/es7-2026-10-19/results/PLANARTEN20261201)
+
+Historical priority and refereeing remain open. The sharp ten-point statement is a
 specialized tolerance bound for planar convex position. General tolerance
 complexes and the Erdős–Gallai numbers supply relevant prior context.
 [Lean file](PolygonTransversals.lean) · [Kim and Lew on tolerance complexes](https://link.springer.com/article/10.1007/s00493-023-00044-5)
