@@ -1,0 +1,5 @@
+d40694223b0d4919602995805201093aa61d1a5eee04f72f33e0a915d45c9816  CyclicProofSoundness.lean
+'Erdos810.CyclicArchive.all_exact_formulas_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+74a6d73871ea113b63df016bc5b4a569918d3ac412c1b886bca53352bc8561db  CyclicFrontierSoundness.lean
+'Erdos810.CyclicFrontier.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.CyclicFrontier.eliminate_closed' depends on axioms: [propext]

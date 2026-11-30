@@ -1,0 +1,18 @@
+Regeneration from the packaged files (1 December 2026 (KST))
+
+make_keydata.py:
+clauses accounted for, up to the end of each part: {'orbits': 3549, 'forbidden differences': 408954, 'counter': 409375, 'first offset': 409396, 'lex-leader': 410616}
+auxiliary triples 9030 forbidden differences 17115 four-cycle witnesses 17115
+with 0/1/2 further orbits: {2: 14280, 1: 1974, 0: 861}
+KeyData.lean: identical to the packaged file
+
+slice_base.py:
+pieces written; reassembled SHA-256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+partA.txt: identical to the packaged file
+partB.txt: identical to the packaged file
+partC.txt: identical to the packaged file
+
+cycenc 43 11 3 (compiled from the packaged source with cc -O2):
+n=43 k=11 H=21 vars=11446 clauses=410616 keys=17115 subsumed=16821 lex=21
+output: identical to the packaged base formula
+SHA-256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e

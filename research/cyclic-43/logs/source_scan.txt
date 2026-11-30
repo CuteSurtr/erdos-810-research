@@ -1,0 +1,7 @@
+command: grep -rnwE 'sorry|admit|axiom|native_decide|skipKernelTC|implemented_by|extern|unsafe|opaque|csimp|reduceBool'
+--- lean/Cyc43, lean/Cyc43.lean
+(no hit)
+--- lean/Render.lean, lean/Replay.lean (programs, not part of any theorem)
+lean/Replay.lean:12:unsafe def main (args : List String) : IO UInt32 := do
+--- lean-graph/Cyc43Graph, lean-graph/Cyc43Graph.lean
+(no hit)

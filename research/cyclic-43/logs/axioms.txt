@@ -1,0 +1,62 @@
+structure Cyc43.IsCyclicRainbow (G : SimpleGraph (ZMod 43)) (c : Sym2 (ZMod 43) → ZMod 43) : Prop
+number of parameters: 2
+fields:
+  Cyc43.IsCyclicRainbow.rot : ∀ (u v : ZMod 43), G.Adj u v → G.Adj (u + 1) (v + 1)
+  Cyc43.IsCyclicRainbow.col : ∀ (u v : ZMod 43), G.Adj u v → c s(u + 1, v + 1) = c s(u, v) + 1
+  Cyc43.IsCyclicRainbow.rainbow : ∀ (w x y z : ZMod 43),
+      G.Adj w x → G.Adj x y → G.Adj y z → G.Adj z w → w ≠ y → x ≠ z → [c s(w, x), c s(x, y), c s(y, z), c s(z, w)].Nodup
+constructor:
+  Cyc43.IsCyclicRainbow.mk {G : SimpleGraph (ZMod 43)} {c : Sym2 (ZMod 43) → ZMod 43}
+    (rot : ∀ (u v : ZMod 43), G.Adj u v → G.Adj (u + 1) (v + 1))
+    (col : ∀ (u v : ZMod 43), G.Adj u v → c s(u + 1, v + 1) = c s(u, v) + 1)
+    (rainbow :
+      ∀ (w x y z : ZMod 43),
+        G.Adj w x →
+          G.Adj x y → G.Adj y z → G.Adj z w → w ≠ y → x ≠ z → [c s(w, x), c s(x, y), c s(y, z), c s(z, w)].Nodup) :
+    IsCyclicRainbow G c
+def Cyc43.LeafVerdicts : Prop :=
+∀ cube ∈ cubes, (readDimacs (genLeafText cube)).Unsat
+cyclic_optimum : LeafVerdicts → IsGreatest {e | ∃ G c, IsCyclicRainbow G c ∧ G.edgeSet.ncard = e} 430
+@IsCyclicRainbow.edges_le : ∀ {G : SimpleGraph (ZMod 43)} {c : Sym2 (ZMod 43) → ZMod 43},
+  IsCyclicRainbow G c → LeafVerdicts → G.edgeSet.ncard ≤ 430
+structure Cyc43.Verdicts : Prop
+number of parameters: 0
+fields:
+  Cyc43.Verdicts.leaf : ∀ cube ∈ cubes, (readDimacs (leafText cube)).Unsat
+  Cyc43.Verdicts.cover : (readDimacs coverText).Unsat
+constructor:
+  Cyc43.Verdicts.mk (leaf : ∀ cube ∈ cubes, (readDimacs (leafText cube)).Unsat) (cover : (readDimacs coverText).Unsat) :
+    Verdicts
+base_unsat : Verdicts → (readDimacs baseText).Unsat
+base_unsat_of_leaves : (∀ cube ∈ cubes, (readDimacs (leafText cube)).Unsat) → (readDimacs baseText).Unsat
+cover_unsat : (readDimacs coverText).Unsat
+gen_unsat : (∀ cube ∈ cubes, (readDimacs (genLeafText cube)).Unsat) → (readDimacs genText).Unsat
+Model.gen_sat : ∀ (M : Model), Std.Sat.CNF.eval M.val gen = true
+@IsCyclicRainbow.exists_model : ∀ {G : SimpleGraph (ZMod 43)} {c : Sym2 (ZMod 43) → ZMod 43},
+  IsCyclicRainbow G c → 21 < {x | G.Adj 0 x}.card → Nonempty Model
+@unsat_of_leaves_of_cover : ∀ {α : Type u_1} (base : Std.Sat.CNF α) (cubes : List (List (Std.Sat.Literal α))),
+  (∀ c ∈ cubes, (base ++ units c).Unsat) → (base ++ blockers cubes).Unsat → base.Unsat
+'Cyc43.unsat_of_leaves_of_cover' depends on axioms: [propext, Quot.sound]
+'Cyc43.readChars_showCNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_baseText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_leafText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_coverText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.base_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.cover_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.base_unsat_of_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_genText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_genLeafText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.readDimacs_genCoverText' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.gen_cover_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.gen_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.keys_checked' depends on axioms: [propext, Quot.sound]
+'Cyc43.keys_valid' depends on axioms: [propext, Quot.sound]
+'Cyc43.Model.gen_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.IsCyclicRainbow.no_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.IsCyclicRainbow.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.exists_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.IsCyclicRainbow.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.IsCyclicRainbow.edges_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.isCyclicRainbow430' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.edges430' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc43.cyclic_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]

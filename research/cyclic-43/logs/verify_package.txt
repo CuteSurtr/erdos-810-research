@@ -1,0 +1,46 @@
+1. SHA256SUMS: 61 files as listed, no other file
+2. base formula: SHA-256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+3. table: 3705 rows, all marked CERTIFIED; the cubes cover every case
+4. stored DRAT proofs: 3705 files with the SHA-256 of the table
+0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc 7027462 bytes
+5. cover formula: cake_lpr printed s VERIFIED UNSAT
+100 of 3705 checked, 0 not certified
+200 of 3705 checked, 0 not certified
+300 of 3705 checked, 0 not certified
+400 of 3705 checked, 0 not certified
+500 of 3705 checked, 0 not certified
+600 of 3705 checked, 0 not certified
+700 of 3705 checked, 0 not certified
+800 of 3705 checked, 0 not certified
+900 of 3705 checked, 0 not certified
+1000 of 3705 checked, 0 not certified
+1100 of 3705 checked, 0 not certified
+1200 of 3705 checked, 0 not certified
+1300 of 3705 checked, 0 not certified
+1400 of 3705 checked, 0 not certified
+1500 of 3705 checked, 0 not certified
+1600 of 3705 checked, 0 not certified
+1700 of 3705 checked, 0 not certified
+1800 of 3705 checked, 0 not certified
+1900 of 3705 checked, 0 not certified
+2000 of 3705 checked, 0 not certified
+2100 of 3705 checked, 0 not certified
+2200 of 3705 checked, 0 not certified
+2300 of 3705 checked, 0 not certified
+2400 of 3705 checked, 0 not certified
+2500 of 3705 checked, 0 not certified
+2600 of 3705 checked, 0 not certified
+2700 of 3705 checked, 0 not certified
+2800 of 3705 checked, 0 not certified
+2900 of 3705 checked, 0 not certified
+3000 of 3705 checked, 0 not certified
+3100 of 3705 checked, 0 not certified
+3200 of 3705 checked, 0 not certified
+3300 of 3705 checked, 0 not certified
+3400 of 3705 checked, 0 not certified
+3500 of 3705 checked, 0 not certified
+3600 of 3705 checked, 0 not certified
+3700 of 3705 checked, 0 not certified
+finished: 3705 checked in this run, 0 not certified
+6. leaves: 3705 of 3705 accepted by cake_lpr, 3705 LRAT files with the SHA-256 of the table
+PACKAGE VERIFIED

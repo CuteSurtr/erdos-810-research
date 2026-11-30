@@ -1,0 +1,14 @@
+Cyc43.Compose: 8 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.Dimacs: 96 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.Base: 72 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.KeyData: 37 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.Generator: 49 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.GenText: 95 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.KeyCheck: 82 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.KeyMeaning: 43 constants accepted by the kernel, axioms declared in the module: []
+Cyc43.Soundness: 162 constants accepted by the kernel, axioms declared in the module: []
+total 644
+Cyc43Graph.Colouring: 101 constants accepted by the kernel, axioms declared in the module: []
+Cyc43Graph.Upper: 10 constants accepted by the kernel, axioms declared in the module: []
+Cyc43Graph.Lower: 44 constants accepted by the kernel, axioms declared in the module: []
+total 155

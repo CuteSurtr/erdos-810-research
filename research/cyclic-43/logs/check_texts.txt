@@ -1,0 +1,9 @@
+included base text   67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e True
+included cover text  0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc True
+included cube list   8b77b418ec5827f9849c25cc457cdd976b1cea16081473c184e8183246fe5dce True
+included leaf texts with the recorded SHA-256: 3705 of 3705
+generated base text   67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e True
+generated cover text  0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc True
+generated cube list   8b77b418ec5827f9849c25cc457cdd976b1cea16081473c184e8183246fe5dce True
+generated leaf texts with the recorded SHA-256: 3705 of 3705
+ALL EQUAL

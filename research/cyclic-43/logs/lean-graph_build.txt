@@ -1,0 +1,29 @@
+ℹ [3101/3114] Replayed Cyc43.Compose
+info: Cyc43/Compose.lean:71:0: 'Cyc43.unsat_of_leaves_of_cover' depends on axioms: [propext, Quot.sound]
+ℹ [3103/3114] Replayed Cyc43.Base
+info: Cyc43/Base.lean:275:0: 'Cyc43.unsat_of_leaves_of_cover' depends on axioms: [propext, Quot.sound]
+info: Cyc43/Base.lean:276:0: 'Cyc43.readDimacs_baseText' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/Base.lean:277:0: 'Cyc43.readDimacs_leafText' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/Base.lean:278:0: 'Cyc43.readDimacs_coverText' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/Base.lean:279:0: 'Cyc43.cubes_length' does not depend on any axioms
+info: Cyc43/Base.lean:280:0: 'Cyc43.base_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/Base.lean:281:0: 'Cyc43.cover_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/Base.lean:282:0: 'Cyc43.base_unsat_of_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3114] Replayed Cyc43.Soundness
+info: Cyc43/Soundness.lean:417:0: 'Cyc43.Model.gen_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3114] Replayed Cyc43.GenText
+info: Cyc43/GenText.lean:213:0: 'Cyc43.readDimacs_genText' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/GenText.lean:214:0: 'Cyc43.readDimacs_genLeafText' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/GenText.lean:215:0: 'Cyc43.gen_cover_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43/GenText.lean:216:0: 'Cyc43.gen_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3110/3114] Built Cyc43Graph.Colouring (32s)
+ℹ [3111/3114] Built Cyc43Graph.Upper (5.0s)
+info: Cyc43Graph/Upper.lean:69:0: 'Cyc43.IsCyclicRainbow.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43Graph/Upper.lean:70:0: 'Cyc43.IsCyclicRainbow.edges_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3114] Built Cyc43Graph.Lower (8.2s)
+info: Cyc43Graph/Lower.lean:177:0: 'Cyc43.isCyclicRainbow430' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43Graph/Lower.lean:178:0: 'Cyc43.edges430' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cyc43Graph/Lower.lean:179:0: 'Cyc43.cyclic_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3113/3114] Built Cyc43Graph (2.5s)
+Build completed successfully (3114 jobs).
+nice -n 5 lake build  16.60s user 20.83s system 70% cpu 52.849 total

@@ -1,0 +1,18 @@
+Tools of the runs of 1 December 2026 (KST), arm64 macOS
+
+2fee767af4478ed817f8bdf6feea5866e5e59f1f67c2a4477e98ee961612881d  cake_lpr
+e12ecc8ce8a489394a2b7411e3fa264f037e4ceb2e615bab534158e19d04ac01  cadical
+fcb4fef7d7572ee3e1e9907efc3c471919845f0718637f59cc8d556534cb3b5a  lrat-trim
+f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47  drat-trim
+b3c5aecc22d3f47f009dfbaea0f7c4429bcadaba6d918be2292f76025b4e9b2b  drat-trim (second build, from src/third-party/drat-trim.c with cc -O2; used in the second run)
+d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee  drat-trim.c
+7a23149b7068a54eedc7837e05110683dd37d1d234579ecee95f2265dbe9a8ee  cycenc.c
+
+cadical --version: 3.0.1
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0, revision f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Python 3.14.10
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+
+cake_lpr was run as: cake_lpr --CML_HEAP_SIZE=2000 --CML_STACK_SIZE=500 FORMULA.cnf PROOF.lrat
+A formula counts as CERTIFIED only when the standard output is exactly the line: s VERIFIED UNSAT

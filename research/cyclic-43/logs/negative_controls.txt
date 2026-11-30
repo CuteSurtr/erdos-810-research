@@ -1,0 +1,284 @@
+== leaf 0: undamaged proof
+   cnf  sha256 615f2aac6dc319b2a2c61cfa02b2f9fc74e225f2a2cfe91bcc9577286fe847af
+   lrat sha256 ae7db337dab37c1453e0797d3daa81519334baa4abbd0911e7e58ff992ae060c
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 0: last step (empty clause) removed
+   cnf  sha256 615f2aac6dc319b2a2c61cfa02b2f9fc74e225f2a2cfe91bcc9577286fe847af
+   lrat sha256 6de1c1a58cdbbaef406a7a940fa7493547f01b1ec7b08bc4ce316629d53545a3
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 0: first hint of the last step removed
+   cnf  sha256 615f2aac6dc319b2a2c61cfa02b2f9fc74e225f2a2cfe91bcc9577286fe847af
+   lrat sha256 b4a241081a4805723c56973102aed895733e98b65e6e6eaba7cc40126fc41bce
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 0: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 ae7db337dab37c1453e0797d3daa81519334baa4abbd0911e7e58ff992ae060c
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 0: proof used for leaf 1
+   cnf  sha256 4d640b7ed60630b21c0ad0c2414abaf6537c5836e2ac36d51e4d8ecb62b8a11d
+   lrat sha256 ae7db337dab37c1453e0797d3daa81519334baa4abbd0911e7e58ff992ae060c
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: undamaged proof
+   cnf  sha256 a3d2097a5b43603e606c01749195d4ce534b02a8e5ef921785a14de41f7fb716
+   lrat sha256 9d1e86baef36f2d5bfb6af5d7e2ef30a1395ff7be362203295551b6e047c92d4
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 6: last step (empty clause) removed
+   cnf  sha256 a3d2097a5b43603e606c01749195d4ce534b02a8e5ef921785a14de41f7fb716
+   lrat sha256 8b1c36bb4021a1b75720042e521b1f6efaae82c9e343928fb87b81406f6f9b38
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: a used step removed (id 450078)
+   cnf  sha256 a3d2097a5b43603e606c01749195d4ce534b02a8e5ef921785a14de41f7fb716
+   lrat sha256 d90db1f39894c84783d8909eb1edd0ca8de47b11e26e72676fe7e85cb9478d53
+   stdout b''
+   stderr b'c Checking failed at line: 140941. Reason: clause index unavailable: 450078\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: first hint of the last step removed
+   cnf  sha256 a3d2097a5b43603e606c01749195d4ce534b02a8e5ef921785a14de41f7fb716
+   lrat sha256 cf35db8a7441b62e4a9eb7ccf84d69e86e722c940c28b3822eca6c7c5c3eba83
+   stdout b''
+   stderr b'c Checking failed at line: 289428. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: first half of the steps only
+   cnf  sha256 a3d2097a5b43603e606c01749195d4ce534b02a8e5ef921785a14de41f7fb716
+   lrat sha256 ea49162e48937d5852760fe82ac225e8c7456ee59c88788bee9409cfe5977a69
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 9d1e86baef36f2d5bfb6af5d7e2ef30a1395ff7be362203295551b6e047c92d4
+   stdout b''
+   stderr b'c Checking failed at line: 5. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 6: proof used for leaf 7
+   cnf  sha256 68c24af4d071ef0c654061ca298c1060f1145125d879e8ac538465511a307428
+   lrat sha256 9d1e86baef36f2d5bfb6af5d7e2ef30a1395ff7be362203295551b6e047c92d4
+   stdout b''
+   stderr b'c Checking failed at line: 5. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: undamaged proof
+   cnf  sha256 39621ab1db4ace446770b5784b448b0376e15e837717120dceb82ec8aeb197a2
+   lrat sha256 f1aee02e9a5a80a0c6791d719ac04dbcca3a0098203ad93f28569944a5460a21
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 575: last step (empty clause) removed
+   cnf  sha256 39621ab1db4ace446770b5784b448b0376e15e837717120dceb82ec8aeb197a2
+   lrat sha256 1c58739dadc899bc5d9b3819e0c03575ad1e0711c997e2274d1a0319ea5ba4eb
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: a used step removed (id 411182)
+   cnf  sha256 39621ab1db4ace446770b5784b448b0376e15e837717120dceb82ec8aeb197a2
+   lrat sha256 aff7630fe8f42bbb8b5f898f2af406432ba95f7b0f258f99a08f08c825c4fc14
+   stdout b''
+   stderr b'c Checking failed at line: 13912. Reason: clause index unavailable: 411182\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: first hint of the last step removed
+   cnf  sha256 39621ab1db4ace446770b5784b448b0376e15e837717120dceb82ec8aeb197a2
+   lrat sha256 8a624439267f3b8f07a21e69471bb4371ae81bdf632055b1be7cc60f324e0390
+   stdout b''
+   stderr b'c Checking failed at line: 18958. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: first half of the steps only
+   cnf  sha256 39621ab1db4ace446770b5784b448b0376e15e837717120dceb82ec8aeb197a2
+   lrat sha256 cc8066a15f6d7f4d54f3f73b3ff6aff919eeae4fd87527dc6e4ba978acc1e275
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 f1aee02e9a5a80a0c6791d719ac04dbcca3a0098203ad93f28569944a5460a21
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 575: proof used for leaf 576
+   cnf  sha256 da7f73d9ca3f8b84d24b14f0d6429ec05b3d56853050ed90538a02aa96123789
+   lrat sha256 f1aee02e9a5a80a0c6791d719ac04dbcca3a0098203ad93f28569944a5460a21
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 1856: undamaged proof
+   cnf  sha256 7a5153066708dd66cff3838db6b631d5e3327d93bd1a3d0c796a518c0c093a80
+   lrat sha256 8ce22d2ae978861768fbd7e9919b6c84d5acfd4262e51ba394718d38d9845bad
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 1856: last step (empty clause) removed
+   cnf  sha256 7a5153066708dd66cff3838db6b631d5e3327d93bd1a3d0c796a518c0c093a80
+   lrat sha256 bee019a2c8c666dfbd549443c72fc4e87f2053f054fc35e9f5361ceb60d60598
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 1856: first hint of the last step removed
+   cnf  sha256 7a5153066708dd66cff3838db6b631d5e3327d93bd1a3d0c796a518c0c093a80
+   lrat sha256 ca06d4778f631dec3bc533d1497cf0514adc1a1f8549f08bef243df38fb49471
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: pivot must be non-zero\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 1856: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 8ce22d2ae978861768fbd7e9919b6c84d5acfd4262e51ba394718d38d9845bad
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 1856: proof not tried for leaf 1857, because it does not use the unit clause in which the two formulas differ
+== leaf 2600: undamaged proof
+   cnf  sha256 cacf2ccb12cac8834804d27df2dd687001fccf9293baa075be165c2021330b6b
+   lrat sha256 ca550af5b4ef68fcf9de8707d44efde6aa0535d18e4002790dcc5029bc97ed68
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 2600: last step (empty clause) removed
+   cnf  sha256 cacf2ccb12cac8834804d27df2dd687001fccf9293baa075be165c2021330b6b
+   lrat sha256 b97e089396d376a9a4be042700409929a24c90735cd52aad5f21f6212b32e6c9
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 2600: a used step removed (id 416789)
+   cnf  sha256 cacf2ccb12cac8834804d27df2dd687001fccf9293baa075be165c2021330b6b
+   lrat sha256 d90a1a0dd5e79049085f6e0f0bf2e31ec55bfffeef95a745ed8e6851e4701a95
+   stdout b''
+   stderr b'c Checking failed at line: 18287. Reason: clause index unavailable: 416789\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 2600: first hint of the last step removed
+   cnf  sha256 cacf2ccb12cac8834804d27df2dd687001fccf9293baa075be165c2021330b6b
+   lrat sha256 4aeba24544e72d75662c872ac80d6358f0fd6400079ff045ca68af24c9489f7c
+   stdout b''
+   stderr b'c Checking failed at line: 23853. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 2600: first half of the steps only
+   cnf  sha256 cacf2ccb12cac8834804d27df2dd687001fccf9293baa075be165c2021330b6b
+   lrat sha256 fec3624ad06759af63060c21f52bdee02cea3c402c4d52b64bde9462c4f5db35
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 2600: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 ca550af5b4ef68fcf9de8707d44efde6aa0535d18e4002790dcc5029bc97ed68
+   stdout b''
+   stderr b'c Checking failed at line: 3. Reason: clause index unavailable: 410621\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 2600: proof used for leaf 2601
+   cnf  sha256 4a3b90e36dcc740c1ffcee5286e5c4ff11d871204cd1f66ad8e7c3b5ba6f74e4
+   lrat sha256 ca550af5b4ef68fcf9de8707d44efde6aa0535d18e4002790dcc5029bc97ed68
+   stdout b''
+   stderr b'c Checking failed at line: 3. Reason: clause not empty or singleton after reduction\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 3704: undamaged proof
+   cnf  sha256 bedbb54755f005dd8e135c79273c1d309289d19f816671546765e88e86613f39
+   lrat sha256 03ad5444088b0713ba3faa41272870da0bee298ef75b645987e9afaef0199437
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== leaf 3704: last step (empty clause) removed
+   cnf  sha256 bedbb54755f005dd8e135c79273c1d309289d19f816671546765e88e86613f39
+   lrat sha256 4088a1525981e567665bdc65e17581d2cbd6d62f2ca5171c472e3baa8a573c43
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 3704: first hint of the last step removed
+   cnf  sha256 bedbb54755f005dd8e135c79273c1d309289d19f816671546765e88e86613f39
+   lrat sha256 84a8f971bc4eb59b86f5fbae509155da87b633ddf6e754f5f1d970a9b027b473
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: pivot must be non-zero\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 3704: proof used for the base formula without the cube
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 03ad5444088b0713ba3faa41272870da0bee298ef75b645987e9afaef0199437
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== leaf 3704: proof not tried for leaf 3703, because it does not use the unit clause in which the two formulas differ
+== cover: undamaged proof
+   cnf  sha256 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc
+   lrat sha256 c1e393513523d8c743b3b34bcce67e9532de58d8bc299171cfed8ae8966b603b
+   stdout b's VERIFIED UNSAT\n'
+   stderr b''
+   exit code 0 (not used)
+   ACCEPTED, as expected: True
+== cover: last step (empty clause) removed
+   cnf  sha256 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc
+   lrat sha256 f9eaee06c4e36aaa0b8bed437c6da1c07d221701f301473622bcc8ab4aad2a5d
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== cover: a used step removed (id 415480)
+   cnf  sha256 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc
+   lrat sha256 1cf2da66b1aa8353d20fd58c4221687c0b3355c82f222ac4e145c9a7ef13bbea
+   stdout b''
+   stderr b'c Checking failed at line: 4991. Reason: clause index unavailable: 415480\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== cover: first hint of the last step removed
+   cnf  sha256 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc
+   lrat sha256 383ca6c3fd4958cd6a70c0916193f545b718fbfb8ac49d8d7270128b93c2cde2
+   stdout b''
+   stderr b'c Checking failed at line: 5078. Reason: pivot must be non-zero\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== cover: first half of the steps only
+   cnf  sha256 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc
+   lrat sha256 256208edc54fb27d08962f441bdac85835f62ca39ab9e750bcd25c9233d8f274
+   stdout b''
+   stderr b'c empty clause not derived at end of proof\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+== cover: proof used for the base formula without the cubes
+   cnf  sha256 67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e
+   lrat sha256 c1e393513523d8c743b3b34bcce67e9532de58d8bc299171cfed8ae8966b603b
+   stdout b''
+   stderr b'c Checking failed at line: 1. Reason: clause index unavailable: 410617\n'
+   exit code 0 (not used)
+   NOT ACCEPTED, as expected: True
+
+7 undamaged proofs accepted, 33 damaged or misused proofs tested, unexpected outcomes: 0

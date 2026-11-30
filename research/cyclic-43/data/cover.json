@@ -1,0 +1,9 @@
+{
+ "cnf_sha256": "0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc",
+ "cnf_bytes": 7027462,
+ "lrat_sha256": "c1e393513523d8c743b3b34bcce67e9532de58d8bc299171cfed8ae8966b603b",
+ "lrat_bytes": 2979596,
+ "header": "p cnf 11446 414321",
+ "solver": "CaDiCaL 3.0.1 --lrat --binary=false, then lrat-trim -a",
+ "verdict": "CERTIFIED"
+}

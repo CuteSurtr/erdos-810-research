@@ -1,0 +1,30 @@
+Negative controls of the native leaf checks: leaf 575 with damaged derivations; Lean must refuse the theorem
+
+== good (SHA-256 of the included derivation eb30031a5ca591d91a2b6cb17c238a6ee5fc56d0e89ada16f37932ad5946398a)
+'Cyc43.Batch0575.unsat' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit code of lean: 0
+
+== noempty (SHA-256 of the included derivation 0a3e367522b381e3fd881564706eefab21c4f831d4619eef40f8d4e92fda2185)
+Cyc43Native/Batch0575.lean:11:55: error: Tactic `native_decide` evaluated that the proposition
+  ev.all accepted = true
+is false
+'Cyc43.Batch0575.unsat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit code of lean: 1
+
+== nostep (SHA-256 of the included derivation 44369889e1ec9300dd65a49bd17111a8959fec379375878a69b570312a9ebc22)
+Cyc43Native/Batch0575.lean:11:55: error: Tactic `native_decide` evaluated that the proposition
+  ev.all accepted = true
+is false
+'Cyc43.Batch0575.unsat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit code of lean: 1
+
+== sign (SHA-256 of the included derivation 0ddea377cc6061a4eea0bed61cc4d3de99e62bccabcde493cf28f99cb16d2a57)
+Cyc43Native/Batch0575.lean:11:55: error: Tactic `native_decide` evaluated that the proposition
+  ev.all accepted = true
+is false
+'Cyc43.Batch0575.unsat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit code of lean: 1

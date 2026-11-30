@@ -1,0 +1,5 @@
+name = "cyc43"
+defaultTargets = ["Cyc43"]
+
+[[lean_lib]]
+name = "Cyc43"

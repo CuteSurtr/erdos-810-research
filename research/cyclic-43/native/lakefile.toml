@@ -1,0 +1,10 @@
+name = "cyc43native"
+defaultTargets = ["Cyc43Native"]
+
+[[require]]
+name = "cyc43"
+path = "../lean"
+
+[[lean_lib]]
+name = "Cyc43Native"
+roots = ["Cyc43Native.Check"]
