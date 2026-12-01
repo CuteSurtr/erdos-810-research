@@ -1,0 +1,45 @@
+leaves with a record: 404, lines: 404
+
+archive: sample of the first 300 ranks (of 18075 leaves); run: 300; not run: 0
+  verdicts: {'CERTIFIED': 300}
+  storage: {'archive-xz': 220, 'archive-gz': 46, 'kept-gz': 34}
+  LRAT digests that could be compared with a recorded digest: 0 equal: 0
+  steps with RAT: 0  core lemmas: 20613875  LRAT bytes: 12983665104
+  processor time per leaf: mean 11.47 (standard error 0.97), median 6.47, largest 166.54, total 3441 s
+  drat-trim: mean 9.58 (standard error 0.88), median 4.98, largest 147.46, total 2873 s
+  cake_lpr: mean 1.75 (standard error 0.08), median 1.35, largest 17.49, total 526 s
+  wall time per leaf (shared machine): mean 12.20 (standard error 1.02), median 6.94, largest 170.64, total 3661 s
+  whole class by extrapolation: 57.6 h of processor time (two standard errors: 9.7 h)
+  whole class by the recorded sizes (18075 leaves, 26663 MB packed): 53.0 h of processor time (0.97 s + 6.50 s per packed MB)
+  LRAT per leaf: mean 43.3 MB, largest 606.2 MB
+
+streamed: sample of the first 30 ranks (of 668 leaves); run: 30; not run: 0
+  verdicts: {'CERTIFIED': 30}
+  storage: {'streamed-xz': 23, 'streamed-gz': 7}
+  LRAT digests that could be compared with a recorded digest: 30 equal: 30
+  steps with RAT: 0  core lemmas: 2356388  LRAT bytes: 1465210389
+  processor time per leaf: mean 14.15 (standard error 3.16), median 6.47, largest 66.15, total 425 s
+  drat-trim: mean 11.84 (standard error 2.85), median 4.95, largest 59.54, total 355 s
+  cake_lpr: mean 2.04 (standard error 0.27), median 1.37, largest 5.83, total 61 s
+  wall time per leaf (shared machine): mean 16.12 (standard error 3.60), median 6.88, largest 74.08, total 484 s
+  whole class by extrapolation: 2.6 h of processor time (two standard errors: 1.2 h)
+  whole class by the recorded sizes (667 leaves, 1304 MB packed): 2.5 h of processor time (1.49 s + 6.18 s per packed MB)
+  LRAT per leaf: mean 48.8 MB, largest 184.3 MB
+
+extra: sample of the first 17 ranks (of 17 leaves); run: 17; not run: 0
+  verdicts: {'CERTIFIED': 17}
+  storage: {'extra-zst-lrat': 9, 'extra-zst-drat': 8}
+  LRAT digests that could be compared with a recorded digest: 17 equal: 17
+  steps with RAT: 0  core lemmas: 1640319  LRAT bytes: 2113558760
+  processor time per leaf: mean 25.14 (standard error 9.43), median 1.80, largest 119.18, total 427 s
+  drat-trim: mean 43.72 (standard error 15.51), median 39.78, largest 108.94, total 350 s
+  cake_lpr: mean 4.24 (standard error 1.10), median 1.68, largest 15.60, total 72 s
+  wall time per leaf (shared machine): mean 28.51 (standard error 10.61), median 2.25, largest 124.03, total 485 s
+  whole class by extrapolation: 0.1 h of processor time (two standard errors: 0.1 h)
+  whole class by the recorded sizes (17 leaves, 374 MB packed): 0.1 h of processor time (22.12 s + 0.14 s per packed MB)
+  LRAT per leaf: mean 124.3 MB, largest 469.2 MB
+
+further leaves (not part of the random sample): 57
+  verdicts: {('archive', 'CERTIFIED'): 2, ('streamed', 'CERTIFIED'): 55}
+  LRAT digests that could be compared with a recorded digest: 55 equal: 55
+  processor time: 1328 s, LRAT bytes: 5359994714

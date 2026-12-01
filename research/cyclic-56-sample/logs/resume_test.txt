@@ -1,0 +1,17 @@
+second start of the command of job A:
+to do: 0 skipped (already CERTIFIED): 150
+finished this run: {}
+
+first start (ranks 0, 2, 4 of the archive class), killed with signal 9 in the middle of the third leaf; lines in the output file: 2
+files in the work folder at that moment: cake.err cake.out drat-trim.err drat-trim.out leaf.cnf leaf.drat leaf.lrat 
+to do: 3 skipped (already CERTIFIED): 0
+1 of 3 {'CERTIFIED': 1} archive 0 CERTIFIED  wall 1.458 cpu 1.42
+2 of 3 {'CERTIFIED': 2} archive 2 CERTIFIED  wall 1.51 cpu 1.44
+second start of the same command:
+to do: 1 skipped (already CERTIFIED): 2
+1 of 1 {'CERTIFIED': 1} archive 4 CERTIFIED  wall 8.682 cpu 8.56
+finished this run: {'CERTIFIED': 1}
+lines in the output file: 3
+rank 0 CERTIFIED lrat ebeb2a7507eac37530af0b246d3ce4287542e115d02878ae50ccbb510a6479ac
+rank 2 CERTIFIED lrat c4ba6b76defae0726a6ee5f6c84821067028fa6e234ea7997b9618d91855892e
+rank 4 CERTIFIED lrat b8d1f90c1e41a3694c268bf64e4b6874fb207772a8ef359207062250f46f75fa

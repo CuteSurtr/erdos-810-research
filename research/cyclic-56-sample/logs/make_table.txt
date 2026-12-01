@@ -1,0 +1,10 @@
+all digests regenerated: 19045 cubes, 18760 closed, 285 open; {'archive': 18075, 'streamed': 668, 'extra': 17} {'archive-xz': 12884, 'archive-gz': 2747, 'kept-gz': 2444, 'streamed-xz': 508, 'streamed-gz': 159, 'no-stored-proof': 1, 'extra-zst-lrat': 9, 'extra-zst-drat': 8}
+seed of the order: cyc56sample-20261201
+152bebc57967a9ca63a38becdf13acfd92f19bfb4293d7f737bd02557e3c60da PUSH2/N56/logs/leaves_n56.jsonl
+147abeef17cf6af276bc11d7ddfdf9df38ac81e8176a3be049faa1ae82d38905 RESUME_20261106/logs/n56-new.jsonl
+3e6ee71708b9dc71e0591b28ca629001e9c17bafb578813fb1d1a319e6e4acf7 MAC_20261106/compute-20261107T0505KST/cyclic/logs/prior-run-normalized.jsonl
+204b9ad734b41a7ab8544aa2e7e361a8cf86f284c9dc90fa496f19e2814b3f94 MAC_20261106/compute-20261107T0505KST/cyclic/logs/new-leaves.jsonl
+d3c3db0eb663aa46959d25204da666d1bfe88c8fa4c9d22b6281ae37fbd5ae52 LINUX_20261108/cyclic/logs/new-leaves.jsonl
+rows of the public logs: 18743 {'cake_lpr a36874a (streamed binary LRAT)': 117, 'drat-trim native': 18626}
+243d8a5384c993d7769529b6d41056fd51d0443f922d1e6d99b9d632bc1f0e49 leaves.tsv
+d1a290826c80155041fb6a1337e385afa3a8e3abcc6ac41c78b8f1eb36cabb35 cubes.tsv

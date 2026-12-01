@@ -1,0 +1,3 @@
+One leaf (archive rank 0) with far too little memory: the pipeline must say UNKNOWN, not REJECTED.
+heap 120 MB, stack 40 MB: verdict UNKNOWN (memory or signal, exit 1); stdout of cake_lpr '', stderr 'CakeML heap space exhausted.\n'
+heap 400 MB, stack 1 MB: verdict UNKNOWN (memory or signal, exit 2); stdout of cake_lpr '', stderr 'CakeML stack space exhausted.\n'

@@ -1,0 +1,84 @@
+{
+ "cubes": 19045,
+ "closed": 18760,
+ "open": 285,
+ "trie": {
+  "leaves": 19045,
+  "inner_nodes": 792,
+  "orbits_with_offset_splits": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "complete": true
+ },
+ "cubes_satisfied_by_orbits_1_to_4_present_and_all_else_false": 0,
+ "guard_positions_from_0": [
+  0,
+  221,
+  442,
+  663,
+  884,
+  1105,
+  1326,
+  1547,
+  1768,
+  1989,
+  2210,
+  2431,
+  2652,
+  2873,
+  3094,
+  3315,
+  3536,
+  3757,
+  3978,
+  4199,
+  4420,
+  4641,
+  4862,
+  5083,
+  5304,
+  5525,
+  5746
+ ],
+ "small": {
+  "cnf_sha256": "d8de9883bf26fe48a56634f72d19a9092051a75e21eed85f5aaa02152856cde6",
+  "cnf_bytes": 811235,
+  "lrat_sha256": "bece0add5c74874a974445a295cb56ff027db9ee98434d247842f5ce374ba86c",
+  "lrat_bytes": 2183032,
+  "cake_stdout": "s VERIFIED UNSAT\n",
+  "cake_stderr": "",
+  "cake_cpu": 0.1,
+  "cake_mb": 194,
+  "verdict": "CERTIFIED",
+  "formula_equals_record": true,
+  "proof_equals_record": true
+ },
+ "full_solver": {
+  "exit": 20,
+  "stdout": "s UNSATISFIABLE\n",
+  "cpu": 0.354,
+  "mb": 228
+ },
+ "full_trimmer": {
+  "exit": 20,
+  "cpu": 0.068,
+  "mb": 44,
+  "raw_bytes": 7809291
+ },
+ "full": {
+  "cnf_sha256": "ed35021651e5760800171cf4a0fecf39de9fce7fe78982c186e52dcdcb01342e",
+  "cnf_bytes": 21645104,
+  "lrat_sha256": "a4f3cce19e7130dd529e7621edcb72d22fb48cea929722f37fecf484017221d0",
+  "lrat_bytes": 9697385,
+  "cake_stdout": "s VERIFIED UNSAT\n",
+  "cake_stderr": "",
+  "cake_cpu": 0.987,
+  "cake_mb": 581,
+  "verdict": "CERTIFIED"
+ }
+}

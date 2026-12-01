@@ -1,0 +1,11 @@
+checksums of 46 files: ok
+n=56 k=14 H=27 vars=23272 clauses=1144581 keys=36414 subsumed=35448 lex=12
+base formula written again with the encoder: equal
+cubes: 19045 {'closed': 18760, 'open': 285} split tree (leaves, inner nodes, orbits): (19045, 792, [2, 3, 4, 5, 6, 7])
+results: 347 {('streamed', 'CERTIFIED'): 30, ('archive', 'CERTIFIED'): 300, ('extra', 'CERTIFIED'): 17}
+cover small 's VERIFIED UNSAT\n' CERTIFIED
+cover full 's VERIFIED UNSAT\n' CERTIFIED
+packed proofs: 347 of 347 results
+25 of 35 {'CERTIFIED': 25} same LRAT digest: 25 idx 12904 CERTIFIED 
+leaves checked again: 35 {'CERTIFIED': 35} same LRAT digest as recorded: 35 seconds: 376
+exit 0

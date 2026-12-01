@@ -1,0 +1,10 @@
+tools used (SHA-256 of the executables)
+2fee767af4478ed817f8bdf6feea5866e5e59f1f67c2a4477e98ee961612881d  cake_lpr
+e12ecc8ce8a489394a2b7411e3fa264f037e4ceb2e615bab534158e19d04ac01  cadical
+fcb4fef7d7572ee3e1e9907efc3c471919845f0718637f59cc8d556534cb3b5a  lrat-trim
+f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47  drat-trim
+d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee  drat-trim.c
+cadical 3.0.1
+drat-trim-fresh (compiled on 1 December 2026 from drat-trim.c with cc -O2): 8498f423b22aa168ca822f59160e23b51950648e16c09a80d37a080a5b882b69
+cycenc.c (public encoder): 866a463c7f84472a3faa80672d49d91e095b7809a96f9edc26ba9c0d42b0ffb0
+Python 3.14.10
