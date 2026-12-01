@@ -1,0 +1,10 @@
+Weil bound and the fourth-moment bound hold for all odd primes up to 101 (numerically)
+block moments, counts, pair-count identity and the spectral inequality agree in 62 random cases
+condition-B palette (p, D, d, m, R, T): (5, 2, 4, 10, 10, 24)
+condition-B palette (p, D, d, m, R, T): (5, 3, 4, 11, 9, 26)
+condition-B palette (p, D, d, m, R, T): (7, 2, 6, 21, 21, 67)
+condition-B palette (p, D, d, m, R, T): (7, 3, 6, 22, 20, 64)
+condition-B palette (p, D, d, m, R, T): (11, 2, 10, 49, 61, 226)
+condition-B palette (p, D, d, m, R, T): (11, 3, 10, 48, 62, 216)
+condition-B palette (p, D, d, m, R, T): (13, 2, 12, 63, 93, 345)
+condition-B palette (p, D, d, m, R, T): (13, 3, 12, 65, 91, 332)

@@ -1,0 +1,198 @@
+polynomial_affine_supports : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  WeilKloosterman p →
+    ∀ (β : Polynomial (ZMod p)),
+      2 ≤ β.natDegree →
+        ∀ (A : Finset (ZMod p)ˣ) (X : Finset (ZMod p)) (dom : (ZMod p)ˣ → Finset (ZMod p)),
+          (∀ a ∈ A, dom a ⊆ X) →
+            (∀ a ∈ A,
+                ∀ c ∈ A,
+                  ∀ x ∈ dom a, x ∈ dom c → ↑a * x + Polynomial.eval (↑a) β = ↑c * x + Polynomial.eval (↑c) β → a = c) →
+              (∀ a₁ ∈ A,
+                  ∀ a₂ ∈ A,
+                    ∀ a₃ ∈ A,
+                      ∀ a₄ ∈ A,
+                        ∀ (x z y w : ZMod p),
+                          x ≠ z →
+                            y ≠ w →
+                              x ∈ dom a₁ →
+                                ↑a₁ * x + Polynomial.eval (↑a₁) β = y →
+                                  z ∈ dom a₂ →
+                                    ↑a₂ * z + Polynomial.eval (↑a₂) β = y →
+                                      z ∈ dom a₃ →
+                                        ↑a₃ * z + Polynomial.eval (↑a₃) β = w →
+                                          x ∈ dom a₄ →
+                                            ↑a₄ * x + Polynomial.eval (↑a₄) β = w →
+                                              a₁ ≠ a₂ ∧ a₁ ≠ a₃ ∧ a₁ ≠ a₄ ∧ a₂ ≠ a₃ ∧ a₂ ≠ a₄ ∧ a₃ ≠ a₄) →
+                ↑(∑ a ∈ A, (dom a).card) ≤
+                  (1 + (2 * ↑β.natDegree + 1) ^ (1 / 4)) * ↑p ^ (19 / 10) +
+                    √2 * ↑p * √(∑ a ∈ A, (↑X.card - ↑(dom a).card))
+polynomial_affine_supports_unconditional : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (β : Polynomial (ZMod p)),
+  2 ≤ β.natDegree →
+    ∀ (A : Finset (ZMod p)ˣ) (X : Finset (ZMod p)) (dom : (ZMod p)ˣ → Finset (ZMod p)),
+      (∀ a ∈ A, dom a ⊆ X) →
+        (∀ a ∈ A,
+            ∀ c ∈ A,
+              ∀ x ∈ dom a, x ∈ dom c → ↑a * x + Polynomial.eval (↑a) β = ↑c * x + Polynomial.eval (↑c) β → a = c) →
+          (∀ a₁ ∈ A,
+              ∀ a₂ ∈ A,
+                ∀ a₃ ∈ A,
+                  ∀ a₄ ∈ A,
+                    ∀ (x z y w : ZMod p),
+                      x ≠ z →
+                        y ≠ w →
+                          x ∈ dom a₁ →
+                            ↑a₁ * x + Polynomial.eval (↑a₁) β = y →
+                              z ∈ dom a₂ →
+                                ↑a₂ * z + Polynomial.eval (↑a₂) β = y →
+                                  z ∈ dom a₃ →
+                                    ↑a₃ * z + Polynomial.eval (↑a₃) β = w →
+                                      x ∈ dom a₄ →
+                                        ↑a₄ * x + Polynomial.eval (↑a₄) β = w →
+                                          a₁ ≠ a₂ ∧ a₁ ≠ a₃ ∧ a₁ ≠ a₄ ∧ a₂ ≠ a₃ ∧ a₂ ≠ a₄ ∧ a₃ ≠ a₄) →
+            ↑(∑ a ∈ A, (dom a).card) ≤
+              (1 + (2 * ↑β.natDegree + (6 * ↑β.natDegree) ^ (1 / 4)) ^ (1 / 4)) * ↑p ^ (40 / 21) +
+                √2 * ↑p * √(∑ a ∈ A, (↑X.card - ↑(dom a).card))
+edges_le_of_weil : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+  WeilKloosterman p →
+    ∀ (β : Polynomial (ZMod p)),
+      2 ≤ β.natDegree →
+        ∀ (P : Palette (ZMod p)),
+          (∀ a ∈ P.A, P.b a = Polynomial.eval (↑a) β) →
+            ∀ (X : Finset (ZMod p)),
+              (∀ a ∈ P.A, P.dom a ⊆ X) → P.CondB → ↑P.m ≤ polyConst β.natDegree * ↑p ^ (19 / 10) + √2 * ↑p * √(P.R X)
+exists_const_of_weil : ∀ (D : ℕ),
+  2 ≤ D →
+    ∃ C,
+      ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+        WeilKloosterman p →
+          ∀ (β : Polynomial (ZMod p)),
+            β.natDegree = D →
+              ∀ (P : Palette (ZMod p)),
+                (∀ a ∈ P.A, P.b a = Polynomial.eval (↑a) β) →
+                  ∀ (X : Finset (ZMod p)),
+                    (∀ a ∈ P.A, P.dom a ⊆ X) → P.CondB → ↑P.m ≤ C * ↑p ^ (19 / 10) + √2 * ↑p * √(P.R X)
+def PolySupp.WeilKloosterman : (p : ℕ) → [Fact (Nat.Prime p)] → Prop :=
+fun p [Fact (Nat.Prime p)] => ∀ (α γ : ZMod p), α ≠ 0 → γ ≠ 0 → ‖∑ r, ZMod.stdAddChar (α * ↑r + γ * ↑r⁻¹)‖ ≤ 2 * √↑p
+def PolySupp.AffineEnergyBound : ℝ → Prop :=
+fun C₀ =>
+  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (A : Finset (ZMod p)ˣ) (b : (ZMod p)ˣ → ZMod p) (L : ℕ),
+    (∀ (u v : ZMod p), {a ∈ A | b a = u * ↑a + v}.card ≤ L) →
+      ↑(quotEnergy A b).card ≤ C₀ * (↑A.card ^ (5 / 2) + ↑L * ↑A.card ^ 2)
+def PolySupp.GroupTableTheorem : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∃ n₀,
+      ∀ (G : Type) [inst : CommGroup G] [inst_1 : Fintype G] [DecidableEq G],
+        n₀ ≤ Fintype.card G →
+          ∀ (S : Finset (G × G)),
+            δ * ↑(Fintype.card G) ^ 2 ≤ ↑S.card →
+              ∃ x x' y y', x ≠ x' ∧ y ≠ y' ∧ (x, y) ∈ S ∧ (x, y') ∈ S ∧ (x', y) ∈ S ∧ (x', y') ∈ S ∧ x * y = x' * y'
+@common_support_of_affineEnergy : ∀ {C₀ : ℝ},
+  0 ≤ C₀ →
+    AffineEnergyBound C₀ →
+      ∀ {ε : ℝ},
+        0 < ε →
+          ∃ p₀,
+            ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+              p₀ ≤ p →
+                ∀ (P : Palette (ZMod p)) (X : Finset (ZMod p)), (∀ a ∈ P.A, P.dom a = X) → P.CondB → ↑P.m ≤ ε * ↑p ^ 2
+@near_common_support : ∀ {C₀ : ℝ},
+  0 ≤ C₀ →
+    AffineEnergyBound C₀ →
+      GroupTableTheorem →
+        ∀ {ε : ℝ},
+          0 < ε →
+            ∃ η,
+              0 < η ∧
+                ∃ p₀,
+                  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+                    p₀ ≤ p →
+                      ∀ (P : Palette (ZMod p)) (X : Finset (ZMod p)),
+                        (∀ a ∈ P.A, P.dom a ⊆ X) → P.CondB → P.R X ≤ η * ↑p ^ 2 → ↑P.m ≤ ε * ↑p ^ 2
+@common_support_rate : ∀ {C₀ : ℝ},
+  0 ≤ C₀ →
+    AffineEnergyBound C₀ →
+      ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+        WeilKloosterman p →
+          ∀ (P : Palette (ZMod p)) (X : Finset (ZMod p)),
+            (∀ a ∈ P.A, P.dom a = X) →
+              P.CondB → ↑P.m ≤ 128 * (C₀ + 1) * ↑p ^ 2 * (↑p ^ (-1 / 11) + (↑(rothNumberNat (p - 1)) / ↑p) ^ (1 / 6))
+def PolySupp.Palette.CondB.{u_1} : {F : Type u_1} → [inst : Field F] → Palette F → Prop :=
+fun {F} [Field F] P => ∃ C, (∀ (a : Fˣ) (x y : F), P.Edge a x y → C s(Sum.inl x, Sum.inr y) = a) ∧ PropertyB P.graph C
+structure PolySupp.PropertyB.{u_1, u_2} {V : Type u_1} {K : Type u_2} (G : SimpleGraph V) (C : Sym2 V → K) : Prop
+number of parameters: 4
+fields:
+  PolySupp.PropertyB.proper : ∀ (u v w : V), G.Adj u v → G.Adj u w → C s(u, v) = C s(u, w) → v = w
+  PolySupp.PropertyB.rainbow : ∀ (v : Fin 4 → V),
+      Function.Injective v → (∀ (i : Fin 4), G.Adj (v i) (v (i + 1))) → Function.Injective fun i => C s(v i, v (i + 1))
+constructor:
+  PolySupp.PropertyB.mk.{u_1, u_2} {V : Type u_1} {K : Type u_2} {G : SimpleGraph V} {C : Sym2 V → K}
+    (proper : ∀ (u v w : V), G.Adj u v → G.Adj u w → C s(u, v) = C s(u, w) → v = w)
+    (rainbow :
+      ∀ (v : Fin 4 → V),
+        Function.Injective v →
+          (∀ (i : Fin 4), G.Adj (v i) (v (i + 1))) → Function.Injective fun i => C s(v i, v (i + 1))) :
+    PropertyB G C
+'PolySupp.Palette.T_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.Palette.T_eq_of_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.Palette.card_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.Palette.tau_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.Palette.condB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.Palette.ncard_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.quartic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.ft_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.ft_plancherel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.spectral_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.block_moment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.block_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.axis_moment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.axis_moment_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_on_line_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_excSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_excSet_le_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_affSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_quotEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_quotEnergy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.kl_pow_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.final_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.dense_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.master_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.master_inequality_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_of_kloosterman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.exists_const_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_common_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_dense_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_small_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.kloostermanBound_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.card_prod_fiber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.sum_pow_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.sum_kl_pow_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.block_moment_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.final_numeric_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.dense_numeric_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.master_inequality_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_elem_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_le_dense_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.polynomial_affine_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.polynomial_affine_supports_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.ncard_edges_le_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.ncard_edges_le_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.exists_const_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.edges_small_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.master_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.master_bound_of_weil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.weilKloosterman_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.condB_of_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.exceptional_iff_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.mulRothNumber_univ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.pencil_le_mulRothNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.pencil_le_rothNumberNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.common_support_of_affineEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.no_table_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.small_of_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.near_common_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.rate_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolySupp.common_support_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

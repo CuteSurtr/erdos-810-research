@@ -1,0 +1,38 @@
+PolySupp.Core: 62 declarations accepted by the kernel
+exit 0
+PolySupp.Graph: 9 declarations accepted by the kernel
+exit 0
+PolySupp.Fourier: 13 declarations accepted by the kernel
+exit 0
+PolySupp.Blocks: 13 declarations accepted by the kernel
+exit 0
+PolySupp.Moments: 29 declarations accepted by the kernel
+exit 0
+PolySupp.Counting: 25 declarations accepted by the kernel
+exit 0
+PolySupp.Collinear: 8 declarations accepted by the kernel
+exit 0
+PolySupp.Energy: 13 declarations accepted by the kernel
+exit 0
+PolySupp.Kloosterman: 12 declarations accepted by the kernel
+exit 0
+PolySupp.Numeric: 13 declarations accepted by the kernel
+exit 0
+PolySupp.NumericElem: 11 declarations accepted by the kernel
+exit 0
+PolySupp.Main: 23 declarations accepted by the kernel
+exit 0
+PolySupp.Elementary: 32 declarations accepted by the kernel
+exit 0
+PolySupp.Statement: 10 declarations accepted by the kernel
+exit 0
+PolySupp.Sanity: 4 declarations accepted by the kernel
+exit 0
+PolySupp.CommonSupport: 3 declarations accepted by the kernel
+exit 0
+PolySupp.CommonQualitative: 9 declarations accepted by the kernel
+exit 0
+PolySupp.NearCommon: 10 declarations accepted by the kernel
+exit 0
+PolySupp.CommonRate: 12 declarations accepted by the kernel
+exit 0
