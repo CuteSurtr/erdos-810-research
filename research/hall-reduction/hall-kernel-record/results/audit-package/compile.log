@@ -1,0 +1,44 @@
+compiled ActiveSpokes 
+compiled CertifiedProfiles 
+compiled ShapeDensity 
+compiled IteratedSigns7 
+compiled IteratedSigns8 
+compiled IteratedProfiles 
+compiled DirectionalDensity 
+compiled AspectDensity 
+compiled BouquetPacking 
+compiled CertifiedDensity 
+compiled ColorMatrixProduct 
+compiled ContractionDensity 
+compiled CrossedRectangles 
+compiled CrownColorBudget 
+compiled EdgeInsertion 
+compiled SupportRank 
+compiled FoolingSetRank 
+compiled FoolingSetSpecialization 
+compiled FoolingSetDefects 
+compiled IntervalWindows 
+compiled IncidenceClones 
+compiled IteratedDensity 
+compiled MatchingDartsRank 
+compiled MatchingHubs 
+compiled MultipartiteSquares 
+compiled NeighborhoodVCOne 
+compiled OvernightWitnesses 
+compiled PairEnergyBounds 
+compiled RandomCollisionCounts 
+compiled ReciprocalRank 
+compiled SharedEdgeBlock 
+compiled RectangularBlock 
+compiled RepeatedCycleStars 
+compiled SignRankCharts 
+compiled SparseHoleColors 
+compiled SumColorSquares 
+Lean 4.24.0
+257 modules, 17906 theorems: 17863 standard, 43 native, 0 other
+axioms met: Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,Quot.sound,propext
+axioms declared in these modules: none
+716 sets recomputed with CollectAxioms, all equal
+compiled files: 217 from the last build, 36 compiled here, 4 from the earlier build (equal sources)
+modules without a compiled file: 0
+

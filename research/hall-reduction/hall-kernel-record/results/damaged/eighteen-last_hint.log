@@ -1,0 +1,5 @@
+Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_93' has type
+  true = true
+but it is expected to have type
+  Lrat.steps EighteenCore.db EighteenCore.hints 227 30208 = true
+Damaged.lean:4:7: error(lean.unknownIdentifier): Unknown identifier `EighteenCore.unsat`

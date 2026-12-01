@@ -1,0 +1,26 @@
+Erdos810.LowMemory.check21: 30 pieces (Erdos810.LowMemory.rows21)
+Erdos810.LowMemory.check22: 34 pieces (Erdos810.LowMemory.rows22)
+Erdos810.LowMemory.check23: 37 pieces (Erdos810.LowMemory.rows23)
+Erdos810.LowMemory.check24: 39 pieces (Erdos810.LowMemory.rows24)
+Erdos810.LowMemory.check25: 41 pieces (Erdos810.LowMemory.rows25)
+Erdos810.LowMemory.check26: 44 pieces (Erdos810.LowMemory.rows26)
+Erdos810.LowMemory.check27: 47 pieces (Erdos810.LowMemory.rows27)
+Erdos810.LowMemory.check28: 50 pieces (Erdos810.LowMemory.rows28)
+Erdos810.LowMemory.check29: 53 pieces (Erdos810.LowMemory.rows29)
+Erdos810.LowMemory.check30: 56 pieces (Erdos810.LowMemory.rows30)
+Erdos810.LowMemory.check24_40: 40 pieces (Erdos810.LowMemory.rows24_40)
+Erdos810.LowMemory.check25_42: 42 pieces (Erdos810.LowMemory.rows25_42)
+Erdos810.LowMemory.check29_54: 54 pieces (Erdos810.LowMemory.rows29_54)
+'Erdos810.LowMemory.triple_lower_bound_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_24_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_25_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.LowMemory.triple_lower_bound_29_54' depends on axioms: [propext, Classical.choice, Quot.sound]

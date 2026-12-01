@@ -587,3 +587,8 @@ name = "ActiveSpokes"
 
 [[lean_lib]]
 name = "MatchingHubs"
+
+[[lean_lib]]
+name = "HallKernel"
+needs = ["sixteenCNF", "sixteenLRAT", "sixteenAtoms", "sixteenRules", "eighteenOptions", "eighteenCNF", "eighteenLRAT", "eighteenAnnotations"]
+moreLeanArgs = ["-j1", "-s", "65536", "-DElab.async=false"]

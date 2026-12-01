@@ -94,6 +94,18 @@ Including $e$ itself gives $\sum_{x\in e}d(x)\le 1+\lfloor 2n/3\rfloor$. Summing
 
 Gishboliner and Solymosi give the same leading coefficient $2/27$ for linear triple systems. Their proof also projects the neighbors of a triple onto its complement and sums vertex degrees. Their stated finite threshold is $2n^2/27+n/3$. Keeping the exact complement size $n-3$ in their linear proof gives the sharper counting step above. The argument here also handles triples sharing a pair, where a projected neighbor can be a singleton. Priority of that extension and of the exact small values remains unverified. Santos and Tyomkyn previously reported the larger normalized threshold $4/7$ for four triples. In their normalization $2/27$ corresponds to $4/9$. [Gishboliner and Solymosi, Theorem 1.1 and §3](https://arxiv.org/html/2606.25931v1) · [Santos and Tyomkyn, §4](https://arxiv.org/abs/2508.09841)
 
+### Sixteen to eighteen points with standard axioms
+
+*1 December 2026 (KST). No person has reviewed this part.* The library `HallKernel` proves the following results with the standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
+
+- $g(16;7,4)=18$ and $g(17;7,4)=21$.
+- $23\le g(18;7,4)\le24$.
+- Any family of 32 triples on 21 points in which every seven points contain at most three triples is linear (`linear_21_of_32`). This statement is conditional. No such family is known here (Lean has $g(21;7,4)\ge30$), and whether one exists stays open.
+
+The two DIMACS files behind these bounds are certified by cake_lpr, and the corresponding Lean formulas are refuted inside the kernel; that the formulas are the files is a program check. The older modules `SixteenPoint*` and `EighteenPoint*` prove these results with native evaluation, and they are kept unchanged. The theorems there about 25 triples on 18 points belong to the proof of the upper bound, by which no such family exists. The library is not a default target; `lake build HallKernel` takes about ten minutes on one core and up to 7 GB if its imports have to be compiled too. [Library](HallKernel.lean) · [Theorems](HallKernel/Unconditional.lean) · [Record with counts, checks and open points](hall-kernel-record/README.txt)
+
+*Build notes of 1 December 2026 (KST).* All modules of the package were built again from these sources with Lean 4.24.0 on one machine, except `LargerTripleBounds`, which was stopped at 26 GB of memory after seven minutes; its thirteen statements are proved again in small kernel pieces in `hall-kernel-record/extra`. `Certificate128` (53 minutes, 13 GB), `ProfileSigns` (5 minutes, 17 GB) and `CensusImprovements` (3 minutes, 25 GB) were built one at a time; their compiled files are byte-identical to the older ones of 20 and 24 November 2026.
+
 ## Cyclic graph constructions
 
 Lean verifies all eight saved cyclic graphs, on 42, 53, 56, 63, 74, 85, 88 and 95 vertices. The 56-vertex construction gives $M(56)\ge 728$, and the 95-vertex construction gives $M(95)\ge 1710$. The proof counts the edges, checks every four-cycle through vertex zero and uses rotation to cover every vertex. [Orbit data](../../bruteforce/results/CYC/C4/solutions.json) · [Lean proofs](CyclicOrbitCertificate.lean)

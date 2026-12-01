@@ -1,0 +1,46 @@
+HallKernel.sevenFourNumber_sixteen : sevenFourNumber 16 = 18
+'Erdos810.HallKernel.sevenFourNumber_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_seventeen : sevenFourNumber 17 = 21
+'Erdos810.HallKernel.sevenFourNumber_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@HallKernel.linear_21_of_32 : ∀ {H : Finset (Finset (Fin 21))},
+  SevenFourFree H → (∀ t ∈ H, t.card = 3) → H.card = 32 → ∀ t ∈ H, IsLinearMember H t
+'Erdos810.HallKernel.linear_21_of_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_eighteen_range : 23 ≤ sevenFourNumber 18 ∧ sevenFourNumber 18 ≤ 25
+'Erdos810.HallKernel.sevenFourNumber_eighteen_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_eighteen_upper : sevenFourNumber 18 ≤ 24
+'Erdos810.HallKernel.sevenFourNumber_eighteen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_eighteen_interval : 23 ≤ sevenFourNumber 18 ∧ sevenFourNumber 18 ≤ 24
+'Erdos810.HallKernel.sevenFourNumber_eighteen_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.degree_sequence_18_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.high_triple_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.unique_star_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.star_bridge_meets_at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.high_edge_path_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.high_root_paths_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.five_oriented_neighborhood_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.high_root_paths_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.exists_eighteen_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.no_sixteen_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.no_eighteen_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.sixteen_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.eighteen_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_sixteen_of : HallKernel.SixteenCore.Refuted → sevenFourNumber 16 = 18
+'Erdos810.HallKernel.sevenFourNumber_sixteen_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_seventeen_of : HallKernel.SixteenCore.Refuted → sevenFourNumber 17 = 21
+'Erdos810.HallKernel.sevenFourNumber_seventeen_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.linear_21_of_32_of : HallKernel.SixteenCore.Refuted →
+  ∀ {H : Finset (Finset (Fin 21))}, SevenFourFree H → (∀ t ∈ H, t.card = 3) → H.card = 32 → ∀ t ∈ H, IsLinearMember H t
+'Erdos810.HallKernel.linear_21_of_32_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+HallKernel.sevenFourNumber_eighteen_upper_of : HallKernel.SixteenCore.Refuted →
+  HallKernel.EighteenCore.Refuted → sevenFourNumber 18 ≤ 24
+'Erdos810.HallKernel.sevenFourNumber_eighteen_upper_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Sixteen.checked_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Sixteen.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Sixteen.checked_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Sixteen.maximal_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Sixteen.rules_checked' depends on axioms: [propext, Quot.sound]
+'Erdos810.HallKernel.Sixteen.no_sixteen_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Eighteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Eighteen.rules_checked' depends on axioms: [propext, Quot.sound]
+'Erdos810.HallKernel.Eighteen.no_eighteen_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.HallKernel.Lrat.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+Damaged.lean:3:0: error: no empty clause
+Damaged.lean:4:7: error(lean.unknownIdentifier): Unknown identifier `SixteenCore.unsat`

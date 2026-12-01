@@ -1,0 +1,11 @@
+Lean 4.24.0
+20 modules, 873 theorem entries (153 public, 57 private, 663 generated): 873 standard, 0 native, 0 other
+axioms met: Classical.choice,Quot.sound,propext
+axioms declared in these modules: none
+873 sets recomputed with CollectAxioms, all equal
+theorem entries of other kind: 0
+source files without a compiled file: 0
+compiled files without a source file: 0 (0 theorem entries)
+compiled files with a source file: 20 (873 theorem entries)
+compiled files that do not belong to the current sources: 0
+the audit is complete

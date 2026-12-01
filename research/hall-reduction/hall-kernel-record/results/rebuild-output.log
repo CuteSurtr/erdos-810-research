@@ -1,0 +1,82 @@
+lake build HallKernel.SixteenReplay: Build completed successfully (13 jobs).
+lake build HallKernel.EighteenReplay: Build completed successfully (13 jobs).
+lake build HallKernel: Build completed successfully (3196 jobs).
+Lean 4.24.0
+20 modules, 873 theorem entries (153 public, 57 private, 663 generated): 873 standard, 0 native, 0 other
+axioms met: Classical.choice,Quot.sound,propext
+axioms declared in these modules: none
+873 sets recomputed with CollectAxioms, all equal
+theorem entries of other kind: 0
+source files without a compiled file: 0
+compiled files without a source file: 0 (0 theorem entries)
+compiled files with a source file: 20 (873 theorem entries)
+compiled files that do not belong to the current sources: 0
+the audit is complete
+sixteen: 21430 clauses, 4036 variables occur, largest index 6343; the string literal has 348645 bytes; both formulas are equal lists
+eighteen: 14653 clauses, 222 variables occur, largest index 222; the string literal has 598940 bytes; both formulas are equal lists
+def Erdos810.HallKernel.SixteenCore.Refuted : Prop :=
+SixteenCore.formula.Unsat
+def Erdos810.HallKernel.SixteenCore.formula : CNF Nat :=
+Lrat.formula SixteenCore.packed 21430
+def Erdos810.HallKernel.EighteenCore.Refuted : Prop :=
+EighteenCore.formula.Unsat
+def Erdos810.HallKernel.EighteenCore.formula : CNF Nat :=
+Lrat.formula EighteenCore.packed 14653
+def Erdos810.HallKernel.Lrat.formula : Lrat.Tree → Nat → CNF Nat :=
+fun packed n => List.map (fun i => Lrat.unpack 256 (packed.find i)) (List.range n)
+core	source	sha256
+sixteen	file core.cnf	456ce5f87c70128f2513e4430b16b03529624ea2ef49cdf6a30e7ea50e421b07
+sixteen	literal	456ce5f87c70128f2513e4430b16b03529624ea2ef49cdf6a30e7ea50e421b07
+sixteen	parsed	456ce5f87c70128f2513e4430b16b03529624ea2ef49cdf6a30e7ea50e421b07
+sixteen	kernel	456ce5f87c70128f2513e4430b16b03529624ea2ef49cdf6a30e7ea50e421b07
+eighteen	file core.cnf	ce73683f3415a7e24a9be023fd3293bf9acbebe626f09f5b1b9d166b44200124
+eighteen	literal	ce73683f3415a7e24a9be023fd3293bf9acbebe626f09f5b1b9d166b44200124
+eighteen	parsed	ce73683f3415a7e24a9be023fd3293bf9acbebe626f09f5b1b9d166b44200124
+eighteen	kernel	ce73683f3415a7e24a9be023fd3293bf9acbebe626f09f5b1b9d166b44200124
+all formulas equal the files
+name	verdict	note
+sixteen	CERTIFIED	the core formula and its LRAT proof
+sixteen-no_empty	REJECTED	negative control: the empty clause step is removed
+sixteen-last_hint	REJECTED	negative control: the last hint of the empty clause step is removed
+sixteen-wrong_hint	REJECTED	negative control: first hint of clause 27141 replaced by 48, a live clause that is not unit
+sixteen-lost_literal	REJECTED	negative control: literal 20 removed from clause 27141
+sixteen-lost_clause	REJECTED	negative control: clause 2 of the formula replaced by a unit clause on a new variable
+eighteen	CERTIFIED	the core formula and its LRAT proof
+eighteen-no_empty	REJECTED	negative control: the empty clause step is removed
+eighteen-last_hint	REJECTED	negative control: the last hint of the empty clause step is removed
+eighteen-wrong_hint	REJECTED	negative control: first hint of clause 22545 replaced by 195, a live clause that is not unit
+eighteen-lost_literal	REJECTED	negative control: literal 56 removed from clause 22545
+eighteen-lost_clause	REJECTED	negative control: clause 11842 of the formula replaced by a unit clause on a new variable
+all verdicts as expected
+control	verdict	first error	seconds
+sixteen-no_empty	REJECTED	Damaged.lean:3:0: error: no empty clause	7
+sixteen-last_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_267' has type	247
+sixteen-wrong_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_153' has type	157
+sixteen-lost_literal	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_153' has type	144
+sixteen-lost_clause	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.agree_0' has type	17
+eighteen-no_empty	REJECTED	Damaged.lean:3:0: error: no empty clause	4
+eighteen-last_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_93' has type	80
+eighteen-wrong_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_36' has type	35
+eighteen-lost_literal	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_36' has type	36
+eighteen-lost_clause	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.agree_11' has type	9
+every damaged certificate was rejected
+HallKernel.Bits: 40 constants accepted by the kernel (1 s)
+HallKernel.Lrat: 94 constants accepted by the kernel (0 s)
+HallKernel.LratLoad: 32 constants accepted by the kernel (1 s)
+HallKernel.Chunks: 10 constants accepted by the kernel (1 s)
+HallKernel.SixteenCore: 3 constants accepted by the kernel (1 s)
+HallKernel.SixteenOptions: 42 constants accepted by the kernel (13 s)
+HallKernel.SixteenSymmetry: 47 constants accepted by the kernel (4 s)
+HallKernel.SixteenRules: 79 constants accepted by the kernel (2 s)
+HallKernel.SixteenSoundness: 66 constants accepted by the kernel (16 s)
+HallKernel.EighteenCore: 3 constants accepted by the kernel (1 s)
+HallKernel.EighteenStructure: 49 constants accepted by the kernel (2 s)
+HallKernel.EighteenOptions: 37 constants accepted by the kernel (13 s)
+HallKernel.EighteenSoundness: 66 constants accepted by the kernel (15 s)
+HallKernel.Numbers: 9 constants accepted by the kernel (1 s)
+HallKernel.SixteenReplay: 297 constants accepted by the kernel (240 s)
+HallKernel.EighteenReplay: 116 constants accepted by the kernel (66 s)
+HallKernel.Unconditional: 17 constants accepted by the kernel (1 s)
+HallKernel.Controls: 45 constants accepted by the kernel (1 s)
+HallKernel.Compare: 1 constants accepted by the kernel (1 s)
+all steps finished

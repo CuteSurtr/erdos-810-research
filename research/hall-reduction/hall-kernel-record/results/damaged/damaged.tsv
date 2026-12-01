@@ -1,0 +1,11 @@
+control	verdict	first error	seconds
+sixteen-no_empty	REJECTED	Damaged.lean:3:0: error: no empty clause	7
+sixteen-last_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_267' has type	247
+sixteen-wrong_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_153' has type	157
+sixteen-lost_literal	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.chunk_153' has type	144
+sixteen-lost_clause	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.SixteenCore.agree_0' has type	17
+eighteen-no_empty	REJECTED	Damaged.lean:3:0: error: no empty clause	4
+eighteen-last_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_93' has type	80
+eighteen-wrong_hint	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_36' has type	35
+eighteen-lost_literal	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.chunk_36' has type	36
+eighteen-lost_clause	REJECTED	Damaged.lean:3:0: error: (kernel) declaration type mismatch, 'Erdos810.HallKernel.EighteenCore.agree_11' has type	9

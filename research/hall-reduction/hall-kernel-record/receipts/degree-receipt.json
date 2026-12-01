@@ -1,0 +1,625 @@
+{
+ "verified": "1 December 2026 09:27 (KST)",
+ "lean": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+ "audit_sha256": "23c60b10b06295f6db922c8d0d8719ad024a6ec28f14c66f3176d723a24a3277",
+ "modules": {
+  "TripleIncidence": {
+   "source_sha256": "85bd59e2f1d70a002fe8aea2adfb5d8701a1b2e9f38e239d152e0c68faf093ca",
+   "theorems": {
+    "Erdos810.TripleIncidence.degree_sum_on_triple": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.pair_packing": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sevenFourNumber_fifteen": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sevenFourNumber_fourteen": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sevenFourNumber_incidence_bound": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sevenFourNumber_thirteen": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_degrees": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.three_outside_points": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {
+    "private:Erdos810.TripleIncidence.footprint_packing": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "private:Erdos810.TripleIncidence.squared_degrees": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "generated_theorems": 32,
+   "all_standard": true
+  },
+  "DegreeDefect": {
+   "source_sha256": "14140658ac7b46d3c803fae15263dfb17ee9fdf8cb89ad3147e522eba22a51d3",
+   "theorems": {
+    "Erdos810.TripleIncidence.degreeDefect_add": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.degree_square_lower": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.mem_degreeClass": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sevenFourNumber_integer_incidence": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_degreeDefect": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_degree_classes": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_degrees_eq_three_mul": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_four_degree_classes": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_squared_degrees_le_of_cap": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 6,
+   "all_standard": true
+  },
+  "LinearDegreePacking": {
+   "source_sha256": "eb0f23a4e190dd768825300b8fc0f5c12e7e8bc607389b42d8e7008125c28bdb",
+   "theorems": {
+    "Erdos810.IsolatedBlock.support_degree_sum": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.disjoint_star_arms": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.disjoint_star_arms_of_members": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.star_degree_packing": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.star_degree_packing_of_disjoint": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.linear_member_of_degree_supports": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.linear_of_degree_supports": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.linear_of_minimum_degree": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 3,
+   "all_standard": true
+  },
+  "CensusDegreeProfile": {
+   "source_sha256": "7b24f7cd4413d73983f97e6457203af04b932c6aec47b50307a6ef02fb29762e",
+   "theorems": {
+    "Erdos810.TripleIncidence.max_degree_sum_21_32": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.sum_incidence_weights": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 1,
+   "all_standard": true
+  },
+  "CensusDegreeFourteen": {
+   "source_sha256": "68894a43fee125c18b1d6d471e5eaff4cc7bdf6cba0780cbd84d3056c80c25e9",
+   "theorems": {
+    "Erdos810.TripleIncidence.degree_defect_21_32_fourteen": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.degree_sequence_21_32_fourteen": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {
+    "private:Erdos810.TripleIncidence.low_incidence": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "generated_theorems": 30,
+   "all_standard": true
+  },
+  "SaturatedPairs": {
+   "source_sha256": "6ecd4f82c955ab36106b97a1fd30433fcfce33f2af47ad476870772ac7d3eb9e",
+   "theorems": {
+    "Erdos810.TripleIncidence.saturated_pair_extension": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 4,
+   "all_standard": true
+  },
+  "SaturatedTripleStar": {
+   "source_sha256": "3eaae35aa61afe8e5487184bb7f086b5bb486df2a95349ce9abea0599e9bf778",
+   "theorems": {
+    "Erdos810.TripleIncidence.degree_sum_eq_touching": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.mem_touchingTriples": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.saturated_star_neighborhood": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 7,
+   "all_standard": true
+  },
+  "OddStarParity": {
+   "source_sha256": "4fb84021faddcc721f4964d776dda0411195900d885953759adbb992b6dc3f72",
+   "theorems": {
+    "Erdos810.TripleIncidence.degree_le_six_21_of_min_four": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.even_degree_of_saturated_star": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.TripleIncidence.no_odd_degree_at_threshold": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {},
+   "generated_theorems": 16,
+   "all_standard": true
+  },
+  "DiamondPacking": {
+   "source_sha256": "c10144d26416fc6df2fd89ca57b730b672b00118b4b21dddd6de70db8b3fde6b",
+   "theorems": {
+    "Erdos810.IsolatedBlock.packing_bound": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.OrdinaryDiamond.packing_bound": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.OrdinaryDiamond.support_incidence_bound": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.linear_of_above_packing_threshold": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "Erdos810.same_order_of_above_packing_threshold": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "private_theorems": {
+    "private:Erdos810.OrdinaryDiamond.crossing_capacity": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "private:Erdos810.OrdinaryDiamond.outside_disjoint": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "private:Erdos810.OrdinaryDiamond.outside_pair": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    },
+    "private:Erdos810.OrdinaryDiamond.side_touches": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "kind": "standard"
+    }
+   },
+   "generated_theorems": 10,
+   "all_standard": true
+  }
+ },
+ "compiled_in_this_run": {
+  "BruteForce": {
+   "source": "../local-progress/BruteForce.lean",
+   "source_sha256": "aa3ef0db275ec10a1ac1640c17bad35d19ed8e79111a7f23ee31641815323de3",
+   "compiled_sha256": "05e1854e5f963b82995a61129656d99685c89e948711392233c63b958aa0413e",
+   "messages": []
+  },
+  "HubGraph": {
+   "source": "HubGraph.lean",
+   "source_sha256": "cd9771f2fc19ee000d0f2b19b18bcc64500d51b9ba7bd9a35258697600411e1c",
+   "compiled_sha256": "d8036c209db550300a5263453aeec054023bb8708b290a45433cbcafca785146",
+   "messages": []
+  },
+  "GraphGluing": {
+   "source": "GraphGluing.lean",
+   "source_sha256": "af2868c6f3a145f6a32edebbe6a845157cf816fc0264f87e53c5ddf539639131",
+   "compiled_sha256": "5af2e7bd77212d17333a94a54ae4864938a140496bcfb316a2baef1ea4413375",
+   "messages": []
+  },
+  "BlockGadget": {
+   "source": "BlockGadget.lean",
+   "source_sha256": "2b164bdcd78597158a4225ceabe277a4fbf890836aa7b475b33fd17d408f0553",
+   "compiled_sha256": "f29cd4539aa87de18e230b334764801aadd2c4aaa2ef29eb40e84c79db381c88",
+   "messages": []
+  },
+  "HallReduction": {
+   "source": "HallReduction.lean",
+   "source_sha256": "451bcd529cb940d5e0de0e39c8805308c2c628aa9820119e843f80734258cbed",
+   "compiled_sha256": "1a0d8460b800de677d6c5a1cf5a35523d92f85322feb1ae9739273ea9c499381",
+   "messages": []
+  },
+  "DiamondRecoloring": {
+   "source": "DiamondRecoloring.lean",
+   "source_sha256": "a8542ac5438fcd89d10e8b25582b1b2596234fa0e809fbaa814d620d1a0e7fa2",
+   "compiled_sha256": "e0bdf2d99ace95da578fc08f59bfde265de67b055fffafe9f7aa13aab3f97918",
+   "messages": []
+  },
+  "DiamondHub": {
+   "source": "DiamondHub.lean",
+   "source_sha256": "e47f3133e4480d46e99bd557a45e6060a1f4fdfcffe302b94280aa34686eb854",
+   "compiled_sha256": "aea5ae5b29ec157dad7fc1c34b29fd53dfb205866b69f770be087e3375234fda",
+   "messages": []
+  },
+  "DiamondDegree": {
+   "source": "DiamondDegree.lean",
+   "source_sha256": "797367105b94285444efa9de05b020dcd76b23ab51a6bdf4333b15b10779c3e7",
+   "compiled_sha256": "71b79191cd83a37edf555baedd7de1472e174c62ae0701345afd4b088a0edfd9",
+   "messages": []
+  },
+  "ShadowReduction": {
+   "source": "ShadowReduction.lean",
+   "source_sha256": "65303a37846baa203d02a42058686d4f6c563d193de983280b07dedf1f3c3cac",
+   "compiled_sha256": "37fe3cb0fd5f5603695d747ba168d19a7cac3fcace830b83943d5f79f0ba2b9a",
+   "messages": []
+  },
+  "ShadowCount": {
+   "source": "ShadowCount.lean",
+   "source_sha256": "7d727004eaa14c700294a78d5525c02372e58881ac771235eb9a7118743f9794",
+   "compiled_sha256": "efb0401914b0a9ff84f5dde938bd8133d438fcc9e4b7b87c0c3d84e289da5c30",
+   "messages": []
+  },
+  "DiamondDecomposition": {
+   "source": "DiamondDecomposition.lean",
+   "source_sha256": "e394fed139c7aa69e05935d656b58d9852e5518865fe29102170412e7872d280",
+   "compiled_sha256": "8f4a999ae65f0dc5fc2226b824698cbb15499badfb93da9e477cfed3b52a5ae7",
+   "messages": []
+  },
+  "IsolatedBlocks": {
+   "source": "IsolatedBlocks.lean",
+   "source_sha256": "758cc6ecc1f52c874d4622043a148ccbf7b31d1fc6c46f12ce51262bc1cdafe2",
+   "compiled_sha256": "6100696913caad5b21b15b8a80df92d9da75cc597653e308f97d773023e0f9db",
+   "messages": []
+  },
+  "TripleTransfer": {
+   "source": "TripleTransfer.lean",
+   "source_sha256": "744f6f3647f32c565269ca3f2df51083669e68e76122c754ba5ac30923e67890",
+   "compiled_sha256": "58104d48bc0660b520e13fbea09b0fb7d369184c31d7a9b7195ef235a51bb342",
+   "messages": []
+  },
+  "SmallTripleNumbers": {
+   "source": "SmallTripleNumbers.lean",
+   "source_sha256": "6d9362487d449f4c2cb03d967bfafa8c6c64a93bde9c23573114b2649616a552",
+   "compiled_sha256": "4f58355c25349429d81577bf91d473c89f956c2abf1102a1d0ab9109ee54998e",
+   "messages": []
+  },
+  "TripleCertificate": {
+   "source": "TripleCertificate.lean",
+   "source_sha256": "c343118372a64774c372994d75b216c9dac94e93af7ae69b0265533605871f23",
+   "compiled_sha256": "69e0698aff799a1a40b446fe74834b8f47e8ba9326dc734637ab37c4f9613d97",
+   "messages": []
+  },
+  "CensusLower": {
+   "source": "CensusLower.lean",
+   "source_sha256": "30ebe6d3a70f29d74189a018f85b9fe0f6a2ed60c95368995690f0b285439c2a",
+   "compiled_sha256": "5797cb208078765e86c192ecfe75272b011cef0c4881c4944fb105536ab9d456",
+   "messages": []
+  },
+  "TripleIncidence": {
+   "source": "TripleIncidence.lean",
+   "source_sha256": "85bd59e2f1d70a002fe8aea2adfb5d8701a1b2e9f38e239d152e0c68faf093ca",
+   "compiled_sha256": "75d311a94c4379e720a3fc5ab23792bf520d7bcdf3635f26c046b5626801092d",
+   "messages": []
+  },
+  "CensusDegreeProfile": {
+   "source": "CensusDegreeProfile.lean",
+   "source_sha256": "7b24f7cd4413d73983f97e6457203af04b932c6aec47b50307a6ef02fb29762e",
+   "compiled_sha256": "465b1140feaf173ccdc86179f04c8778b09d3f80285f8d3ae1a4754a9d067ed5",
+   "messages": []
+  },
+  "DegreeDefect": {
+   "source": "DegreeDefect.lean",
+   "source_sha256": "14140658ac7b46d3c803fae15263dfb17ee9fdf8cb89ad3147e522eba22a51d3",
+   "compiled_sha256": "6e251e068faabf05bde36ed749314a28153d7655ed62faf456b08f3fd35ae2b9",
+   "messages": []
+  },
+  "DiamondPacking": {
+   "source": "DiamondPacking.lean",
+   "source_sha256": "c10144d26416fc6df2fd89ca57b730b672b00118b4b21dddd6de70db8b3fde6b",
+   "compiled_sha256": "9d93064194e05ec70689a28362ef1af97f92d1b94ef50b7dd1add3e9f5ccb7e6",
+   "messages": []
+  },
+  "LinearDegreePacking": {
+   "source": "LinearDegreePacking.lean",
+   "source_sha256": "eb0f23a4e190dd768825300b8fc0f5c12e7e8bc607389b42d8e7008125c28bdb",
+   "compiled_sha256": "4b78887621e84ed0f6922b07ea0c54d64ba9e8389fa90d6b40437f7a5e9413a8",
+   "messages": []
+  },
+  "CensusDegreeFourteen": {
+   "source": "CensusDegreeFourteen.lean",
+   "source_sha256": "68894a43fee125c18b1d6d471e5eaff4cc7bdf6cba0780cbd84d3056c80c25e9",
+   "compiled_sha256": "8b4a669b155f739ddbe6ae97b587b670b38bebefd00589eb6fb1d5e16b543bad",
+   "messages": []
+  },
+  "SaturatedPairs": {
+   "source": "SaturatedPairs.lean",
+   "source_sha256": "6ecd4f82c955ab36106b97a1fd30433fcfce33f2af47ad476870772ac7d3eb9e",
+   "compiled_sha256": "324bdd665e3fa12fe49a63693c766adef1b3f000545a39e6144664f38ecf09c2",
+   "messages": []
+  },
+  "SaturatedTripleStar": {
+   "source": "SaturatedTripleStar.lean",
+   "source_sha256": "3eaae35aa61afe8e5487184bb7f086b5bb486df2a95349ce9abea0599e9bf778",
+   "compiled_sha256": "14a54ba3f51c6acc28b1d8af197f16c32ba3808a6f85a56ee02ec78d2bc1b564",
+   "messages": []
+  },
+  "OddStarParity": {
+   "source": "OddStarParity.lean",
+   "source_sha256": "4fb84021faddcc721f4964d776dda0411195900d885953759adbb992b6dc3f72",
+   "compiled_sha256": "e79e9d13c598c1665291621c667c103e3fb1b89f738694669d01604d0e52ac42",
+   "messages": []
+  }
+ },
+ "audit_output": [
+  "Lean 4.24.0",
+  "9 modules, 157 theorem entries (41 public, 7 private, 109 generated): 157 standard, 0 native, 0 other",
+  "axioms met: Classical.choice,Quot.sound,propext",
+  "axioms declared in these modules: none",
+  "157 sets recomputed with CollectAxioms, all equal"
+ ]
+}

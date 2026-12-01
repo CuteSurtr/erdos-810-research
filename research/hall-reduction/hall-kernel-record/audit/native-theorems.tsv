@@ -1,0 +1,44 @@
+module	native theorem	origin	theorem with standard axioms	relation
+EighteenPointBridges	Erdos810.TripleIncidence.star_bridge_meets_at_most_two	source	Erdos810.HallKernel.star_bridge_meets_at_most_two	same statement
+EighteenPointBridges	Erdos810.TripleIncidence.unique_star_bridge	source	Erdos810.HallKernel.unique_star_bridge	same statement
+EighteenPointCertificate	Erdos810.EighteenCertificate.unsat	source	Erdos810.HallKernel.eighteen_refuted	reformulated: the statement is about the formula that the kernel can read; the two formulas are equal lists (program check)
+EighteenPointCertificate	Erdos810.EighteenCertificate.unsat._proof_1_3	auto	-	part of native_decide
+EighteenPointLabels	Erdos810.TripleIncidence.exists_eighteen_normal	source	Erdos810.HallKernel.exists_eighteen_normal	same statement
+EighteenPointLabels	private:Erdos810.TripleIncidence.ordered_root	private	private:Erdos810.HallKernel.Eighteen.ordered_root	private helper, corresponding helper
+EighteenPointNeighborhood	Erdos810.TripleIncidence.high_triple_neighborhood	source	Erdos810.HallKernel.high_triple_neighborhood	same statement
+EighteenPointNeighborhoodPairs	Erdos810.TripleIncidence.high_edge_path_counts	source	Erdos810.HallKernel.high_edge_path_counts	same statement
+EighteenPointNormalForm	Erdos810.TripleIncidence.five_oriented_neighborhood_paths	source	Erdos810.HallKernel.five_oriented_neighborhood_paths	same statement
+EighteenPointNormalForm	Erdos810.TripleIncidence.high_root_paths_cover	source	Erdos810.HallKernel.high_root_paths_cover	same statement
+EighteenPointNormalForm	Erdos810.TripleIncidence.high_root_paths_disjoint	source	Erdos810.HallKernel.high_root_paths_disjoint	same statement
+EighteenPointOptions	Erdos810.EighteenSearch.checked_options	source	Erdos810.HallKernel.Eighteen.covered	reformulated: the covering statement on bit masks
+EighteenPointOptions	Erdos810.EighteenSearch.checked_options._proof_1_3	auto	-	part of native_decide
+EighteenPointOptions	Erdos810.EighteenSearch.covered	source	Erdos810.HallKernel.Eighteen.covered	reformulated: the covering statement on bit masks
+EighteenPointProfile	Erdos810.TripleIncidence.degree_sequence_18_25	source	Erdos810.HallKernel.degree_sequence_18_25	same statement
+EighteenPointProfile	Erdos810.TripleIncidence.sevenFourNumber_eighteen_range	source	Erdos810.HallKernel.sevenFourNumber_eighteen_range	same statement
+EighteenPointUpper	Erdos810.EighteenSearch.checked_rules	source	Erdos810.HallKernel.Eighteen.rules_checked	reformulated: bit mask test of every clause and its reason
+EighteenPointUpper	Erdos810.EighteenSearch.checked_rules._proof_1_3	auto	-	part of native_decide
+EighteenPointUpper	Erdos810.EighteenSearch.no_eighteen_normal	source	Erdos810.HallKernel.no_eighteen_normal	same statement
+EighteenPointUpper	Erdos810.TripleIncidence.sevenFourNumber_eighteen_upper	source	Erdos810.HallKernel.sevenFourNumber_eighteen_upper	same statement
+EighteenPointUpper	private:Erdos810.EighteenSearch.conflict_sound	private	Erdos810.HallKernel.Eighteen.pairOK_sound,Erdos810.HallKernel.Eighteen.quadOK_sound	private helper, corresponding helpers (the two together)
+EighteenPointUpper	private:Erdos810.EighteenSearch.incident_sound	private	Erdos810.HallKernel.Eighteen.incidentOK_sound	private helper, corresponding helper
+EighteenPointUpper	private:Erdos810.EighteenSearch.rule_sound	private	Erdos810.HallKernel.Eighteen.ruleOK_sound	private helper, corresponding helper
+EighteenPointUpper	private:Erdos810.EighteenSearch.satisfying_rules	private	Erdos810.HallKernel.Eighteen.satisfies	private helper, corresponding helper
+SixteenPointCertificate	Erdos810.SixteenCertificate.core_unsat	source	Erdos810.HallKernel.sixteen_refuted	reformulated: the statement is about the formula that the kernel can read; the two formulas are equal lists (program check)
+SixteenPointCertificate	Erdos810.SixteenCertificate.core_unsat._proof_1_3	auto	-	part of native_decide
+SixteenPointNumbers	Erdos810.TripleIncidence.linear_21_of_32	source	Erdos810.HallKernel.linear_21_of_32	same statement
+SixteenPointNumbers	Erdos810.TripleIncidence.sevenFourNumber_seventeen	source	Erdos810.HallKernel.sevenFourNumber_seventeen	same statement
+SixteenPointNumbers	Erdos810.TripleIncidence.sevenFourNumber_sixteen	source	Erdos810.HallKernel.sevenFourNumber_sixteen	same statement
+SixteenPointOptions	Erdos810.SixteenSearch.checked_options	source	Erdos810.HallKernel.Sixteen.checked_options	same statement
+SixteenPointOptions	Erdos810.SixteenSearch.checked_options._proof_1_3	auto	-	part of native_decide
+SixteenPointOptions	Erdos810.SixteenSearch.row_count	source	Erdos810.HallKernel.Sixteen.row_count	same statement
+SixteenPointRules	Erdos810.SixteenSearch.checked_annotations	source	Erdos810.HallKernel.Sixteen.rules_checked	reformulated: bit mask test of every clause and its reason
+SixteenPointRules	Erdos810.SixteenSearch.checked_annotations._proof_1_3	auto	-	part of native_decide
+SixteenPointSoundness	Erdos810.SixteenSearch.no_sixteen_normal	source	Erdos810.HallKernel.no_sixteen_normal	same statement
+SixteenPointSoundness	private:Erdos810.SixteenSearch.finish_sound	private	Erdos810.HallKernel.Sixteen.finishOK_sound	private helper, corresponding helper
+SixteenPointSoundness	private:Erdos810.SixteenSearch.lex_sound	private	Erdos810.HallKernel.Sixteen.lexOK_sound	private helper, corresponding helper
+SixteenPointSoundness	private:Erdos810.SixteenSearch.rule_sound	private	Erdos810.HallKernel.Sixteen.ruleOK_sound	private helper, corresponding helper
+SixteenPointSymmetry	Erdos810.SixteenSearch.maximal_bit	source	Erdos810.HallKernel.Sixteen.maximal_bit	same statement
+SixteenPointSymmetry	private:Erdos810.SixteenSearch.checked_moves	private	Erdos810.HallKernel.Sixteen.checked_moves	same statement
+SixteenPointSymmetry	private:Erdos810.SixteenSearch.checked_moves._proof_1_3	auto	-	part of native_decide
+SixteenPointSymmetry	private:Erdos810.SixteenSearch.chosen_turn	private	Erdos810.HallKernel.Sixteen.chosen_turn	private helper, corresponding helper
+SixteenPointSymmetry	private:Erdos810.SixteenSearch.turn	private	Erdos810.HallKernel.Sixteen.turn	same statement

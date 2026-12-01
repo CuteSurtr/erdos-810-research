@@ -1,0 +1,12 @@
+sixteen: 21430 clauses, 4036 variables occur, largest index 6343; the string literal has 348645 bytes; both formulas are equal lists
+eighteen: 14653 clauses, 222 variables occur, largest index 222; the string literal has 598940 bytes; both formulas are equal lists
+def Erdos810.HallKernel.SixteenCore.Refuted : Prop :=
+SixteenCore.formula.Unsat
+def Erdos810.HallKernel.SixteenCore.formula : CNF Nat :=
+Lrat.formula SixteenCore.packed 21430
+def Erdos810.HallKernel.EighteenCore.Refuted : Prop :=
+EighteenCore.formula.Unsat
+def Erdos810.HallKernel.EighteenCore.formula : CNF Nat :=
+Lrat.formula EighteenCore.packed 14653
+def Erdos810.HallKernel.Lrat.formula : Lrat.Tree → Nat → CNF Nat :=
+fun packed n => List.map (fun i => Lrat.unpack 256 (packed.find i)) (List.range n)
