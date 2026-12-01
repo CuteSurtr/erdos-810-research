@@ -1,0 +1,19 @@
+MODULE HypergraphReduction: 40 constants
+'Erdos810Structural.Graph.symm' does not depend on any axioms
+'Erdos810Structural.Graph.mk.injEq' depends on axioms: [propext]
+'_private.HypergraphReduction.0.Erdos810Structural.sum3_le_three_2' does not depend on any axioms
+'_private.HypergraphReduction.0.Erdos810Structural.sum3_le_three_3' does not depend on any axioms
+'Erdos810Structural.Graph.mk.sizeOf_spec' does not depend on any axioms
+'Erdos810Structural.isRainbowForC4_of_bipartite_op' does not depend on any axioms
+'Erdos810Structural.Graph.loopless' does not depend on any axioms
+'_private.HypergraphReduction.0.Erdos810Structural.sum3_le_three_1' does not depend on any axioms
+'Erdos810Structural.Graph.mk.inj' does not depend on any axioms
+'Erdos810Structural.cycleTripleSpan_le_seven_of_not_nodupFour' does not depend on any axioms
+'Erdos810Structural.isRainbowForC4_of_seven_four_free' does not depend on any axioms
+'_private.HypergraphReduction.0.Erdos810Structural.bool_eq_of_ne_ne' does not depend on any axioms
+'_private.HypergraphReduction.0.Erdos810Structural.ite_zero_one_le' does not depend on any axioms
+'Erdos810Structural.seven_color_alpha_two_obstruction' does not depend on any axioms
+'Erdos810Structural.numDistinctFour_le_three_of_not_nodupFour' does not depend on any axioms
+'Erdos810Structural.sumFiberLengths_le_mul' does not depend on any axioms
+'Erdos810Structural.numDistinctFour_le_four' does not depend on any axioms
+SUMMARY HypergraphReduction: theorems 17, of these without axioms 16, with only propext/Classical.choice/Quot.sound (or none) 17, with any other axiom 0; other constants 23, of these with any other axiom 0; axiom declarations 0

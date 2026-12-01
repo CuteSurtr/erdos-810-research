@@ -1,0 +1,11 @@
+# lake build Erdos810 with the repaired AntiRamsey.lean and the Erdos810.lean as found; the line with the search path is left out
+✔ [1324/1326] Built AntiRamsey (3.3s)
+✖ [1325/1326] Building Erdos810 (1.9s)
+error: Erdos810.lean:105:37: unexpected token '⟩'; expected term
+error: Erdos810.lean:105:22: unexpected syntax
+  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
+error: Lean exited with code 1
+Some required targets logged failures:
+- Erdos810
+error: build failed
+exit 1

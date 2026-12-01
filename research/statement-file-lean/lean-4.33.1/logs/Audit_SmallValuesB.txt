@@ -1,0 +1,6 @@
+MODULE SmallValuesB: 3 constants
+'Erdos810.hasRainbowC4_ten_thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.hasRainbowC4_ten_thirty._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.thirty_le_maxRainbowC4Edges_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+SUMMARY SmallValuesB: theorems 3, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 3, with any other axiom 0 (sorryAx in 0); other constants 0, of these with any other axiom 0; axiom declarations 0
+exit 0

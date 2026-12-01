@@ -1,0 +1,7 @@
+MODULE SmallValuesE: 4 constants
+'Erdos810.maxRainbowC4Edges_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.not_hasRainbowC4_six_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810.not_hasRainbowC4_six_twelve._proof_1_1' depends on axioms: [propext]
+'Erdos810.six_lt_maxAntiRamseyNumber_six_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+SUMMARY SmallValuesE: theorems 4, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 4, with any other axiom 0 (sorryAx in 0); other constants 0, of these with any other axiom 0; axiom declarations 0
+exit 0

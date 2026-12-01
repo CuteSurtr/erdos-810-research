@@ -1,0 +1,19 @@
+MODULE ProperBipartiteLift: 26 constants
+'Erdos810ProperLiftAudit.pathGraph._proof_1' depends on axioms: [propext, Quot.sound]
+'Erdos810ProperLiftAudit.pathColor_rainbow_C4' depends on axioms: [propext, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift_spans_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift._proof_1' depends on axioms: [propext]
+'Erdos810ProperLiftAudit.pathColor_symmetric' does not depend on any axioms
+'Erdos810ProperLiftAudit.pathLift_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift_four_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift_is_exact_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathColor._proof_1' does not depend on any axioms
+'Erdos810ProperLiftAudit.proper_bipartite_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathGraph_no_C4' does not depend on any axioms
+'Erdos810ProperLiftAudit.pathColor_proper' depends on axioms: [propext, Quot.sound]
+'Erdos810ProperLiftAudit.pathLift_not_seven_four_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ProperLiftAudit.pathGraph._proof_2' does not depend on any axioms
+'Erdos810ProperLiftAudit.pathGraph._proof_3' depends on axioms: [propext, Quot.sound]
+'Erdos810ProperLiftAudit.pathGraph_bipartite' does not depend on any axioms
+SUMMARY ProperBipartiteLift: theorems 17, of these without axioms 5, with only propext/Classical.choice/Quot.sound (or none) 17, with any other axiom 0; other constants 9, of these with any other axiom 0; axiom declarations 0

@@ -1,0 +1,5 @@
+MODULE Erdos810SarkozySelkow: 2 constants
+'Erdos810Proofs.exists_forall_not_isRainbowFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810Proofs.sarkozy_selkow' depends on axioms: [propext, Classical.choice, Quot.sound]
+SUMMARY Erdos810SarkozySelkow: theorems 2, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 2, with any other axiom 0 (sorryAx in 0); other constants 0, of these with any other axiom 0; axiom declarations 0
+exit 0

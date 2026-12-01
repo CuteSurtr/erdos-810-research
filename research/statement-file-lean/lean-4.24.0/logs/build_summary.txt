@@ -1,0 +1,24 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+AxiomAudit.out exit 0
+HypergraphReduction.out exit 0
+SemanticAudit.out exit 0
+ProperBipartiteLift.out exit 0
+BipartiteHypergraphExtraction.out exit 0
+ExtremalReplacementCertificate.out exit 0
+BruteForce.out exit 0
+Audit_controls.out exit 0
+Audit_HypergraphReduction.out exit 0
+Audit_SemanticAudit.out exit 0
+Audit_ProperBipartiteLift.out exit 0
+Audit_BipartiteHypergraphExtraction.out exit 0
+Audit_ExtremalReplacementCertificate.out exit 0
+Audit_BruteForce.out exit 0
+HypergraphReduction_noAutoImplicit.out exit 0
+SemanticAudit_noAutoImplicit.out exit 0
+SUMMARY HypergraphReduction: theorems 17, of these without axioms 16, with only propext/Classical.choice/Quot.sound (or none) 17, with any other axiom 0; other constants 23, of these with any other axiom 0; axiom declarations 0
+SUMMARY SemanticAudit: theorems 14, of these without axioms 3, with only propext/Classical.choice/Quot.sound (or none) 14, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0
+SUMMARY ProperBipartiteLift: theorems 17, of these without axioms 5, with only propext/Classical.choice/Quot.sound (or none) 17, with any other axiom 0; other constants 9, of these with any other axiom 0; axiom declarations 0
+SUMMARY BipartiteHypergraphExtraction: theorems 21, of these without axioms 2, with only propext/Classical.choice/Quot.sound (or none) 21, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0
+SUMMARY ExtremalReplacementCertificate: theorems 7, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 7, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0
+SUMMARY BruteForce: theorems 134, of these without axioms 13, with only propext/Classical.choice/Quot.sound (or none) 134, with any other axiom 0; other constants 56, of these with any other axiom 0; axiom declarations 0
+all checks passed

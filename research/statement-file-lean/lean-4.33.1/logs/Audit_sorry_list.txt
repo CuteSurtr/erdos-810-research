@@ -1,0 +1,56 @@
+declarations of Erdos810 that use sorryAx:
+
+1. Erdos810.erdos_810 (theorem, line 49; sorryAx in the statement itself: false)
+True ↔
+  ∃ ε > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop, ∃ G, ε * ↑n ^ 2 ≤ ↑G.edgeSet.ncard ∧ ∃ C, C.IsRainbowFor (SimpleGraph.cycleGraph 4)
+
+2. Erdos810.erdos_810.variants.brown_erdos_sos_seven_four (theorem, line 154; sorryAx in the statement itself: false)
+∃ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, c * ↑(Erdos810.brownErdosSosTripleNumber n 7 4) ≤ ↑(Erdos810.maxRainbowC4Edges n)
+
+3. Erdos810.erdos_810.variants.connected_bipartite (theorem, line 189; sorryAx in the statement itself: false)
+True ↔
+  ∀ (V : Type) [Finite V] (L : SimpleGraph V),
+    L.Connected →
+      L.IsBipartite →
+        (∀ (v : V), L ≠ SimpleGraph.starGraph v) →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ε < 1 / 2 →
+                Filter.Tendsto (fun n => ↑(SimpleGraph.maxAntiRamseyNumber n ⌈ε * ↑n ^ 2⌉₊ L) / ↑n) Filter.atTop
+                  Filter.atTop
+
+4. Erdos810.erdos_810.variants.max_anti_ramsey (theorem, line 62; sorryAx in the statement itself: false)
+True ↔
+  ∃ ε > 0,
+    ε < 1 / 2 ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop, SimpleGraph.maxAntiRamseyNumber n ⌈ε * ↑n ^ 2⌉₊ (SimpleGraph.cycleGraph 4) ≤ n
+
+5. Erdos810.erdos_810.variants.max_rainbow_edges (theorem, line 124; sorryAx in the statement itself: false)
+True ↔ ∃ ε > 0, ∀ᶠ (n : ℕ) in Filter.atTop, ε * ↑n ^ 2 ≤ ↑(Erdos810.maxRainbowC4Edges n)
+
+6. Erdos810.erdos_810.variants.path_four (theorem, line 164; sorryAx in the statement itself: false)
+False ↔
+  ∃ ε > 0,
+    ∀ᶠ (n : ℕ) in Filter.atTop, ∃ G, ε * ↑n ^ 2 ≤ ↑G.edgeSet.ncard ∧ ∃ C, C.IsRainbowFor (SimpleGraph.pathGraph 4)
+
+7. Erdos810.erdos_810.variants.path_four_tendsto (theorem, line 176; sorryAx in the statement itself: false)
+∀ (ε : ℝ),
+  0 < ε →
+    ε < 1 / 2 →
+      Filter.Tendsto (fun n => ↑(SimpleGraph.maxAntiRamseyNumber n ⌈ε * ↑n ^ 2⌉₊ (SimpleGraph.pathGraph 4)) / ↑n)
+        Filter.atTop Filter.atTop
+
+8. Erdos810.erdos_810.variants.sarkozy_selkow (theorem, line 203; sorryAx in the statement itself: false)
+∀ (V : Type) [Finite V] (L : SimpleGraph V),
+  L.Connected →
+    L.IsBipartite →
+      (∀ (s t : ℕ), IsEmpty (L ≃g completeBipartiteGraph (Fin s) (Fin t))) →
+        ∀ (ε : ℝ),
+          0 < ε →
+            ε < 1 / 2 →
+              Filter.Tendsto (fun n => ↑(SimpleGraph.maxAntiRamseyNumber n ⌈ε * ↑n ^ 2⌉₊ L) / ↑n) Filter.atTop
+                Filter.atTop
+
+TOTAL 8
+exit 0

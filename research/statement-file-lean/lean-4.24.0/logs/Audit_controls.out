@@ -1,0 +1,8 @@
+MODULE AxiomAudit: 18 constants
+'AxiomAuditControl.usesNative._proof_1' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'AxiomAuditControl.usesNative' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'AxiomAuditControl.usesDeclared' depends on axioms: [AxiomAuditControl.declared]
+'AxiomAuditControl.usesNothing' does not depend on any axioms
+'AxiomAuditControl.usesSorry' depends on axioms: [sorryAx]
+AXIOM DECLARED: AxiomAuditControl.declared
+SUMMARY AxiomAudit: theorems 5, of these without axioms 1, with only propext/Classical.choice/Quot.sound (or none) 1, with any other axiom 4; other constants 12, of these with any other axiom 0; axiom declarations 1

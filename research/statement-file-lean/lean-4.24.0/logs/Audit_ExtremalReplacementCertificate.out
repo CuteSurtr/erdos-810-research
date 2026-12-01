@@ -1,0 +1,9 @@
+MODULE ExtremalReplacementCertificate: 9 constants
+'Erdos810ExtremalReplacement.gadget_all_increasing_quadruples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.indexedTriple_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.indexedTriple_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.gadget_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.gadget_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.gadget_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810ExtremalReplacement.gadget._proof_1' depends on axioms: [propext]
+SUMMARY ExtremalReplacementCertificate: theorems 7, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 7, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0

@@ -1,0 +1,24 @@
+--- AntiRamsey.lean.found
++++ AntiRamsey.lean
+@@ -169,8 +169,8 @@
+ def c4ConflictGraph (G : SimpleGraph V) : SimpleGraph G.edgeSet where
+   Adj e₁ e₂ := e₁ ≠ e₂ ∧ ∃ f : (cycleGraph 4).Copy G,
+     e₁ ∈ Set.range f.mapEdgeSet ∧ e₂ ∈ Set.range f.mapEdgeSet
+-  symm _ _ := fun ⟨hne, f, h₁, h₂⟩ ↦ ⟨hne.symm, f, h₂, h₁⟩
+-  loopless _ := fun ⟨hne, _⟩ ↦ hne rfl
++  symm.symm _ _ := fun ⟨hne, f, h₁, h₂⟩ ↦ ⟨hne.symm, f, h₂, h₁⟩
++  loopless.irrefl _ := fun ⟨hne, _⟩ ↦ hne rfl
+ 
+ /-- An edge labeling `C` of `G` is rainbow for $C_4$ iff `C` is a proper vertex coloring of the
+ $C_4$-conflict graph `c4ConflictGraph G`. -/
+--- Erdos810.lean.found
++++ Erdos810.lean
+@@ -102,7 +102,7 @@
+   exact f.toHom.map_adj (by decide : (cycleGraph 4).Adj 0 1)
+ 
+ lemma bddAbove_hasRainbowC4 (n : ℕ) : BddAbove {e | HasRainbowC4 n e} := by
+-  refine ⟨n.choose 2, fun e ⟨G, hG, -⟩ ↦ ?_⟩
++  refine ⟨n.choose 2, fun e ⟨G, hG, _⟩ ↦ ?_⟩
+   have := ncard_edgeSet_le_choose_two G
+   simp only [Fintype.card_fin] at this
+   exact hG.trans this

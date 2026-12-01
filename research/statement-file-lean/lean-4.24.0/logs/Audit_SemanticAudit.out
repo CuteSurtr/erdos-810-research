@@ -1,0 +1,16 @@
+MODULE SemanticAudit: 16 constants
+'Erdos810SemanticAudit.cycle_vertices_nodup' does not depend on any axioms
+'Erdos810SemanticAudit.rainbow_iff_local_span' depends on axioms: [propext]
+'Erdos810SemanticAudit.star._proof_2' depends on axioms: [propext]
+'Erdos810SemanticAudit.star._proof_3' depends on axioms: [propext]
+'Erdos810SemanticAudit.star_triples_span_six' depends on axioms: [propext]
+'Erdos810SemanticAudit.star_triples_each_three_points' depends on axioms: [propext]
+'Erdos810Structural.cycleTripleSpan.eq_1' does not depend on any axioms
+'Erdos810Structural.numDistinctFour.eq_1' does not depend on any axioms
+'Erdos810SemanticAudit.star_no_C4' depends on axioms: [propext]
+'Erdos810SemanticAudit.numDistinctFour_eq_four_of_nodup' depends on axioms: [propext]
+'Erdos810SemanticAudit.star_four_distinct_triples' depends on axioms: [propext]
+'Erdos810SemanticAudit.monochromatic_star_rainbow' depends on axioms: [propext]
+'Erdos810SemanticAudit.star._proof_1' depends on axioms: [propext]
+'Erdos810Structural.numDistinctFour.congr_simp' depends on axioms: [Quot.sound]
+SUMMARY SemanticAudit: theorems 14, of these without axioms 3, with only propext/Classical.choice/Quot.sound (or none) 14, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0

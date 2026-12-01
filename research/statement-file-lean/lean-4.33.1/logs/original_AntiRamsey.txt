@@ -1,0 +1,23 @@
+# lake build AntiRamsey in the folder as found (Lean 4.33.1, Mathlib v4.33.1); the line with the search path is left out
+✔ [1169/1172] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique (2.0s)
+✔ [1170/1172] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring.Vertex (2.5s)
+✖ [1171/1172] Building AntiRamsey (2.0s)
+error: AntiRamsey.lean:172:2: Type mismatch
+  fun x x_1 x_2 ↦ ?m.35
+has type
+  (x : ?m.31) → (x_1 : ?m.38 x) → (x_2 : ?m.39 x x_1) → ?m.40 x x_1 x_2
+but is expected to have type
+  Std.Symm fun e₁ e₂ ↦ e₁ ≠ e₂ ∧ ∃ f, e₁ ∈ Set.range ⇑f.mapEdgeSet ∧ e₂ ∈ Set.range ⇑f.mapEdgeSet
+error: AntiRamsey.lean:173:2: Type mismatch
+  fun x x_1 ↦ ?m.45
+has type
+  (x : ?m.42) → (x_1 : ?m.48 x) → ?m.49 x x_1
+but is expected to have type
+  Std.Irrefl fun e₁ e₂ ↦ e₁ ≠ e₂ ∧ ∃ f, e₁ ∈ Set.range ⇑f.mapEdgeSet ∧ e₂ ∈ Set.range ⇑f.mapEdgeSet
+error: AntiRamsey.lean:172:18: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+error: AntiRamsey.lean:173:20: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+error: Lean exited with code 1
+Some required targets logged failures:
+- AntiRamsey
+error: build failed
+exit 1

@@ -1,0 +1,123 @@
+== lake build AntiRamsey
+✔ [1171/1172] Built AntiRamsey (1.9s)
+Build completed successfully (1172 jobs).
+exit 0
+== lake build Erdos810
+✔ [1325/1326] Built Erdos810 (2.0s)
+Build completed successfully (1326 jobs).
+exit 0
+== lake build Audit
+✔ [1326/1327] Built Audit (1.8s)
+Build completed successfully (1327 jobs).
+exit 0
+== lake build RainbowPathFour
+ℹ [2071/2072] Built RainbowPathFour (5.1s)
+info: RainbowPathFour.lean:252:0: 'RainbowPathFour.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2072 jobs).
+exit 0
+== lake build SarkozySelkow
+ℹ [2068/2069] Built SarkozySelkow (2.4s)
+info: SarkozySelkow.lean:321:0: 'SarkozySelkow.exists_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:322:0: 'SarkozySelkow.exists_induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:323:0: 'SarkozySelkow.exists_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:324:0: 'SarkozySelkow.Rainbow.false_of_hasColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2069 jobs).
+exit 0
+== lake build SarkozySelkowRegularity
+info: SarkozySelkow.lean:321:0: 'SarkozySelkow.exists_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:322:0: 'SarkozySelkow.exists_induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:323:0: 'SarkozySelkow.exists_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:324:0: 'SarkozySelkow.Rainbow.false_of_hasColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2071/2072] Built SarkozySelkowRegularity (5.6s)
+info: SarkozySelkowRegularity.lean:249:0: 'SarkozySelkow.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:250:0: 'SarkozySelkow.few_atypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2072 jobs).
+exit 0
+== lake build SarkozySelkowMain
+info: SarkozySelkow.lean:321:0: 'SarkozySelkow.exists_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:322:0: 'SarkozySelkow.exists_induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:323:0: 'SarkozySelkow.exists_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:324:0: 'SarkozySelkow.Rainbow.false_of_hasColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:249:0: 'SarkozySelkow.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:250:0: 'SarkozySelkow.few_atypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2072/2073] Built SarkozySelkowMain (8.6s)
+info: SarkozySelkowMain.lean:489:0: 'SarkozySelkow.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2073 jobs).
+exit 0
+== lake build Erdos810Proofs
+info: RainbowPathFour.lean:252:0: 'RainbowPathFour.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2100/2101] Built Erdos810Proofs (3.1s)
+info: Erdos810Proofs.lean:351:0: 'Erdos810Proofs.isRainbowFor_pathGraph_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:352:0: 'Erdos810Proofs.path_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:353:0: 'Erdos810Proofs.path_four_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:354:0: 'Erdos810Proofs.brown_erdos_sos_seven_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2101 jobs).
+exit 0
+== lake build Erdos810SarkozySelkow
+info: SarkozySelkow.lean:321:0: 'SarkozySelkow.exists_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:322:0: 'SarkozySelkow.exists_induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:323:0: 'SarkozySelkow.exists_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:324:0: 'SarkozySelkow.Rainbow.false_of_hasColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:249:0: 'SarkozySelkow.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:250:0: 'SarkozySelkow.few_atypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowMain.lean:489:0: 'SarkozySelkow.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2096/2097] Built Erdos810SarkozySelkow (2.1s)
+info: Erdos810SarkozySelkow.lean:52:0: 'Erdos810Proofs.sarkozy_selkow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2097 jobs).
+exit 0
+== lake build Erdos810Checks
+info: RainbowPathFour.lean:252:0: 'RainbowPathFour.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:351:0: 'Erdos810Proofs.isRainbowFor_pathGraph_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:352:0: 'Erdos810Proofs.path_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:353:0: 'Erdos810Proofs.path_four_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:354:0: 'Erdos810Proofs.brown_erdos_sos_seven_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2101/2102] Built Erdos810Checks (2.8s)
+Build completed successfully (2102 jobs).
+exit 0
+== lake build Erdos810Remainder
+info: RainbowPathFour.lean:252:0: 'RainbowPathFour.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:351:0: 'Erdos810Proofs.isRainbowFor_pathGraph_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:352:0: 'Erdos810Proofs.path_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:353:0: 'Erdos810Proofs.path_four_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810Proofs.lean:354:0: 'Erdos810Proofs.brown_erdos_sos_seven_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:321:0: 'SarkozySelkow.exists_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:322:0: 'SarkozySelkow.exists_induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:323:0: 'SarkozySelkow.exists_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkow.lean:324:0: 'SarkozySelkow.Rainbow.false_of_hasColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:249:0: 'SarkozySelkow.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowRegularity.lean:250:0: 'SarkozySelkow.few_atypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SarkozySelkowMain.lean:489:0: 'SarkozySelkow.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos810SarkozySelkow.lean:52:0: 'Erdos810Proofs.sarkozy_selkow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2106/2107] Built Erdos810Remainder (2.5s)
+info: Erdos810Remainder.lean:219:0: 'Erdos810Checks.connectedBipartiteQuestion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2107 jobs).
+exit 0
+== lake build SmallValuesCore
+✔ [1326/1327] Built SmallValuesCore (2.6s)
+Build completed successfully (1327 jobs).
+exit 0
+== lake build SmallValuesA
+✔ [1327/1328] Built SmallValuesA (4.6s)
+Build completed successfully (1328 jobs).
+exit 0
+== lake build SmallValuesB
+✔ [1327/1328] Built SmallValuesB (5.2s)
+Build completed successfully (1328 jobs).
+exit 0
+== lake build SmallValuesC
+✔ [1327/1328] Built SmallValuesC (4.5s)
+Build completed successfully (1328 jobs).
+exit 0
+== lake build SmallValuesD
+✔ [1327/1328] Built SmallValuesD (4.8s)
+Build completed successfully (1328 jobs).
+exit 0
+== lake build AxiomAudit
+⚠ [2/3] Built AxiomAudit (1.5s)
+warning: AxiomAudit.lean:72:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+exit 0
+== lake build SmallValuesE
+✔ [1328/1329] Built SmallValuesE (17s)
+Build completed successfully (1329 jobs).
+exit 0

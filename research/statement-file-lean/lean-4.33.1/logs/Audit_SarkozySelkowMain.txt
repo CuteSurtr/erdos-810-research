@@ -1,0 +1,22 @@
+MODULE SarkozySelkowMain: 22 constants
+'SarkozySelkow.Good.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.Good.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.GoodColor.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.card_atypical_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.card_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_forall_not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_forall_not_rainbow._simp_1_1' depends on axioms: [propext]
+'SarkozySelkow.not_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._proof_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._proof_1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._proof_1_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._simp_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._simp_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.not_rainbow._simp_1_7' depends on axioms: [propext]
+'SarkozySelkow.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.star_bound._proof_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.star_bound._proof_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.star_bound._proof_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.star_bound._proof_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+SUMMARY SarkozySelkowMain: theorems 19, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 19, with any other axiom 0 (sorryAx in 0); other constants 3, of these with any other axiom 0; axiom declarations 0
+exit 0

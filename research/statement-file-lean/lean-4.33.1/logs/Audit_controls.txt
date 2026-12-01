@@ -1,0 +1,9 @@
+MODULE AxiomAudit: 20 constants
+AXIOM DECLARED: AxiomAuditControl.declared
+'AxiomAuditControl.usesDeclared' depends on axioms: [AxiomAuditControl.declared]
+'AxiomAuditControl.usesNative' depends on axioms: [AxiomAuditControl.usesNative._native.native_decide.ax_1_1]
+AXIOM DECLARED: AxiomAuditControl.usesNative._native.native_decide.ax_1_1
+'AxiomAuditControl.usesNothing' does not depend on any axioms
+'AxiomAuditControl.usesSorry' depends on axioms: [sorryAx]
+SUMMARY AxiomAudit: theorems 4, of these without axioms 1, with only propext/Classical.choice/Quot.sound (or none) 1, with any other axiom 3 (sorryAx in 1); other constants 14, of these with any other axiom 0; axiom declarations 2
+exit 0

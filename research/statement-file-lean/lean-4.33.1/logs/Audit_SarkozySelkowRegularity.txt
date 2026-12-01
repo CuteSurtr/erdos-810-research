@@ -1,0 +1,14 @@
+MODULE SarkozySelkowRegularity: 11 constants
+'SarkozySelkow.card_pairs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.card_pairs_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_complete._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_complete._proof_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_pair._simp_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_pair._simp_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.exists_pair._simp_1_5' depends on axioms: [propext]
+'SarkozySelkow.few_atypical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarkozySelkow.many_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+SUMMARY SarkozySelkowRegularity: theorems 11, of these without axioms 0, with only propext/Classical.choice/Quot.sound (or none) 11, with any other axiom 0 (sorryAx in 0); other constants 0, of these with any other axiom 0; axiom declarations 0
+exit 0

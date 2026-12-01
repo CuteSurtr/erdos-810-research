@@ -1,0 +1,23 @@
+MODULE BipartiteHypergraphExtraction: 23 constants
+'Erdos810Structural.NodupFour.eq_1' does not depend on any axioms
+'Erdos810GlobalExtraction.rectangle_rainbow_of_global_seven_four_free._simp_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.no_alternating_path_of_global_seven_four_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._simp_1' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_7' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._simp_2' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_5' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.no_alternating_path_of_global_seven_four_free._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810Structural.numDistinctFour.eq_1' does not depend on any axioms
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_4' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_3' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.rectangle_rainbow_of_global_seven_four_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.triple_injective' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.triple.eq_1' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_10' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.rectangle_rainbow_of_global_seven_four_free._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_8' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_9' depends on axioms: [propext, Quot.sound]
+'Erdos810GlobalExtraction.coloring_rainbow_of_global_seven_four_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos810GlobalExtraction.card_four_eq_numDistinctFour._proof_6' depends on axioms: [propext, Quot.sound]
+SUMMARY BipartiteHypergraphExtraction: theorems 21, of these without axioms 2, with only propext/Classical.choice/Quot.sound (or none) 21, with any other axiom 0; other constants 2, of these with any other axiom 0; axiom declarations 0
