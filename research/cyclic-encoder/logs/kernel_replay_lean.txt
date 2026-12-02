@@ -1,0 +1,34 @@
+CycEnc.Generator: 144 constants accepted by the kernel, axioms declared in the module: []
+total 144
+CycEnc.Dimacs: 94 constants accepted by the kernel, axioms declared in the module: []
+total 94
+CycEnc.Sound: 100 constants accepted by the kernel, axioms declared in the module: []
+total 100
+CycEnc.Model: 126 constants accepted by the kernel, axioms declared in the module: []
+total 126
+CycEnc.Count: 147 constants accepted by the kernel, axioms declared in the module: []
+total 147
+CycEnc.Text: 49 constants accepted by the kernel, axioms declared in the module: []
+total 49
+CycEnc.Walks: 28 constants accepted by the kernel, axioms declared in the module: []
+total 28
+CycEnc.Cubes: 57 constants accepted by the kernel, axioms declared in the module: []
+total 57
+CycEnc.Trees: 36 constants accepted by the kernel, axioms declared in the module: []
+total 36
+CycEnc.TreesSmall: 8 constants accepted by the kernel, axioms declared in the module: []
+total 8
+CycEnc.Tree48: 23 constants accepted by the kernel, axioms declared in the module: []
+total 23
+CycEnc.Tree52: 31 constants accepted by the kernel, axioms declared in the module: []
+total 31
+CycEnc.Converse: 129 constants accepted by the kernel, axioms declared in the module: []
+total 129
+CycEnc.Normal: 18 constants accepted by the kernel, axioms declared in the module: []
+total 18
+CycEnc.Witness: 47 constants accepted by the kernel, axioms declared in the module: []
+total 47
+CycEnc.Colourings: 107 constants accepted by the kernel, axioms declared in the module: []
+total 107
+CycEnc.ColouringsBig: 36 constants accepted by the kernel, axioms declared in the module: []
+total 36

@@ -1,0 +1,13 @@
+n	k	sym	sha256	recorded_in
+35	9	3	cc5d07c3ef4f1f2a311533b7bd102875c8425ff954bb986d4e92850dfc70c4cc	bruteforce/results/PUSH/CERT/logs/proofs.jsonl (n35k9_C1s3, drat-trim)
+36	10	3	4e23355ad6ea94ea3106b72fd66066b20c264e4dfacd7911f740d988d143f1d5	bruteforce/results/PUSH/N48/logs/validation.jsonl (drat-trim)
+38	10	3	dc4b226fd61f0580fa06517eab8ee8d03731be9ef191fc0d97123d36557ab9b9	bruteforce/results/PUSH/CERT/logs/proofs.jsonl (n38k10_C1s3, drat-trim)
+42	11	3	f8a748528b6af86a37a5eb4a991ed0d46db527c06861d48c27e4e5d4e547579b	bruteforce/results/PUSH/CERT/logs/proofs.jsonl (n42k11_C1s3, cake_lpr)
+43	11	3	67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e	bruteforce/results/RESUME_20261106/logs/n43-full.jsonl
+44	11	3	7895911c5d80939f6480db2480634797f636607fd9624954213a90a46bb8324e	bruteforce/results/PUSH/N44A/REPORT.md
+47	12	3	9aca8a76	bruteforce/results/PUSH/CERT/REPORT.md (only these eight digits are recorded)
+48	12	3	8b9bc39b6244b093ed6850b45ccca8ea809ff015eb61141b14e583960fff6cbf	bruteforce/results/PUSH/N48/REPORT.md
+52	12	3	749a98afdf3233b3baad609a8f5ae94bff725fbd6c38079f9e50c14e82f6e8dc	bruteforce/results/PUSH2/N52/REPORT.md
+52	13	3	f0bba6f2545c2658065ae1a75bbcdd0bf8c0192d8532bb89a13c716a148620c6	bruteforce/results/PUSH2/N52/REPORT.md
+56	13	3	e1447cfbbd2678268043655b05df0ff6aa8a3a1fd893c17a82a3e27296910e31	bruteforce/results/PUSH2/N56/REPORT.md
+56	14	3	7a96db2d27407c3b3f971800021e1d2f7c97ec58614e558820ce6256270b09ad	bruteforce/results/PUSH2/N56/REPORT.md

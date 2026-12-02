@@ -1,0 +1,49 @@
+n=3 H=1 kmax=1 sym=0 satisfiable for k in [0, 1] ok
+n=3 H=1 kmax=1 sym=1 satisfiable for k in [0, 1] ok
+n=3 H=1 kmax=1 sym=2 satisfiable for k in [0, 1] ok
+n=3 H=1 kmax=1 sym=3 satisfiable for k in [0, 1] ok
+n=4 H=1 kmax=1 sym=0 satisfiable for k in [0, 1] ok
+n=4 H=1 kmax=1 sym=1 satisfiable for k in [0, 1] ok
+n=4 H=1 kmax=1 sym=2 satisfiable for k in [0, 1] ok
+n=4 H=1 kmax=1 sym=3 satisfiable for k in [0, 1] ok
+n=5 H=2 kmax=1 sym=0 satisfiable for k in [0, 1] ok
+n=5 H=2 kmax=1 sym=1 satisfiable for k in [0, 1] ok
+n=5 H=2 kmax=1 sym=2 satisfiable for k in [0, 1] ok
+n=5 H=2 kmax=1 sym=3 satisfiable for k in [0, 1] ok
+n=6 H=2 kmax=1 sym=0 satisfiable for k in [0, 1] ok
+n=6 H=2 kmax=1 sym=1 satisfiable for k in [0, 1] ok
+n=6 H=2 kmax=1 sym=2 satisfiable for k in [0, 1] ok
+n=6 H=2 kmax=1 sym=3 satisfiable for k in [0, 1] ok
+n=7 H=3 kmax=2 sym=0 satisfiable for k in [0, 1, 2] ok
+n=7 H=3 kmax=2 sym=1 satisfiable for k in [0, 1, 2] ok
+n=7 H=3 kmax=2 sym=2 satisfiable for k in [0, 1, 2] ok
+n=7 H=3 kmax=2 sym=3 satisfiable for k in [0, 1, 2] ok
+n=8 H=3 kmax=2 sym=0 satisfiable for k in [0, 1, 2] ok
+n=8 H=3 kmax=2 sym=1 satisfiable for k in [0, 1, 2] ok
+n=8 H=3 kmax=2 sym=2 satisfiable for k in [0, 1, 2] ok
+n=8 H=3 kmax=2 sym=3 satisfiable for k in [0, 1, 2] ok
+n=9 H=4 kmax=2 sym=0 satisfiable for k in [0, 1, 2] ok
+n=9 H=4 kmax=2 sym=1 satisfiable for k in [0, 1, 2] ok
+n=9 H=4 kmax=2 sym=2 satisfiable for k in [0, 1, 2] ok
+n=9 H=4 kmax=2 sym=3 satisfiable for k in [0, 1, 2] ok
+n=10 H=4 kmax=3 sym=0 satisfiable for k in [0, 1, 2, 3] ok
+n=10 H=4 kmax=3 sym=1 satisfiable for k in [0, 1, 2, 3] ok
+n=10 H=4 kmax=3 sym=2 satisfiable for k in [0, 1, 2, 3] ok
+n=10 H=4 kmax=3 sym=3 satisfiable for k in [0, 1, 2, 3] ok
+n=11 H=5 kmax=3 sym=0 satisfiable for k in [0, 1, 2, 3] ok
+n=11 H=5 kmax=3 sym=1 satisfiable for k in [0, 1, 2, 3] ok
+n=11 H=5 kmax=3 sym=2 satisfiable for k in [0, 1, 2, 3] ok
+n=11 H=5 kmax=3 sym=3 satisfiable for k in [0, 1, 2, 3] ok
+n=12 H=5 kmax=3 sym=0 satisfiable for k in [0, 1, 2, 3] ok
+n=12 H=5 kmax=3 sym=1 satisfiable for k in [0, 1, 2, 3] ok
+n=12 H=5 kmax=3 sym=2 satisfiable for k in [0, 1, 2, 3] ok
+n=12 H=5 kmax=3 sym=3 satisfiable for k in [0, 1, 2, 3] ok
+n=13 H=6 kmax=3 sym=0 satisfiable for k in [0, 1, 2, 3] ok
+n=13 H=6 kmax=3 sym=1 satisfiable for k in [0, 1, 2, 3] ok
+n=13 H=6 kmax=3 sym=2 satisfiable for k in [0, 1, 2, 3] ok
+n=13 H=6 kmax=3 sym=3 satisfiable for k in [0, 1, 2, 3] ok
+n=14 H=6 kmax=3 sym=0 satisfiable for k in [0, 1, 2, 3] ok
+n=14 H=6 kmax=3 sym=1 satisfiable for k in [0, 1, 2, 3] ok
+n=14 H=6 kmax=3 sym=2 satisfiable for k in [0, 1, 2, 3] ok
+n=14 H=6 kmax=3 sym=3 satisfiable for k in [0, 1, 2, 3] ok
+all agree

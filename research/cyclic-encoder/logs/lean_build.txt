@@ -1,0 +1,55 @@
+--- Generator
+--- Dimacs
+--- Sound
+--- Model
+--- Count
+'CycEnc.build_rng' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.Model.sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Text
+'CycEnc.inverse_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.formula_rng' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.readDimacs_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.Model.sat_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Walks
+--- Cubes
+'CycEnc.textWith_data' depends on axioms: [propext, Quot.sound]
+'CycEnc.unsat_of_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.unsat_of_cubes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.cubes43_length' does not depend on any axioms
+'CycEnc.splitCubes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.unsat_43_of_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Trees
+'CycEnc.expand_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.unsat_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- TreesSmall
+'CycEnc.tree44_ok' does not depend on any axioms
+'CycEnc.tree47_ok' does not depend on any axioms
+--- Tree48
+'CycEnc.tree48_ok' does not depend on any axioms
+--- Tree52
+'CycEnc.tree52_ok' does not depend on any axioms
+--- Converse
+'CycEnc.table_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.model_of_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.room' depends on axioms: [propext, Quot.sound]
+--- Normal
+'CycEnc.model_of_sat_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycEnc.value_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Witness
+'CycEnc.model_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Colourings
+'CycEnc.colouring_ok' depends on axioms: [propext, Quot.sound]
+--- ColouringsBig
+'CycEnc.colouring37_ok' does not depend on any axioms
+'CycEnc.colouring38_ok' does not depend on any axioms
+'CycEnc.colouring39_ok' does not depend on any axioms
+'CycEnc.colouring40_ok' does not depend on any axioms
+'CycEnc.colouring41_ok' does not depend on any axioms
+'CycEnc.colouring42_ok' does not depend on any axioms
+'CycEnc.colouring43_ok' does not depend on any axioms
+'CycEnc.colouring44_ok' does not depend on any axioms
+'CycEnc.colouring47_ok' does not depend on any axioms
+'CycEnc.colouring48_ok' does not depend on any axioms
+'CycEnc.colouring52_ok' does not depend on any axioms
+'CycEnc.colouring56_ok' does not depend on any axioms
+built

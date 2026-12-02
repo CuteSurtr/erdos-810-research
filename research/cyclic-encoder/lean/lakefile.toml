@@ -1,0 +1,13 @@
+name = "cycenc"
+defaultTargets = ["CycEnc", "cycenc", "leaves"]
+
+[[lean_lib]]
+name = "CycEnc"
+
+[[lean_exe]]
+name = "cycenc"
+root = "Main"
+
+[[lean_exe]]
+name = "leaves"
+root = "Leaves"

@@ -1,0 +1,5 @@
+command: LEAN_PATH=. lean -s 65536 --run Main.lean 43 11 3 out.cnf
+        4.28 real         4.09 user         0.15 sys
+           458686464  maximum resident set size
+67c8465bc7bb834875a8f5fc599579e3e30c3f1946f0a82f5190990faa74b33e  out.cnf
+cmp with the stored base formula file (archive copy with SHA-256 67c8465b...): identical

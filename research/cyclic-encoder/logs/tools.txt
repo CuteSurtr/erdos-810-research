@@ -1,0 +1,7 @@
+Lean: Lean (version 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+cake_lpr sha256 2fee767af4478ed817f8bdf6feea5866e5e59f1f67c2a4477e98ee961612881d
+cadical sha256 e12ecc8ce8a489394a2b7411e3fa264f037e4ceb2e615bab534158e19d04ac01
+lrat-trim sha256 fcb4fef7d7572ee3e1e9907efc3c471919845f0718637f59cc8d556534cb3b5a
+cycenc.c sha256 7a23149b7068a54eedc7837e05110683dd37d1d234579ecee95f2265dbe9a8ee
+the copy of cycenc.c in the other public folders has sha256 866a463c7f84472a3faa80672d49d91e095b7809a96f9edc26ba9c0d42b0ffb0 (same without the last empty line)
+third-party/BruteForce.lean sha256 aa3ef0db275ec10a1ac1640c17bad35d19ed8e79111a7f23ee31641815323de3 (research/local-progress/BruteForce.lean of the repository)

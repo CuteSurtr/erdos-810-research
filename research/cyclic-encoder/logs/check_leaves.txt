@@ -1,0 +1,17 @@
+n = 43
+3705 leaf texts: recorded SHA-256
+leaves in the table: 3705 - all found
+cover text 0080210e8277f09c10e61bb5f41b1232641fa469a045ab062b760fb4e5a491cc recorded SHA-256
+n = 44
+8 leaf texts: recorded SHA-256 (variant: comment line with the cube)
+16 leaf texts: recorded SHA-256 (variant: no comment lines)
+leaves in the table: 24 - all found
+n = 47
+29 leaf texts: recorded SHA-256
+leaves in the table: 29 - all found
+n = 48
+7811 leaf texts: recorded SHA-256
+leaves in the table: 7811 - all found
+n = 52
+10872 leaf texts: recorded SHA-256
+leaves in the table: 10872 - all found

@@ -1,0 +1,3 @@
+command: grep -rnwE 'sorry|admit|axiom|native_decide|skipKernelTC|implemented_by|extern|unsafe|opaque|csimp|reduceBool|trustCompiler' lean lean-graph --include=*.lean
+lean/Replay.lean:12:unsafe def main (args : List String) : IO UInt32 := do
+(Replay.lean is a program and not part of any theorem)
