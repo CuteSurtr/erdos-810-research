@@ -1,0 +1,15 @@
+== n = 11
+pruned e=36: 0 graphs
+pruned e=35: 0 graphs
+pruned e=34: 131 graphs
+ 15108047
+K=11 total=15108047 A:good=0 badclique=15108045 baddsat=2 toobig=0 dsatnodes(sum=1152,max=932)
+K=11 total=15108047 B:good=0 badclique=15108045 badcolour=2 toobig=0 colnodes(sum=54405,max=51384) disagree=0
+k=11 total=15108047 clique=15108045 coloured=0 none=2 edges=35..35 cover_nodes=2789
+JCpVvjmnrz? X
+JCpVvY}|Z}? X
+k=11 total=24630887 clique=24629964 coloured=131 none=792 edges=34..34 cover_nodes=3394394
+11 34 24630887
+11 35 15108047
+11 36 8640134
+REBUILD DONE: eleven

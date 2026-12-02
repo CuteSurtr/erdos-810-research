@@ -1,0 +1,80 @@
+== level enumerations
+n=4 k=4 T=6: 0 good graphs with exactly T edges
+l_4_4_6.g6 (0) and e_4_4_6.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 3 levels; last levels {3: (1, 1, 1, 1), 4: (1, 1, 0, 0)}
+n=5 k=5 T=8: 0 good graphs with exactly T edges
+l_5_5_8.g6 (0) and e_5_5_8.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 4 levels; last levels {4: (1, 4, 3, 1), 5: (1, 2, 0, 0)}
+n=6 k=6 T=12: 0 good graphs with exactly T edges
+l_6_6_12.g6 (0) and e_6_6_12.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 5 levels; last levels {5: (2, 13, 8, 2), 6: (2, 1, 0, 0)}
+n=7 k=7 T=15: 0 good graphs with exactly T edges
+l_7_7_15.g6 (0) and e_7_7_15.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 6 levels; last levels {6: (2, 17, 8, 1), 7: (1, 3, 0, 0)}
+n=8 k=8 T=18: 0 good graphs with exactly T edges
+l_8_8_18.g6 (0) and e_8_8_18.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 7 levels; last levels {7: (12, 25, 8, 6), 8: (6, 120, 0, 0)}
+n=9 k=9 T=23: 3 good graphs with exactly T edges
+l_9_9_23.g6 (3) and e_9_9_23.g6 (3): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 8 levels; last levels {8: (27, 344, 236, 43), 9: (43, 85, 24, 3)}
+n=9 k=9 T=24: 0 good graphs with exactly T edges
+l_9_9_24.g6 (0) and e_9_9_24.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 8 levels; last levels {8: (1, 35, 0, 0), 9: (0, 0, 0, 0)}
+n=9 k=10 T=24: 4 good graphs with exactly T edges
+l_9_10_24.g6 (4) and e_9_10_24.g6 (4): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 8 levels; last levels {8: (14, 261, 142, 28), 9: (28, 236, 20, 4)}
+n=9 k=10 T=25: 0 good graphs with exactly T edges
+l_9_10_25.g6 (0) and e_9_10_25.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 8 levels; last levels {8: (14, 2, 0, 0), 9: (0, 0, 0, 0)}
+n=10 k=10 T=30: 2 good graphs with exactly T edges
+l_10_10_30.g6 (2) and e_10_10_30.g6 (2): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 9 levels; last levels {9: (28, 236, 20, 4), 10: (4, 2, 2, 2)}
+n=10 k=10 T=31: 0 good graphs with exactly T edges
+l_10_10_31.g6 (0) and e_10_10_31.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 9 levels; last levels {9: (0, 0, 0, 0), 10: (0, 0, 0, 0)}
+n=10 k=11 T=30: 2 good graphs with exactly T edges
+l_10_11_30.g6 (2) and e_10_11_30.g6 (2): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 9 levels; last levels {9: (62, 590, 209, 37), 10: (37, 18, 2, 2)}
+n=10 k=11 T=31: 0 good graphs with exactly T edges
+l_10_11_31.g6 (0) and e_10_11_31.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 9 levels; last levels {9: (3, 50, 0, 0), 10: (0, 0, 0, 0)}
+n=11 k=11 T=34: 131 good graphs with exactly T edges
+l_11_11_34.g6 (131) and e_11_11_34.g6 (131): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 10 levels; last levels {10: (711, 30490, 9273, 2393), 11: (2393, 18382, 518, 131)}
+n=11 k=11 T=35: 0 good graphs with exactly T edges
+l_11_11_35.g6 (0) and e_11_11_35.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 10 levels; last levels {10: (37, 4016, 115, 37), 11: (37, 2339, 0, 0)}
+n=11 k=12 T=36: 1 good graphs with exactly T edges
+l_11_12_36.g6 (1) and e_11_12_36.g6 (1): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 10 levels; last levels {10: (278, 816, 19, 10), 11: (10, 1428, 3, 1)}
+n=11 k=12 T=37: 0 good graphs with exactly T edges
+l_11_12_37.g6 (0) and e_11_12_37.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 10 levels; last levels {10: (6, 21, 0, 0), 11: (0, 0, 0, 0)}
+n=12 k=12 T=40: 3330 good graphs with exactly T edges
+l_12_12_40.g6 (3330) and e_12_12_40.g6 (3330): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 11 levels; last levels {11: (17567, 290204, 43114, 17472), 12: (17472, 3006070, 12761, 3330)}
+n=12 k=12 T=41: 0 good graphs with exactly T edges
+l_12_12_41.g6 (0) and e_12_12_41.g6 (0): EQUAL up to isomorphism
+   counts (parents, children, good, classes) equal at all 11 levels; last levels {11: (1033, 26475, 953, 184), 12: (184, 67452, 0, 0)}
+l_9_9_23.g6 (3) and lists/optimal_9_9_23.g6 (3): EQUAL up to isomorphism
+k=9 coloured=3 none=0 undecided=0
+c_9_9_23.txt k 9 graphs 3 {'clique': 0, 'colouring': 3, 'none': 0} without certificate: []
+l_9_10_24.g6 (4) and lists/optimal_9_10_24.g6 (4): EQUAL up to isomorphism
+k=10 coloured=4 none=0 undecided=0
+c_9_10_24.txt k 10 graphs 4 {'clique': 0, 'colouring': 4, 'none': 0} without certificate: []
+l_10_10_30.g6 (2) and lists/optimal_10_10_30.g6 (2): EQUAL up to isomorphism
+k=10 coloured=2 none=0 undecided=0
+c_10_10_30.txt k 10 graphs 2 {'clique': 0, 'colouring': 2, 'none': 0} without certificate: []
+l_10_11_30.g6 (2) and lists/optimal_10_11_30.g6 (2): EQUAL up to isomorphism
+k=11 coloured=2 none=0 undecided=0
+c_10_11_30.txt k 11 graphs 2 {'clique': 0, 'colouring': 2, 'none': 0} without certificate: []
+l_11_11_34.g6 (131) and lists/optimal_11_11_34.g6 (131): EQUAL up to isomorphism
+k=11 coloured=131 none=0 undecided=0
+c_11_11_34.txt k 11 graphs 131 {'clique': 0, 'colouring': 131, 'none': 0} without certificate: []
+l_11_12_36.g6 (1) and lists/optimal_11_12_36.g6 (1): EQUAL up to isomorphism
+k=12 coloured=1 none=0 undecided=0
+c_11_12_36.txt k 12 graphs 1 {'clique': 0, 'colouring': 1, 'none': 0} without certificate: []
+l_12_12_40.g6 (3330) and lists/optimal_12_12_40.g6 (3330): EQUAL up to isomorphism
+k=12 coloured=3330 none=0 undecided=0
+c_12_12_40.txt k 12 graphs 3330 {'clique': 0, 'colouring': 3330, 'none': 0} without certificate: []
+REBUILD DONE: levels

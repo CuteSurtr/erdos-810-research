@@ -1,0 +1,14 @@
+== complements
+n=7 missing pairs 7: 5 good graphs
+n=8 missing pairs 11: 45 good graphs
+n=8 missing pairs 10: 0 good graphs
+n=9 missing pairs 13: 3 good graphs
+n=9 missing pairs 12: 0 good graphs
+n=10 missing pairs 15: 2 good graphs
+n=10 missing pairs 14: 0 good graphs
+n=11 missing pairs 21: 131 good graphs
+n=11 missing pairs 20: 0 good graphs
+n=12 missing pairs 26: 3330 good graphs
+n=12 missing pairs 25: 0 good graphs
+n=13 missing pairs 30: 0 good graphs
+REBUILD DONE: complement

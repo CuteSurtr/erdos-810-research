@@ -1,0 +1,69 @@
+== graphs without a clique certificate
+FUxvw n=7 edges=15 k=7 largest clique 6 clauses 609 cadical exit 20 trim exit 20 bytes 4691
+GUZurw n=8 edges=18 k=8 largest clique 7 clauses 865 cadical exit 20 trim exit 20 bytes 12071
+HEjvVp} n=9 edges=23 k=9 largest clique 9 clauses 1643 cadical exit 20 trim exit 20 bytes 11090
+HEh~fV{ n=9 edges=23 k=9 largest clique 9 clauses 1625 cadical exit 20 trim exit 20 bytes 11420
+HEnffX} n=9 edges=23 k=9 largest clique 9 clauses 1670 cadical exit 20 trim exit 20 bytes 10463
+HEnfbzm n=9 edges=23 k=9 largest clique 9 clauses 1697 cadical exit 20 trim exit 20 bytes 11384
+HQjuvp} n=9 edges=23 k=9 largest clique 9 clauses 1598 cadical exit 20 trim exit 20 bytes 19092
+HQjurzy n=9 edges=23 k=9 largest clique 9 clauses 1553 cadical exit 20 trim exit 20 bytes 31718
+HQyurzu n=9 edges=23 k=9 largest clique 9 clauses 1589 cadical exit 20 trim exit 20 bytes 26548
+JCpVvY}|Z}? n=11 edges=35 k=11 largest clique 11 clauses 4688 cadical exit 20 trim exit 20 bytes 50626
+JCpVvjmnrz? n=11 edges=35 k=11 largest clique 11 clauses 4666 cadical exit 20 trim exit 20 bytes 53654
+x00_n7_e15_k7.cnf conflict clauses replaced 84
+x00_n7_e15_k7 weakened: cadical exit 10 (10 = satisfiable)
+x01_n8_e18_k8.cnf conflict clauses replaced 105
+x01_n8_e18_k8 weakened: cadical exit 10 (10 = satisfiable)
+x02_n9_e23_k9.cnf conflict clauses replaced 179
+x02_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x03_n9_e23_k9.cnf conflict clauses replaced 177
+x03_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x04_n9_e23_k9.cnf conflict clauses replaced 182
+x04_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x05_n9_e23_k9.cnf conflict clauses replaced 185
+x05_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x06_n9_e23_k9.cnf conflict clauses replaced 174
+x06_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x07_n9_e23_k9.cnf conflict clauses replaced 169
+x07_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x08_n9_e23_k9.cnf conflict clauses replaced 173
+x08_n9_e23_k9 weakened: cadical exit 10 (10 = satisfiable)
+x09_n11_e35_k11.cnf conflict clauses replaced 422
+x09_n11_e35_k11 weakened: cadical exit 10 (10 = satisfiable)
+x10_n11_e35_k11.cnf conflict clauses replaced 420
+x10_n11_e35_k11 weakened: cadical exit 10 (10 = satisfiable)
+accept	x00_n7_e15_k7	verified_lines=1
+reject	x00_n7_e15_k7_cut	verified_lines=0
+reject	x00_n7_e15_k7_weak	verified_lines=0
+accept	x01_n8_e18_k8	verified_lines=1
+reject	x01_n8_e18_k8_cut	verified_lines=0
+reject	x01_n8_e18_k8_weak	verified_lines=0
+accept	x02_n9_e23_k9	verified_lines=1
+reject	x02_n9_e23_k9_cut	verified_lines=0
+reject	x02_n9_e23_k9_weak	verified_lines=0
+accept	x03_n9_e23_k9	verified_lines=1
+reject	x03_n9_e23_k9_cut	verified_lines=0
+reject	x03_n9_e23_k9_weak	verified_lines=0
+accept	x04_n9_e23_k9	verified_lines=1
+reject	x04_n9_e23_k9_cut	verified_lines=0
+reject	x04_n9_e23_k9_weak	verified_lines=0
+accept	x05_n9_e23_k9	verified_lines=1
+reject	x05_n9_e23_k9_cut	verified_lines=0
+reject	x05_n9_e23_k9_weak	verified_lines=0
+accept	x06_n9_e23_k9	verified_lines=1
+reject	x06_n9_e23_k9_cut	verified_lines=0
+reject	x06_n9_e23_k9_weak	verified_lines=0
+accept	x07_n9_e23_k9	verified_lines=1
+reject	x07_n9_e23_k9_cut	verified_lines=0
+reject	x07_n9_e23_k9_weak	verified_lines=0
+accept	x08_n9_e23_k9	verified_lines=1
+reject	x08_n9_e23_k9_cut	verified_lines=0
+reject	x08_n9_e23_k9_weak	verified_lines=0
+accept	x09_n11_e35_k11	verified_lines=1
+reject	x09_n11_e35_k11_cut	verified_lines=0
+reject	x09_n11_e35_k11_weak	verified_lines=0
+accept	x10_n11_e35_k11	verified_lines=1
+reject	x10_n11_e35_k11_cut	verified_lines=0
+reject	x10_n11_e35_k11_weak	verified_lines=0
+DONE
+REBUILD DONE: xgraphs

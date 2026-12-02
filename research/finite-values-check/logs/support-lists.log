@@ -1,0 +1,19 @@
+n12_e40: k=12 coloured=3330 none=0 undecided=0
+sup_n12_e40.txt k 12 graphs 3330 {'clique': 0, 'colouring': 3330, 'none': 0} 
+n11_e34: k=11 coloured=131 none=0 undecided=0
+sup_n11_e34.txt k 11 graphs 131 {'clique': 0, 'colouring': 131, 'none': 0} 
+n13_k12: k=12 coloured=97 none=0 undecided=0
+sup_n13_k12.txt k 12 graphs 97 {'clique': 0, 'colouring': 97, 'none': 0} 
+n14_k12: k=12 coloured=3 none=0 undecided=0
+sup_n14_k12.txt k 12 graphs 3 {'clique': 0, 'colouring': 3, 'none': 0} 
+n14_e55: k=14 coloured=52 none=0 undecided=0
+sup_n14_e55.txt k 14 graphs 52 {'clique': 0, 'colouring': 52, 'none': 0} 
+n15_k16: k=16 coloured=1 none=0 undecided=0
+sup_n15_k16.txt k 16 graphs 1 {'clique': 0, 'colouring': 1, 'none': 0} 
+n13_k14: k=14 coloured=6 none=0 undecided=0
+sup_n13_k14.txt k 14 graphs 6 {'clique': 0, 'colouring': 6, 'none': 0} 
+n14_k13: k=13 coloured=3 none=0 undecided=0
+sup_n14_k13.txt k 13 graphs 3 {'clique': 0, 'colouring': 3, 'none': 0} 
+n15_k15: k=15 coloured=1 none=0 undecided=0
+sup_n15_k15.txt k 15 graphs 1 {'clique': 0, 'colouring': 1, 'none': 0} 
+bash run_support_lists.sh  6.96s user 0.11s system 99% cpu 7.118 total

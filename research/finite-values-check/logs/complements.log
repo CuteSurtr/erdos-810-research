@@ -1,0 +1,45 @@
+n=11 missing pairs=20 edges=35 k=11: lines 0
+prune3 k=11 graphs kept at the end 0, not tested because of more than 64 edges 0
+  vertices  5 tested 4 clique 0 search 0
+  vertices  6 tested 14 clique 6 search 0
+  vertices  7 tested 30 clique 10 search 0
+  vertices  8 tested 66 clique 20 search 0
+  vertices  9 tested 101 clique 56 search 8
+  vertices 10 tested 194 clique 113 search 44
+  vertices 11 tested 852 clique 851 search 1
+user 0.00
+n=12 missing pairs=25 edges=41 k=12: lines 0
+prune3 k=12 graphs kept at the end 0, not tested because of more than 64 edges 0
+  vertices  5 tested 4 clique 0 search 0
+  vertices  6 tested 14 clique 3 search 0
+  vertices  7 tested 45 clique 11 search 0
+  vertices  8 tested 117 clique 29 search 0
+  vertices  9 tested 405 clique 109 search 18
+  vertices 10 tested 1914 clique 693 search 350
+  vertices 11 tested 1913 clique 1402 search 327
+  vertices 12 tested 36952 clique 36778 search 174
+user 0.27
+n=12 missing pairs=26 edges=40 k=12: lines 3330
+prune3 k=12 graphs kept at the end 3330, not tested because of more than 64 edges 0
+  vertices  5 tested 7 clique 0 search 0
+  vertices  6 tested 20 clique 3 search 0
+  vertices  7 tested 79 clique 11 search 0
+  vertices  8 tested 255 clique 44 search 0
+  vertices  9 tested 2121 clique 290 search 29
+  vertices 10 tested 7917 clique 1753 search 728
+  vertices 11 tested 77332 clique 48745 search 11618
+  vertices 12 tested 1314740 clique 1254370 search 57040
+user 30.18
+n=13 missing pairs=30 edges=48 k=13: lines 0
+prune3 k=13 graphs kept at the end 0, not tested because of more than 64 edges 0
+  vertices  5 tested 4 clique 0 search 0
+  vertices  6 tested 14 clique 2 search 0
+  vertices  7 tested 53 clique 12 search 0
+  vertices  8 tested 170 clique 35 search 0
+  vertices  9 tested 1337 clique 255 search 25
+  vertices 10 tested 9391 clique 2063 search 658
+  vertices 11 tested 84113 clique 49138 search 12753
+  vertices 12 tested 596784 clique 435003 search 138237
+  vertices 13 tested 969052 clique 961479 search 7573
+user 117.38
+G3DONE

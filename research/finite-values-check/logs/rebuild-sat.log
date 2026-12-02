@@ -1,0 +1,174 @@
+== formulas
+== enc1 n=4 e=6 k=4
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=2187
+lrat-trim exit=20 trimmed_bytes=2650
+== enc2 n=4 e=6 k=4
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=2121
+lrat-trim exit=20 trimmed_bytes=1589
+== enc3 n=4 e=6 k=4
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=1533
+lrat-trim exit=20 trimmed_bytes=1875
+== enc1 n=5 e=8 k=5
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=7599
+lrat-trim exit=20 trimmed_bytes=10010
+== enc2 n=5 e=8 k=5
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=8371
+lrat-trim exit=20 trimmed_bytes=7797
+== enc3 n=5 e=8 k=5
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=3721
+lrat-trim exit=20 trimmed_bytes=6308
+== enc1 n=6 e=12 k=6
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=14794
+lrat-trim exit=20 trimmed_bytes=19616
+== enc2 n=6 e=12 k=6
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=15183
+lrat-trim exit=20 trimmed_bytes=14957
+== enc3 n=6 e=12 k=6
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=19095
+lrat-trim exit=20 trimmed_bytes=28229
+== enc1 n=7 e=15 k=7
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=117441
+lrat-trim exit=20 trimmed_bytes=103406
+== enc2 n=7 e=15 k=7
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=118104
+lrat-trim exit=20 trimmed_bytes=98987
+== enc3 n=7 e=15 k=7
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=232726
+lrat-trim exit=20 trimmed_bytes=230112
+== enc1 n=8 e=18 k=8
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=9010473
+lrat-trim exit=20 trimmed_bytes=7085863
+== enc2 n=8 e=18 k=8
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=8875751
+lrat-trim exit=20 trimmed_bytes=6389399
+== enc3 n=8 e=18 k=8
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=16550770
+lrat-trim exit=20 trimmed_bytes=13727940
+== enc1 n=9 e=24 k=9
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=26497066
+lrat-trim exit=20 trimmed_bytes=20844398
+== enc2 n=9 e=24 k=9
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=26841864
+lrat-trim exit=20 trimmed_bytes=21344719
+== enc3 n=9 e=24 k=9
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=175607335
+lrat-trim exit=20 trimmed_bytes=128507486
+== enc1 n=9 e=25 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=14992611
+lrat-trim exit=20 trimmed_bytes=12382831
+== enc2 n=9 e=25 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=18225298
+lrat-trim exit=20 trimmed_bytes=14324717
+== enc3 n=9 e=25 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=139019422
+lrat-trim exit=20 trimmed_bytes=109395846
+== enc1 n=10 e=31 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=94267496
+lrat-trim exit=20 trimmed_bytes=71761478
+== enc2 n=10 e=31 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=100067090
+lrat-trim exit=20 trimmed_bytes=78029224
+== enc3 n=10 e=31 k=10
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=83426676
+lrat-trim exit=20 trimmed_bytes=51304051
+enc1_n10_e31_k10.cnf: OK
+enc1_n4_e6_k4.cnf: OK
+enc1_n5_e8_k5.cnf: OK
+enc1_n6_e12_k6.cnf: OK
+enc1_n7_e15_k7.cnf: OK
+enc1_n8_e18_k8.cnf: OK
+enc1_n9_e24_k9.cnf: OK
+enc1_n9_e25_k10.cnf: OK
+enc2_n10_e31_k10.cnf: OK
+enc2_n4_e6_k4.cnf: OK
+enc2_n5_e8_k5.cnf: OK
+enc2_n6_e12_k6.cnf: OK
+enc2_n7_e15_k7.cnf: OK
+enc2_n8_e18_k8.cnf: OK
+enc2_n9_e24_k9.cnf: OK
+enc2_n9_e25_k10.cnf: OK
+enc3_n10_e31_k10.cnf: OK
+enc3_n4_e6_k4.cnf: OK
+enc3_n5_e8_k5.cnf: OK
+enc3_n6_e12_k6.cnf: OK
+enc3_n7_e15_k7.cnf: OK
+enc3_n8_e18_k8.cnf: OK
+enc3_n9_e24_k9.cnf: OK
+enc3_n9_e25_k10.cnf: OK
+enc1_n10_e31_k10 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc1_n9_e24_k9 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc1_n9_e25_k10 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc2_n10_e31_k10 weakened formula: clauses replaced 1290 cadical exit 10 (10 = satisfiable)
+enc2_n9_e24_k9 weakened formula: clauses replaced 887 cadical exit 10 (10 = satisfiable)
+enc2_n9_e25_k10 weakened formula: clauses replaced 816 cadical exit 10 (10 = satisfiable)
+enc3_n10_e31_k10 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc3_n9_e24_k9 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc3_n9_e25_k10 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+accept	enc1_n10_e31_k10	verified_lines=1
+accept	enc1_n4_e6_k4	verified_lines=1
+accept	enc1_n5_e8_k5	verified_lines=1
+accept	enc1_n6_e12_k6	verified_lines=1
+accept	enc1_n7_e15_k7	verified_lines=1
+accept	enc1_n8_e18_k8	verified_lines=1
+accept	enc1_n9_e24_k9	verified_lines=1
+accept	enc1_n9_e25_k10	verified_lines=1
+accept	enc2_n10_e31_k10	verified_lines=1
+accept	enc2_n4_e6_k4	verified_lines=1
+accept	enc2_n5_e8_k5	verified_lines=1
+accept	enc2_n6_e12_k6	verified_lines=1
+accept	enc2_n7_e15_k7	verified_lines=1
+accept	enc2_n8_e18_k8	verified_lines=1
+accept	enc2_n9_e24_k9	verified_lines=1
+accept	enc2_n9_e25_k10	verified_lines=1
+accept	enc3_n10_e31_k10	verified_lines=1
+accept	enc3_n4_e6_k4	verified_lines=1
+accept	enc3_n5_e8_k5	verified_lines=1
+accept	enc3_n6_e12_k6	verified_lines=1
+accept	enc3_n7_e15_k7	verified_lines=1
+accept	enc3_n8_e18_k8	verified_lines=1
+accept	enc3_n9_e24_k9	verified_lines=1
+accept	enc3_n9_e25_k10	verified_lines=1
+reject	enc1_n10_e31_k10_cut	verified_lines=0
+reject	enc1_n10_e31_k10_hint	verified_lines=0
+reject	enc1_n10_e31_k10_flip	verified_lines=0
+reject	enc1_n10_e31_k10_weak	verified_lines=0
+reject	enc1_n9_e24_k9_cut	verified_lines=0
+reject	enc1_n9_e24_k9_hint	verified_lines=0
+reject	enc1_n9_e24_k9_flip	verified_lines=0
+reject	enc1_n9_e24_k9_weak	verified_lines=0
+reject	enc1_n9_e25_k10_cut	verified_lines=0
+reject	enc1_n9_e25_k10_hint	verified_lines=0
+reject	enc1_n9_e25_k10_flip	verified_lines=0
+reject	enc1_n9_e25_k10_weak	verified_lines=0
+reject	enc2_n10_e31_k10_cut	verified_lines=0
+reject	enc2_n10_e31_k10_hint	verified_lines=0
+reject	enc2_n10_e31_k10_flip	verified_lines=0
+reject	enc2_n10_e31_k10_weak	verified_lines=0
+reject	enc2_n9_e24_k9_cut	verified_lines=0
+reject	enc2_n9_e24_k9_hint	verified_lines=0
+reject	enc2_n9_e24_k9_flip	verified_lines=0
+reject	enc2_n9_e24_k9_weak	verified_lines=0
+reject	enc2_n9_e25_k10_cut	verified_lines=0
+reject	enc2_n9_e25_k10_hint	verified_lines=0
+reject	enc2_n9_e25_k10_flip	verified_lines=0
+reject	enc2_n9_e25_k10_weak	verified_lines=0
+reject	enc3_n10_e31_k10_cut	verified_lines=0
+reject	enc3_n10_e31_k10_hint	verified_lines=0
+reject	enc3_n10_e31_k10_flip	verified_lines=0
+reject	enc3_n10_e31_k10_weak	verified_lines=0
+reject	enc3_n9_e24_k9_cut	verified_lines=0
+reject	enc3_n9_e24_k9_hint	verified_lines=0
+reject	enc3_n9_e24_k9_flip	verified_lines=0
+reject	enc3_n9_e24_k9_weak	verified_lines=0
+reject	enc3_n9_e25_k10_cut	verified_lines=0
+reject	enc3_n9_e25_k10_hint	verified_lines=0
+reject	enc3_n9_e25_k10_flip	verified_lines=0
+reject	enc3_n9_e25_k10_weak	verified_lines=0
+reject	cross_enc1_proof_for_enc2_n9_e24	verified_lines=0
+reject	cross_n9_e24_proof_for_n9_e25	verified_lines=0
+DONE
+27 satisfiable formulas decoded
+cyclic: total 0 invalid 0 not_rainbow 0 proper 0
+edges: total 27 invalid 0 not_rainbow 0 proper 11
+{'edges': {'total': 27, 'invalid': 0, 'not_rainbow': 0, 'proper': 11}}
+REBUILD DONE: sat

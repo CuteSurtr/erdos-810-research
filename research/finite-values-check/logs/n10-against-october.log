@@ -1,0 +1,14 @@
+n=4 e=5 graphs=1 list_vs_archive=same results_vs_archive=same k=4 total=1 clique=0 good=1 nocol=0 dsatur_nodes=6
+n=4 e=6 graphs=1 list_vs_archive=same results_vs_archive=same k=4 total=1 clique=1 good=0 nocol=0 dsatur_nodes=0
+n=5 e=7 graphs=4 list_vs_archive=same results_vs_archive=same k=5 total=4 clique=3 good=1 nocol=0 dsatur_nodes=8
+n=5 e=8 graphs=2 list_vs_archive=same results_vs_archive=same k=5 total=2 clique=2 good=0 nocol=0 dsatur_nodes=0
+n=6 e=11 graphs=9 list_vs_archive=same results_vs_archive=same k=6 total=9 clique=8 good=1 nocol=0 dsatur_nodes=12
+n=6 e=12 graphs=5 list_vs_archive=same results_vs_archive=same k=6 total=5 clique=5 good=0 nocol=0 dsatur_nodes=0
+n=7 e=14 graphs=65 list_vs_archive=same results_vs_archive=same k=7 total=65 clique=60 good=5 nocol=0 dsatur_nodes=78
+n=7 e=15 graphs=41 list_vs_archive=same results_vs_archive=same k=7 total=41 clique=40 good=0 nocol=1 dsatur_nodes=28
+n=8 e=17 graphs=980 list_vs_archive=same results_vs_archive=same k=8 total=980 clique=935 good=45 nocol=0 dsatur_nodes=830
+n=8 e=18 graphs=663 list_vs_archive=same results_vs_archive=same k=8 total=663 clique=662 good=0 nocol=1 dsatur_nodes=92
+n=9 e=23 graphs=10120 list_vs_archive=same results_vs_archive=same k=9 total=10120 clique=10110 good=3 nocol=7 dsatur_nodes=1067
+n=9 e=24 graphs=5995 list_vs_archive=same results_vs_archive=same k=9 total=5995 clique=5995 good=0 nocol=0 dsatur_nodes=0
+n=10 e=30 graphs=136433 list_vs_archive=same results_vs_archive=same k=10 total=136433 clique=136431 good=2 nocol=0 dsatur_nodes=62
+n=10 e=31 graphs=71318 list_vs_archive=same results_vs_archive=same k=10 total=71318 clique=71318 good=0 nocol=0 dsatur_nodes=0

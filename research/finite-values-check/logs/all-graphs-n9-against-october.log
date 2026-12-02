@@ -1,0 +1,8 @@
+all graphs n=2 k=2: colourings_against_october=same (other lines: october 0, now 0 DSAT lines) counts_against_october=same decide2: k=2 total=2 clique=0 coloured=2 none=0 edges=0..1 cover_nodes=1
+all graphs n=3 k=3: colourings_against_october=same (other lines: october 0, now 0 DSAT lines) counts_against_october=same decide2: k=3 total=4 clique=0 coloured=4 none=0 edges=0..3 cover_nodes=6
+all graphs n=4 k=4: colourings_against_october=same (other lines: october 0, now 0 DSAT lines) counts_against_october=same decide2: k=4 total=11 clique=1 coloured=10 none=0 edges=0..6 cover_nodes=27
+all graphs n=5 k=5: colourings_against_october=same (other lines: october 0, now 0 DSAT lines) counts_against_october=same decide2: k=5 total=34 clique=9 coloured=25 none=0 edges=0..10 cover_nodes=102
+all graphs n=6 k=6: colourings_against_october=same (other lines: october 0, now 0 DSAT lines) counts_against_october=same decide2: k=6 total=156 clique=29 coloured=127 none=0 edges=0..15 cover_nodes=853
+all graphs n=7 k=7: colourings_against_october=same (other lines: october 0, now 1 DSAT lines) counts_against_october=same decide2: k=7 total=1044 clique=341 coloured=702 none=1 edges=0..21 cover_nodes=6485
+all graphs n=8 k=8: colourings_against_october=same (other lines: october 0, now 1 DSAT lines) counts_against_october=same decide2: k=8 total=12346 clique=5338 coloured=7007 none=1 edges=0..28 cover_nodes=85643
+all graphs n=9 k=9: colourings_against_october=same (other lines: october 0, now 463 DSAT lines) counts_against_october=same decide2: k=9 total=274668 clique=117315 coloured=156890 none=463 edges=0..36 cover_nodes=2669682

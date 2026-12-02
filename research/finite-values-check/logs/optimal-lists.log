@@ -1,0 +1,13 @@
+all graphs + decide2: 9_23.g6 (3) and levels2: 9_23.g6 (3): EQUAL up to isomorphism
+all graphs + decide2: 9_23.g6 (3) and October: extremal_n9_e23.g6 (3): EQUAL up to isomorphism
+all graphs + decide2: 10_30.g6 (2) and levels2: 10_30.g6 (2): EQUAL up to isomorphism
+all graphs + decide2: 10_30.g6 (2) and October: extremal_n10_e30.g6 (2): EQUAL up to isomorphism
+all graphs + decide2: 11_34.g6 (131) and levels2: 11_34.g6 (131): EQUAL up to isomorphism
+all graphs + decide2: 11_34.g6 (131) and pruned (geng810): 11_34 (131): EQUAL up to isomorphism
+all graphs + decide2: 11_34.g6 (131) and October: extremal_n11_e34.g6 (131): EQUAL up to isomorphism
+all graphs + decide2: 11_34.g6 (131) and prune3 on complements: 11_21.g6 (131): EQUAL up to isomorphism
+levels2: 12_40.g6 (3330) and ext: 12_40.g6 (3330): EQUAL up to isomorphism
+levels2: 12_40.g6 (3330) and October: extremal_n12_e40.g6 (3330): EQUAL up to isomorphism
+levels2: 12_40.g6 (3330) and prune3 on complements: 12_26.g6 (3330): EQUAL up to isomorphism
+control, the list without its last 330 graphs:
+ext/short.g6 (3000) and prune3 on complements: 12_26.g6 (3330): DIFFERENT

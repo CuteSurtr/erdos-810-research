@@ -1,0 +1,18 @@
+>P prune_calls=41369 prune_rejects=39894 >Z 0 graphs generated in 0.48 sec (public checker A, n=12, 25 missing pairs)
+>Z 3330 graphs generated in 34.48 sec (public checker A, n=12, 26 missing pairs)
+>Z 0 graphs generated in 120.70 sec (public checker A, n=13, 30 missing pairs)
+level 2: at least 1 edges, parents 1, children 1, refuted by a clique 0, by search 0, good 1, classes 1
+level 3: at least 3 edges, parents 1, children 1, refuted by a clique 0, by search 0, good 1, classes 1
+level 4: at least 5 edges, parents 1, children 4, refuted by a clique 0, by search 0, good 4, classes 2
+level 5: at least 8 edges, parents 2, children 13, refuted by a clique 0, by search 0, good 13, classes 4
+level 6: at least 11 edges, parents 4, children 71, refuted by a clique 6, by search 0, good 65, classes 16
+level 7: at least 15 edges, parents 16, children 240, refuted by a clique 37, by search 0, good 203, classes 50
+level 8: at least 19 edges, parents 50, children 1293, refuted by a clique 110, by search 0, good 1183, classes 300
+level 9: at least 24 edges, parents 300, children 5184, refuted by a clique 1563, by search 91, good 3530, classes 1057
+level 10: at least 29 edges, parents 1057, children 72069, refuted by a clique 31637, by search 3053, good 37379, classes 10972
+level 11: at least 35 edges, parents 10972, children 305983, refuted by a clique 203252, by search 37341, good 65390, classes 22512
+level 12: at least 41 edges, parents 22512, children 5965301, refuted by a clique 5227117, by search 648589, good 89595, classes 28158
+level 13: at least 48 edges (exactly), parents 28158, children 2380882, refuted by a clique 2344582, by search 36300, good 0, classes 0
+n=13 k=13 T=48: 0 good graphs with exactly T edges
+user 569.22
+N13DONE

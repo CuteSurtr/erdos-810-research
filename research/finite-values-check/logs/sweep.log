@@ -1,0 +1,3 @@
+{'files': 21502, 'distinct contents': 13448, 'tables2': 105204, 'tables2 without order': 1334, 'pairs that are not orbit lists (other tables)': 317, 'tables3': 7465, 'tables3 without order': 94, 'edge tables': 7371, 'pairs that are not orbits': 2, 'orbit tables': 103551}
+distinct keys found 107331 of which known 107282 ; new edge lists 49 new orbit lists 0 ; known keys not met by the sweep 42
+done

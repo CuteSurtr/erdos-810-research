@@ -1,0 +1,18 @@
+level 9 FINAL: f=24 parents=28 cand=236 good=20 unique=4 (merged 4 -> 4 unique) 
+n=9 k=10 T=24: 4 good graphs with exactly T edges
+p2/ext/lv_9_10_24.g6 (4) and p2/ext/ex_9_10_24.g6 (4): EQUAL up to isomorphism
+level 9 FINAL: f=25 parents=0 cand=0 good=0 unique=0 (merged 0 -> 0 unique) 
+n=9 k=10 T=25: 0 good graphs with exactly T edges
+p2/ext/lv_9_10_25.g6 (0) and p2/ext/ex_9_10_25.g6 (0): EQUAL up to isomorphism
+level 10 FINAL: f=30 parents=37 cand=18 good=2 unique=2 (merged 2 -> 2 unique) 
+n=10 k=11 T=30: 2 good graphs with exactly T edges
+p2/ext/lv_10_11_30.g6 (2) and p2/ext/ex_10_11_30.g6 (2): EQUAL up to isomorphism
+level 10 FINAL: f=31 parents=0 cand=0 good=0 unique=0 (merged 0 -> 0 unique) 
+n=10 k=11 T=31: 0 good graphs with exactly T edges
+p2/ext/lv_10_11_31.g6 (0) and p2/ext/ex_10_11_31.g6 (0): EQUAL up to isomorphism
+level 11 FINAL: f=36 parents=10 cand=1428 good=3 unique=1 (merged 1 -> 1 unique) 
+n=11 k=12 T=36: 1 good graphs with exactly T edges
+p2/ext/lv_11_12_36.g6 (1) and p2/ext/ex_11_12_36.g6 (1): EQUAL up to isomorphism
+level 11 FINAL: f=37 parents=0 cand=0 good=0 unique=0 (merged 0 -> 0 unique) 
+n=11 k=12 T=37: 0 good graphs with exactly T edges
+p2/ext/lv_11_12_37.g6 (0) and p2/ext/ex_11_12_37.g6 (0): EQUAL up to isomorphism

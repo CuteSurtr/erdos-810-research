@@ -1,0 +1,12 @@
+first ledger: cyclic entries 103543 missing here 0 n, edges or cycles different 0
+second ledger: cyclic entries 103543 missing here 0 n, edges or cycles different 0
+first ledger: edge lists 1281 missing or different 0
+second ledger: edge lists 3087 missing or different 0
+edge lists here 3781 ; in both ledgers 811 ; in neither (construction inputs of the first ledger) 224
+extension input places in the first ledger 559 ; with no matching (n, k, edges, cycles) here 0
+cyclic: palette k = n in all True ; all colours used in all True ; n from 12 to 100
+edge lists: k = n 2856 , k = n+1 918 , other k > n 7 ; k from 6 to 512
+edge lists with k > n: smallest and largest colours used minus n -3 5
+proper colourings: cyclic 103543 of 103543 ; edge lists 3199 of 3781
+rainbow: cyclic 103543 ; edge lists 3781 ; total 4-cycles checked 1498340743
+DIFFERENCES 0

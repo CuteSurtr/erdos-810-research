@@ -1,0 +1,52 @@
+== formulas with eleven colours (proofs of about 300 MB)
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=392589489
+lrat-trim exit=20 trimmed_bytes=299498952
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=457281235
+lrat-trim exit=20 trimmed_bytes=332046329
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=327010485
+lrat-trim exit=20 trimmed_bytes=221070998
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=67380970
+lrat-trim exit=20 trimmed_bytes=51481035
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=63310321
+lrat-trim exit=20 trimmed_bytes=48567175
+cadical exit=20 s UNSATISFIABLE raw_lrat_bytes=55744011
+lrat-trim exit=20 trimmed_bytes=40781053
+enc1_n10_e31_k11.cnf: OK
+enc1_n10_e32_k11.cnf: OK
+enc2_n10_e31_k11.cnf: OK
+enc2_n10_e32_k11.cnf: OK
+enc3_n10_e31_k11.cnf: OK
+enc3_n10_e32_k11.cnf: OK
+accept	enc1_n10_e31_k11	verified_lines=1
+reject	enc1_n10_e31_k11_cut	verified_lines=0
+accept	enc1_n10_e32_k11	verified_lines=1
+reject	enc1_n10_e32_k11_cut	verified_lines=0
+accept	enc2_n10_e31_k11	verified_lines=1
+reject	enc2_n10_e31_k11_cut	verified_lines=0
+accept	enc2_n10_e32_k11	verified_lines=1
+reject	enc2_n10_e32_k11_cut	verified_lines=0
+accept	enc3_n10_e31_k11	verified_lines=1
+reject	enc3_n10_e31_k11_cut	verified_lines=0
+accept	enc3_n10_e32_k11	verified_lines=1
+reject	enc3_n10_e32_k11_cut	verified_lines=0
+DONE
+enc1_n10_e32_k11 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+enc2_n10_e32_k11 weakened formula: clauses replaced 1201 cadical exit 10 (10 = satisfiable)
+enc3_n10_e32_k11 weakened formula: clauses replaced 1 cadical exit 10 (10 = satisfiable)
+accept	enc1_n10_e32_k11	verified_lines=1
+accept	enc2_n10_e32_k11	verified_lines=1
+accept	enc3_n10_e32_k11	verified_lines=1
+reject	enc1_n10_e32_k11_cut	verified_lines=0
+reject	enc1_n10_e32_k11_hint	verified_lines=0
+reject	enc1_n10_e32_k11_flip	verified_lines=0
+reject	enc1_n10_e32_k11_weak	verified_lines=0
+reject	enc2_n10_e32_k11_cut	verified_lines=0
+reject	enc2_n10_e32_k11_hint	verified_lines=0
+reject	enc2_n10_e32_k11_flip	verified_lines=0
+reject	enc2_n10_e32_k11_weak	verified_lines=0
+reject	enc3_n10_e32_k11_cut	verified_lines=0
+reject	enc3_n10_e32_k11_hint	verified_lines=0
+reject	enc3_n10_e32_k11_flip	verified_lines=0
+reject	enc3_n10_e32_k11_weak	verified_lines=0
+DONE
+REBUILD DONE: sat11

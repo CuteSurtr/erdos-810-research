@@ -1,0 +1,11 @@
+# fresh runs of the October programs for n = 11 compared with the October files (the decisions of decide2 for n = 11 are in rebuild-eleven.log)
+pruned (archived geng810) e=36 graphs=0 list_vs_archive=same counts_vs_archive=same
+pruned (archived geng810) e=35 graphs=0 list_vs_archive=same counts_vs_archive=same
+pruned (archived geng810) e=34 graphs=131 list_vs_archive=same counts_vs_archive=same
+pruned (archived gengp) e=34:34 >PRUNE calls=9916037 rejected=8711159 >Z 131 graphs generated  
+pruned (archived gengp) e=35:55 >PRUNE calls=5262554 rejected=4650239 >Z 0 graphs generated  
+unpruned e=35 shards with logs equal to the archive: 64 of 64
+unpruned e=35, archived methods A and B: {'A.badclique': 15108045, 'A.baddsat': 2, 'A.good': 0, 'A.max': 1152, 'A.sum': 1152, 'A.toobig': 0, 'A.total': 15108047, 'B.badclique': 15108045, 'B.badcolour': 2, 'B.disagree': 0, 'B.good': 0, 'B.max': 54405, 'B.sum': 54405, 'B.toobig': 0, 'B.total': 15108047}
+# completeness of the 35-edge list (isocheck, 15,108,047 = Burnside count)
+n=11 e=35 lines=15108047 wrong_size=0 invariant_values=15108047 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=155754
+11 34 24630887 ; 11 35 15108047 ; 11 36 8640134 (Burnside counts)

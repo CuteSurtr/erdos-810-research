@@ -1,0 +1,124 @@
+### accept enc1_n10_e31_k10
+s VERIFIED UNSAT
+### accept enc1_n4_e6_k4
+s VERIFIED UNSAT
+### accept enc1_n5_e8_k5
+s VERIFIED UNSAT
+### accept enc1_n6_e12_k6
+s VERIFIED UNSAT
+### accept enc1_n7_e15_k7
+s VERIFIED UNSAT
+### accept enc1_n8_e18_k8
+s VERIFIED UNSAT
+### accept enc1_n9_e24_k9
+s VERIFIED UNSAT
+### accept enc1_n9_e25_k10
+s VERIFIED UNSAT
+### accept enc2_n10_e31_k10
+s VERIFIED UNSAT
+### accept enc2_n4_e6_k4
+s VERIFIED UNSAT
+### accept enc2_n5_e8_k5
+s VERIFIED UNSAT
+### accept enc2_n6_e12_k6
+s VERIFIED UNSAT
+### accept enc2_n7_e15_k7
+s VERIFIED UNSAT
+### accept enc2_n8_e18_k8
+s VERIFIED UNSAT
+### accept enc2_n9_e24_k9
+s VERIFIED UNSAT
+### accept enc2_n9_e25_k10
+s VERIFIED UNSAT
+### accept enc3_n10_e31_k10
+s VERIFIED UNSAT
+### accept enc3_n4_e6_k4
+s VERIFIED UNSAT
+### accept enc3_n5_e8_k5
+s VERIFIED UNSAT
+### accept enc3_n6_e12_k6
+s VERIFIED UNSAT
+### accept enc3_n7_e15_k7
+s VERIFIED UNSAT
+### accept enc3_n8_e18_k8
+s VERIFIED UNSAT
+### accept enc3_n9_e24_k9
+s VERIFIED UNSAT
+### accept enc3_n9_e25_k10
+s VERIFIED UNSAT
+### reject enc1_n10_e31_k10_cut
+c empty clause not derived at end of proof
+### reject enc1_n10_e31_k10_hint
+c Checking failed at line: 237800. Reason: pivot must be non-zero
+### reject enc1_n10_e31_k10_flip
+c Checking failed at line: 237798. Reason: clause index has no reduction sequence: 161491
+### reject enc1_n10_e31_k10_weak
+c Checking failed at line: 1. Reason: clause not empty or singleton after reduction
+### reject enc1_n9_e24_k9_cut
+c empty clause not derived at end of proof
+### reject enc1_n9_e24_k9_hint
+c Checking failed at line: 84598. Reason: pivot must be non-zero
+### reject enc1_n9_e24_k9_flip
+c Checking failed at line: 84596. Reason: clause index has no reduction sequence: 65968
+### reject enc1_n9_e24_k9_weak
+c Checking failed at line: 1. Reason: clause not empty or singleton after reduction
+### reject enc1_n9_e25_k10_cut
+c empty clause not derived at end of proof
+### reject enc1_n9_e25_k10_hint
+c Checking failed at line: 57218. Reason: pivot must be non-zero
+### reject enc1_n9_e25_k10_flip
+c Checking failed at line: 57216. Reason: clause index has no reduction sequence: 49537
+### reject enc1_n9_e25_k10_weak
+c Checking failed at line: 1. Reason: clause not empty or singleton after reduction
+### reject enc2_n10_e31_k10_cut
+c empty clause not derived at end of proof
+### reject enc2_n10_e31_k10_hint
+c Checking failed at line: 249676. Reason: pivot must be non-zero
+### reject enc2_n10_e31_k10_flip
+c Checking failed at line: 249674. Reason: clause index has no reduction sequence: 175449
+### reject enc2_n10_e31_k10_weak
+c Checking failed at line: 655. Reason: clause not empty or singleton after reduction
+### reject enc2_n9_e24_k9_cut
+c empty clause not derived at end of proof
+### reject enc2_n9_e24_k9_hint
+c Checking failed at line: 83666. Reason: pivot must be non-zero
+### reject enc2_n9_e24_k9_flip
+c Checking failed at line: 83664. Reason: clause not empty or singleton after reduction
+### reject enc2_n9_e24_k9_weak
+c Checking failed at line: 477. Reason: clause not empty or singleton after reduction
+### reject enc2_n9_e25_k10_cut
+c empty clause not derived at end of proof
+### reject enc2_n9_e25_k10_hint
+c Checking failed at line: 56935. Reason: pivot must be non-zero
+### reject enc2_n9_e25_k10_flip
+c Checking failed at line: 56933. Reason: clause index has no reduction sequence: 3907
+### reject enc2_n9_e25_k10_weak
+c Checking failed at line: 495. Reason: clause not empty or singleton after reduction
+### reject enc3_n10_e31_k10_cut
+c empty clause not derived at end of proof
+### reject enc3_n10_e31_k10_hint
+c Checking failed at line: 165011. Reason: pivot must be non-zero
+### reject enc3_n10_e31_k10_flip
+c Checking failed at line: 165009. Reason: clause index has no reduction sequence: 145800
+### reject enc3_n10_e31_k10_weak
+c Checking failed at line: 217. Reason: clause not empty or singleton after reduction
+### reject enc3_n9_e24_k9_cut
+c empty clause not derived at end of proof
+### reject enc3_n9_e24_k9_hint
+c Checking failed at line: 514896. Reason: pivot must be non-zero
+### reject enc3_n9_e24_k9_flip
+c Checking failed at line: 514894. Reason: clause index has no reduction sequence: 322641
+### reject enc3_n9_e24_k9_weak
+c Checking failed at line: 219. Reason: clause not empty or singleton after reduction
+### reject enc3_n9_e25_k10_cut
+c empty clause not derived at end of proof
+### reject enc3_n9_e25_k10_hint
+c Checking failed at line: 402734. Reason: pivot must be non-zero
+### reject enc3_n9_e25_k10_flip
+c Checking failed at line: 402732. Reason: clause index has no reduction sequence: 93403
+### reject enc3_n9_e25_k10_weak
+c Checking failed at line: 276. Reason: clause not empty or singleton after reduction
+### reject cross_enc1_proof_for_enc2_n9_e24
+c Checking failed at line: 1. Reason: clause index unavailable: 11088
+### reject cross_n9_e24_proof_for_n9_e25
+c Checking failed at line: 1. Reason: clause not empty or singleton after reduction

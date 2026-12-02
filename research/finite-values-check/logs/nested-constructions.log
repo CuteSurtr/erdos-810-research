@@ -1,0 +1,24 @@
+nested n=512 fingerprint=same public verifier: 512 vertices 31696 edges 512 colors 29522545 four-cycles ; check_big: 512 31696 512 29522545 1 1
+nested n=640 fingerprint=same public verifier: 640 vertices 46417 edges 640 colors 55944465 four-cycles ; check_big: 640 46417 640 55944465 1 1
+nested n=768 fingerprint=same public verifier: 768 vertices 63667 edges 768 colors 95457255 four-cycles ; check_big: 768 63667 768 95457255 1 1
+nested n=896 fingerprint=same public verifier: 896 vertices 83213 edges 896 colors 150387174 four-cycles ; check_big: 896 83213 896 150387174 1 1
+nested n=1024 fingerprint=same public verifier: 1024 vertices 104907 edges 1024 colors 222945890 four-cycles ; check_big: 1024 104907 1024 222945890 1 1
+nested n=1216 fingerprint=same public verifier: 1216 vertices 141424 edges 1216 colors 370670499 four-cycles ; check_big: 1216 141424 1216 370670499 1 1
+nested n=1280 fingerprint=same public verifier: 1280 vertices 154600 edges 1280 colors 431196182 four-cycles ; check_big: 1280 154600 1280 431196182 1 1
+nested n=1536 fingerprint=same public verifier: 1536 vertices 211879 edges 1536 colors 735498392 four-cycles ; check_big: 1536 211879 1536 735498392 1 1
+nested n=1792 fingerprint=same public verifier: 1792 vertices 276825 edges 1792 colors 1157451041 four-cycles ; check_big: 1792 276825 1792 1157451041 1 1
+nested n=2048 fingerprint=same public verifier: 2048 vertices 348698 edges 2048 colors 1708966877 four-cycles ; check_big: 2048 348698 2048 1708966877 1 1
+nested n=2304 fingerprint=same public verifier: 2304 vertices 427425 edges 2304 colors 2410925085 four-cycles ; check_big: 2304 427425 2304 2410925085 1 1
+nested n=2560 fingerprint=same public verifier: 2560 vertices 512602 edges 2560 colors 3275815060 four-cycles ; check_big: 2560 512602 2560 3275815060 1 1
+nested n=2816 fingerprint=same public verifier: 2816 vertices 604249 edges 2816 colors 4322002321 four-cycles ; check_big: 2816 604249 2816 4322002321 1 1
+nested n=3072 fingerprint=same public verifier: 3072 vertices 702073 edges 3072 colors 5564033433 four-cycles ; check_big: 3072 702073 3072 5564033433 1 1
+nested n=3328 fingerprint=same public verifier: 3328 vertices 806078 edges 3328 colors 7023485689 four-cycles ; check_big: 3328 806078 3328 7023485689 1 1
+nested n=3584 fingerprint=same public verifier: 3584 vertices 915954 edges 3584 colors 8709200475 four-cycles ; check_big: 3584 915954 3584 8709200475 1 1
+nested n=3840 fingerprint=same public verifier: 3840 vertices 1031330 edges 3840 colors 10626173919 four-cycles ; check_big: 3840 1031330 3840 10626173919 1 1
+nested n=4096 fingerprint=same public verifier: 4096 vertices 1152423 edges 4096 colors 12799451456 four-cycles ; check_big: 4096 1152423 4096 12799451456 1 1
+nested n=4608 fingerprint=same public verifier: 4608 vertices 1405884 edges 4608 colors 17756774534 four-cycles ; check_big: 4608 1405884 4608 17756774534 1 1
+nested n=5120 fingerprint=same public verifier: 5120 vertices 1682268 edges 5120 colors 23916646744 four-cycles ; check_big: 5120 1682268 5120 23916646744 1 1
+nested n=5632 fingerprint=same public verifier: 5632 vertices 1980131 edges 5632 colors 31363928768 four-cycles ; check_big: 5632 1980131 5632 31363928768 1 1
+nested n=6144 fingerprint=same public verifier: 6144 vertices 2298000 edges 6144 colors 40179656204 four-cycles ; check_big: 6144 2298000 6144 40179656204 1 1
+nested n=6332 fingerprint=same public verifier: 6332 vertices 2419827 edges 6332 colors 43789015618 four-cycles ; check_big: 6332 2419827 6332 43789015618 1 1
+NESTEDDONE

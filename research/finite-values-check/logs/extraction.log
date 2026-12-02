@@ -1,0 +1,9 @@
+cyclic: files 38, places 103550, distinct 103543, repeated places 7; set of keys equals the catalog
+edge lists: files 2588, named entries 3782, distinct 3781, repeated 1; every key recomputed and equal to the catalog
+cyclic: files 38, places 103550, distinct 103543
+edge lists: files 2588, named entries 3782, distinct 3781
+cyclic files of both decoders identical
+edge list files of both decoders identical
+same as the published files
+f34a30fc9d801fd7b49d7a6b552ababb5472b504f2c16f9812882578f31687a7  p1/cyclic_a2.txt
+99961b40e7746eba10461108549fd024f646273c2af03b4e08e41e7ba8533f7d  p1/edges_a2.txt

@@ -1,0 +1,60 @@
+== n <= 10
+n=4 e=5 list 1 by Burnside; n=4 e=5 lines=1 wrong_size=0 invariant_values=1 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_4_5.res k 4 graphs 1 {'clique': 0, 'colouring': 1, 'none': 0} without certificate: []
+g_4_5.dec k 4 graphs 1 {'clique': 0, 'colouring': 1, 'none': 0} without certificate: []
+n=4 e=6 list 1 by Burnside; n=4 e=6 lines=1 wrong_size=0 invariant_values=1 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_4_6.res k 4 graphs 1 {'clique': 1, 'colouring': 0, 'none': 0} without certificate: []
+g_4_6.dec k 4 graphs 1 {'clique': 1, 'colouring': 0, 'none': 0} without certificate: []
+n=5 e=7 list 4 by Burnside; n=5 e=7 lines=4 wrong_size=0 invariant_values=4 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_5_7.res k 5 graphs 4 {'clique': 3, 'colouring': 1, 'none': 0} without certificate: []
+g_5_7.dec k 5 graphs 4 {'clique': 3, 'colouring': 1, 'none': 0} without certificate: []
+n=5 e=8 list 2 by Burnside; n=5 e=8 lines=2 wrong_size=0 invariant_values=2 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_5_8.res k 5 graphs 2 {'clique': 2, 'colouring': 0, 'none': 0} without certificate: []
+g_5_8.dec k 5 graphs 2 {'clique': 2, 'colouring': 0, 'none': 0} without certificate: []
+n=6 e=11 list 9 by Burnside; n=6 e=11 lines=9 wrong_size=0 invariant_values=9 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_6_11.res k 6 graphs 9 {'clique': 8, 'colouring': 1, 'none': 0} without certificate: []
+g_6_11.dec k 6 graphs 9 {'clique': 8, 'colouring': 1, 'none': 0} without certificate: []
+n=6 e=12 list 5 by Burnside; n=6 e=12 lines=5 wrong_size=0 invariant_values=5 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_6_12.res k 6 graphs 5 {'clique': 5, 'colouring': 0, 'none': 0} without certificate: []
+g_6_12.dec k 6 graphs 5 {'clique': 5, 'colouring': 0, 'none': 0} without certificate: []
+n=7 e=14 list 65 by Burnside; n=7 e=14 lines=65 wrong_size=0 invariant_values=65 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_7_14.res k 7 graphs 65 {'clique': 60, 'colouring': 5, 'none': 0} without certificate: []
+g_7_14.dec k 7 graphs 65 {'clique': 60, 'colouring': 5, 'none': 0} without certificate: []
+n=7 e=15 list 41 by Burnside; n=7 e=15 lines=41 wrong_size=0 invariant_values=41 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1
+g_7_15.res k 7 graphs 41 {'clique': 40, 'colouring': 0, 'none': 1} without certificate: ['FUxvw']
+g_7_15.dec k 7 graphs 41 {'clique': 40, 'colouring': 0, 'none': 1} without certificate: ['FUxvw']
+n=8 e=17 list 980 by Burnside; n=8 e=17 lines=980 wrong_size=0 invariant_values=980 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=11
+g_8_17.res k 8 graphs 980 {'clique': 935, 'colouring': 45, 'none': 0} without certificate: []
+g_8_17.dec k 8 graphs 980 {'clique': 935, 'colouring': 45, 'none': 0} without certificate: []
+n=8 e=18 list 663 by Burnside; n=8 e=18 lines=663 wrong_size=0 invariant_values=663 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=7
+g_8_18.res k 8 graphs 663 {'clique': 662, 'colouring': 0, 'none': 1} without certificate: ['GUZurw']
+g_8_18.dec k 8 graphs 663 {'clique': 662, 'colouring': 0, 'none': 1} without certificate: ['GUZurw']
+n=9 e=23 list 10120 by Burnside; n=9 e=23 lines=10120 wrong_size=0 invariant_values=10120 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=105
+g_9_23.res k 9 graphs 10120 {'clique': 10110, 'colouring': 3, 'none': 7} without certificate: ['HEjvVp}', 'HEh~fV{', 'HEnffX}', 'HEnfbzm', 'HQjuvp}', 'HQjurzy', 'HQyurzu']
+g_9_23.dec k 9 graphs 10120 {'clique': 10110, 'colouring': 3, 'none': 7} without certificate: ['HEjvVp}', 'HEh~fV{', 'HEnffX}', 'HEnfbzm', 'HQjuvp}', 'HQjurzy', 'HQyurzu']
+n=9 e=24 list 5995 by Burnside; n=9 e=24 lines=5995 wrong_size=0 invariant_values=5995 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=62
+g_9_24.res k 9 graphs 5995 {'clique': 5995, 'colouring': 0, 'none': 0} without certificate: []
+g_9_24.dec k 9 graphs 5995 {'clique': 5995, 'colouring': 0, 'none': 0} without certificate: []
+n=10 e=30 list 136433 by Burnside; n=10 e=30 lines=136433 wrong_size=0 invariant_values=136433 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=1407
+g_10_30.res k 10 graphs 136433 {'clique': 136431, 'colouring': 2, 'none': 0} without certificate: []
+g_10_30.dec k 10 graphs 136433 {'clique': 136431, 'colouring': 2, 'none': 0} without certificate: []
+n=10 e=31 list 71318 by Burnside; n=10 e=31 lines=71318 wrong_size=0 invariant_values=71318 groups_with_equal_value=0 pairs_searched=0 isomorphic_pairs=0 relabel_controls=736
+g_10_31.res k 10 graphs 71318 {'clique': 71318, 'colouring': 0, 'none': 0} without certificate: []
+g_10_31.dec k 10 graphs 71318 {'clique': 71318, 'colouring': 0, 'none': 0} without certificate: []
+K=2 total=2 B:good=2 badclique=0 badcolour=0 toobig=0 colnodes(sum=0,max=0) disagree=0
+k=2 total=2 clique=0 coloured=2 none=0 edges=0..1 cover_nodes=1
+K=3 total=4 B:good=4 badclique=0 badcolour=0 toobig=0 colnodes(sum=0,max=0) disagree=0
+k=3 total=4 clique=0 coloured=4 none=0 edges=0..3 cover_nodes=6
+K=4 total=11 B:good=10 badclique=1 badcolour=0 toobig=0 colnodes(sum=0,max=0) disagree=0
+k=4 total=11 clique=1 coloured=10 none=0 edges=0..6 cover_nodes=27
+K=5 total=34 B:good=25 badclique=9 badcolour=0 toobig=0 colnodes(sum=0,max=0) disagree=0
+k=5 total=34 clique=9 coloured=25 none=0 edges=0..10 cover_nodes=102
+K=6 total=156 B:good=127 badclique=29 badcolour=0 toobig=0 colnodes(sum=0,max=0) disagree=0
+k=6 total=156 clique=29 coloured=127 none=0 edges=0..15 cover_nodes=853
+K=7 total=1044 B:good=702 badclique=341 badcolour=1 toobig=0 colnodes(sum=42,max=42) disagree=0
+k=7 total=1044 clique=341 coloured=702 none=1 edges=0..21 cover_nodes=6485
+K=8 total=12346 B:good=7007 badclique=5338 badcolour=1 toobig=0 colnodes(sum=145,max=145) disagree=0
+k=8 total=12346 clique=5338 coloured=7007 none=1 edges=0..28 cover_nodes=85643
+K=9 total=274668 B:good=156890 badclique=117315 badcolour=463 toobig=0 colnodes(sum=165530,max=10285) disagree=0
+k=9 total=274668 clique=117315 coloured=156890 none=463 edges=0..36 cover_nodes=2669682
+REBUILD DONE: small
