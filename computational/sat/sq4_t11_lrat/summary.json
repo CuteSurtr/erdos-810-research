@@ -1,0 +1,45 @@
+{
+  "n": 4,
+  "target": 11,
+  "min_row0_weight": 3,
+  "proof_mode": "lrat",
+  "total_cubes": 2,
+  "wall_secs": 0.02,
+  "sat_count": 0,
+  "unsat_verified_count": 2,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2
+      ],
+      "cnf_sha256": "9e712900c91f3a8426971cbb72dbc210b2d8f563490ae70c87238c1209ec51cf",
+      "res": "UNSAT",
+      "solve_secs": 0.003,
+      "check_secs": 0.004,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1383,
+      "proof_sha256": "4c6489e229e79bf1c3b3fdafc59d486b064edbb172dd162e3ea5978b88986578"
+    },
+    {
+      "cid": 1,
+      "row0": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cnf_sha256": "484767e8f0e0aedd9f815b9b7f6bef248e48ece8bb69ded65f68031c3f0a8895",
+      "res": "UNSAT",
+      "solve_secs": 0.006,
+      "check_secs": 0.007,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 957,
+      "proof_sha256": "e9860a73b2e7472094abab0c90e127dcc699f4393f10b1b4432a5ec712bed31c"
+    }
+  ]
+}

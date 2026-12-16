@@ -1,0 +1,203 @@
+{
+  "n": 11,
+  "target": 67,
+  "min_row0_weight": 7,
+  "proof_mode": "lrat",
+  "total_cubes": 9,
+  "wall_secs": 1397.888,
+  "sat_count": 0,
+  "unsat_verified_count": 9,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cnf_sha256": "000181bdcd82d305d0d3d795f87cdffcb3e0790087f0d99c0d24bc2ffaf9e0d3",
+      "res": "UNSAT",
+      "solve_secs": 74.665,
+      "check_secs": 13.2,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 521400714,
+      "proof_sha256": "05757ce7519ada4545da19424462a610eee88a944206683bfcd0386231469809"
+    },
+    {
+      "cid": 1,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "cnf_sha256": "de06982b04b38e42f311e68b2f194237c2b380ed9353763b45b037159c939857",
+      "res": "UNSAT",
+      "solve_secs": 203.427,
+      "check_secs": 29.912,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1191543342,
+      "proof_sha256": "90f610fbf6652ec26045c335711879bae50fcd058056ecdbe060b50f8695a0fa"
+    },
+    {
+      "cid": 2,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "cnf_sha256": "05abedbd29f3971adf5901f8d95f001b4f47efe4d48a8474b90120bbaec601a2",
+      "res": "UNSAT",
+      "solve_secs": 642.998,
+      "check_secs": 64.421,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 2435593998,
+      "proof_sha256": "c4f1d20a167ecf0f200d5a1bc1867a4a913bf7c2bfe9c6bb8b2a735ab5ce4f7e"
+    },
+    {
+      "cid": 3,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "cnf_sha256": "11fc1b01e9dd062b11c0e5c80e6bee62ccf3ae6b43bc01498a68ed9c67602194",
+      "res": "UNSAT",
+      "solve_secs": 301.265,
+      "check_secs": 41.229,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1558211998,
+      "proof_sha256": "d1d66983e0f7a723b329014499979bd818ffe5ec17989e5e519fbbed004fc237"
+    },
+    {
+      "cid": 4,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cnf_sha256": "9b1557d59c9903ba78e8b4ba308e863ce202e38cfba70ca1ee57a0dac4e80430",
+      "res": "UNSAT",
+      "solve_secs": 2.111,
+      "check_secs": 0.691,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 29450156,
+      "proof_sha256": "5fd6ae3663b984413507615c18ffc5906461e55779b43a98448e3a10a039be84"
+    },
+    {
+      "cid": 5,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "cnf_sha256": "b12a445e98129be4ddab1840173aace07d634c313464a1ac9de156c2e1901952",
+      "res": "UNSAT",
+      "solve_secs": 15.524,
+      "check_secs": 4.122,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 172167510,
+      "proof_sha256": "4aef2222c5e2b4c3ec0c157bbdac370baa7c517f8f19d2248dc5f1fa6733fac0"
+    },
+    {
+      "cid": 6,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cnf_sha256": "a38d1a13646971acde272a3e58825d7ef980e29f1e912b584f5834f013eddac6",
+      "res": "UNSAT",
+      "solve_secs": 0.361,
+      "check_secs": 0.166,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 6423699,
+      "proof_sha256": "cd57fcdd9177575d032f5f0f04c0f6786f5a687eed821b54fc02f02c7300623e"
+    },
+    {
+      "cid": 7,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cnf_sha256": "29d43445449f660ec38315240913fdba02791114a61c8b1ac4569837071118f7",
+      "res": "UNSAT",
+      "solve_secs": 0.055,
+      "check_secs": 0.026,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1103053,
+      "proof_sha256": "86fac1f6ca190c7aebe19d75989b4cf8cb66b7edf8300ef3c8d663b435fa9e1d"
+    },
+    {
+      "cid": 8,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cnf_sha256": "c17eb352a271bdfb48f8e5df00eca27e15c04d9d1ed6404caa8e734ace1439a0",
+      "res": "UNSAT",
+      "solve_secs": 0.01,
+      "check_secs": 0.007,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 265041,
+      "proof_sha256": "8f61145b968af4def6f41db839c0d44185e94c5e10516a14f4f3143c7356a62d"
+    }
+  ]
+}

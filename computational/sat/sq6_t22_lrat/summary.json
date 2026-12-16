@@ -1,0 +1,100 @@
+{
+  "n": 6,
+  "target": 22,
+  "min_row0_weight": 4,
+  "proof_mode": "lrat",
+  "total_cubes": 5,
+  "wall_secs": 0.025,
+  "sat_count": 0,
+  "unsat_verified_count": 5,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cnf_sha256": "87c088dffd13c29e8d8b1385108a37f99f1e3214764fb0fc059029c35df72438",
+      "res": "UNSAT",
+      "solve_secs": 0.007,
+      "check_secs": 0.007,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 15397,
+      "proof_sha256": "c81bf694fd96357e42c85f08e1a9f87b1b65a5e48f3598dc0992276817847c51"
+    },
+    {
+      "cid": 1,
+      "row0": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "cnf_sha256": "a4752ca62cccf23719af4525c39fd7ac25df080376125a474c2e5fab8f9621d7",
+      "res": "UNSAT",
+      "solve_secs": 0.011,
+      "check_secs": 0.007,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 61341,
+      "proof_sha256": "9751f200a7fa55f89bee2d02afea694ed066c147b183809eb2a69500fdba6e31"
+    },
+    {
+      "cid": 2,
+      "row0": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "cnf_sha256": "3e38df5caf3ed21e081f91928a815b9bd660dc6735764acef95e0a64fe8ad8fb",
+      "res": "UNSAT",
+      "solve_secs": 0.007,
+      "check_secs": 0.004,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 14592,
+      "proof_sha256": "5fe310a0b4f226cf6cdf161fbd8f61d4a633979c8656e1cafca42ae28a2f0d49"
+    },
+    {
+      "cid": 3,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cnf_sha256": "6c9ff91a6583c74656d43111f995cab3cce46b2278f30c09bc660a475cd0d35f",
+      "res": "UNSAT",
+      "solve_secs": 0.003,
+      "check_secs": 0.003,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 9556,
+      "proof_sha256": "94003b25e0f0ccefeaa708819107580c35dcf51c9bcd97a604b257663be39f02"
+    },
+    {
+      "cid": 4,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cnf_sha256": "0e3456655bbed87397beedcb3ceef12f7d8224a1be02bc4105455c3578806b92",
+      "res": "UNSAT",
+      "solve_secs": 0.008,
+      "check_secs": 0.003,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 3725,
+      "proof_sha256": "75e72f5928a1674eaeacd568bfeb78d6176709b28d9340c3b36a102e7e656aef"
+    }
+  ]
+}

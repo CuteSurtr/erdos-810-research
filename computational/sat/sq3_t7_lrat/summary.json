@@ -1,0 +1,28 @@
+{
+  "n": 3,
+  "target": 7,
+  "min_row0_weight": 3,
+  "proof_mode": "lrat",
+  "total_cubes": 1,
+  "wall_secs": 0.009,
+  "sat_count": 0,
+  "unsat_verified_count": 1,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2
+      ],
+      "cnf_sha256": "4a2ae74d1cb33d9a34dc5b2943bad467005d57ae3030aa2d34877b8b2d49aab9",
+      "res": "UNSAT",
+      "solve_secs": 0.003,
+      "check_secs": 0.002,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 420,
+      "proof_sha256": "b13391fdd110d4d7b2cc25a26e035fdda59effc0c7cf4456c2e33e414d37ca03"
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "p": 13,
+  "beta": "a^3",
+  "target_unsat": 78,
+  "exact_m_max": 77,
+  "witness_m": 77,
+  "witness_unordered_rainbow_c4s": 189,
+  "witness_edges_26": [
+    [
+      0,
+      14,
+      0
+    ],
+    [
+      1,
+      15,
+      0
+    ],
+    [
+      2,
+      16,
+      0
+    ],
+    [
+      3,
+      17,
+      0
+    ],
+    [
+      6,
+      20,
+      0
+    ],
+    [
+      7,
+      21,
+      0
+    ],
+    [
+      10,
+      24,
+      0
+    ],
+    [
+      1,
+      23,
+      1
+    ],
+    [
+      3,
+      14,
+      1
+    ],
+    [
+      4,
+      16,
+      1
+    ],
+    [
+      8,
+      24,
+      1
+    ],
+    [
+      12,
+      19,
+      1
+    ],
+    [
+      3,
+      23,
+      2
+    ],
+    [
+      4,
+      13,
+      2
+    ],
+    [
+      5,
+      16,
+      2
+    ],
+    [
+      6,
+      19,
+      2
+    ],
+    [
+      8,
+      25,
+      2
+    ],
+    [
+      10,
+      18,
+      2
+    ],
+    [
+      11,
+      21,
+      2
+    ],
+    [
+      4,
+      15,
+      3
+    ],
+    [
+      5,
+      19,
+      3
+    ],
+    [
+      6,
+      23,
+      3
+    ],
+    [
+      8,
+      18,
+      3
+    ],
+    [
+      9,
+      22,
+      3
+    ],
+    [
+      10,
+      13,
+      3
+    ],
+    [
+      11,
+      17,
+      3
+    ],
+    [
+      0,
+      21,
+      4
+    ],
+    [
+      1,
+      13,
+      4
+    ],
+    [
+      2,
+      18,
+      4
+    ],
+    [
+      6,
+      25,
+      4
+    ],
+    [
+      8,
+      22,
+      4
+    ],
+    [
+      11,
+      24,
+      4
+    ],
+    [
+      4,
+      19,
+      5
+    ],
+    [
+      5,
+      25,
+      5
+    ],
+    [
+      6,
+      18,
+      5
+    ],
+    [
+      8,
+      17,
+      5
+    ],
+    [
+      9,
+      23,
+      5
+    ],
+    [
+      10,
+      16,
+      5
+    ],
+    [
+      0,
+      18,
+      6
+    ],
+    [
+      1,
+      25,
+      6
+    ],
+    [
+      3,
+      13,
+      6
+    ],
+    [
+      4,
+      20,
+      6
+    ],
+    [
+      5,
+      14,
+      6
+    ],
+    [
+      7,
+      15,
+      6
+    ],
+    [
+      12,
+      24,
+      6
+    ],
+    [
+      3,
+      16,
+      7
+    ],
+    [
+      6,
+      14,
+      7
+    ],
+    [
+      7,
+      22,
+      7
+    ],
+    [
+      9,
+      25,
+      7
+    ],
+    [
+      10,
+      20,
+      7
+    ],
+    [
+      11,
+      15,
+      7
+    ],
+    [
+      12,
+      23,
+      7
+    ],
+    [
+      3,
+      15,
+      8
+    ],
+    [
+      5,
+      20,
+      8
+    ],
+    [
+      8,
+      21,
+      8
+    ],
+    [
+      9,
+      17,
+      8
+    ],
+    [
+      12,
+      18,
+      8
+    ],
+    [
+      1,
+      22,
+      9
+    ],
+    [
+      2,
+      19,
+      9
+    ],
+    [
+      7,
+      17,
+      9
+    ],
+    [
+      8,
+      14,
+      9
+    ],
+    [
+      9,
+      24,
+      9
+    ],
+    [
+      10,
+      21,
+      9
+    ],
+    [
+      12,
+      15,
+      9
+    ],
+    [
+      1,
+      16,
+      10
+    ],
+    [
+      2,
+      14,
+      10
+    ],
+    [
+      5,
+      21,
+      10
+    ],
+    [
+      8,
+      15,
+      10
+    ],
+    [
+      9,
+      13,
+      10
+    ],
+    [
+      12,
+      20,
+      10
+    ],
+    [
+      0,
+      25,
+      11
+    ],
+    [
+      2,
+      23,
+      11
+    ],
+    [
+      3,
+      22,
+      11
+    ],
+    [
+      4,
+      21,
+      11
+    ],
+    [
+      7,
+      18,
+      11
+    ],
+    [
+      11,
+      14,
+      11
+    ],
+    [
+      12,
+      13,
+      11
+    ]
+  ],
+  "total_canonical_orbits": 24,
+  "total_valid_row0_configs": 256,
+  "verified_total": 24,
+  "verified_cake_lpr": 9,
+  "verified_drat_trim": 15,
+  "orbits": [
+    {
+      "oid": 0,
+      "canonical_rep": [],
+      "orbit_size": 1,
+      "proved_row0": [],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_00.cnf",
+      "proof": "a3_p13_m78/proofs/cube_00.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "1d4d4edb504f1447a9d20039cd3d3fcda387711f7b5ab48a027cfd2e84369a94",
+      "proof_sha256": "6d57efb70c70ae69f3c102168d463a57b46ca271d40fb72ea3eb8191358ef2f0",
+      "proof_bytes": 21163007,
+      "solve_secs": 21.642,
+      "check_secs": 6.966,
+      "verified": true
+    },
+    {
+      "oid": 1,
+      "canonical_rep": [
+        1
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_01.cnf",
+      "proof": "a3_p13_m78/proofs/cube_01.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "f96a359d89b54db3e137c2273ac2953dc702cbc8f5e1468b2e91725d599040a5",
+      "proof_sha256": "b4268f68bca047e6594258f2eb9cbdcd2c5fddf46447b8e3f515133120d86d83",
+      "proof_bytes": 66426289,
+      "solve_secs": 126.194,
+      "check_secs": 30.942,
+      "verified": true
+    },
+    {
+      "oid": 2,
+      "canonical_rep": [
+        1,
+        2
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_05.cnf",
+      "proof": "a3_p13_m78/proofs/cube_05.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "ffa368585fff2c48f4f03201999d294901b6307b9da97752401c37a58f2ff470",
+      "proof_sha256": "e1cbb25f5407dde43f0d9935f11df790b05f53ce4fb4b31b638ef055f1c68611",
+      "proof_bytes": 190882347,
+      "solve_secs": 363.757,
+      "check_secs": 107.063,
+      "verified": true
+    },
+    {
+      "oid": 3,
+      "canonical_rep": [
+        1,
+        4
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        4
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_02.cnf",
+      "proof": "a3_p13_m78/proofs/cube_02.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "1bcb7da9810210d55ba78157e14b3f09dacadeee5bcfb879febb4c1ec1b3673f",
+      "proof_sha256": "902c2d120aaa9f7d958b501900d7084a6b1f965a6617b48745c8611acc9dc7b1",
+      "proof_bytes": 156115710,
+      "solve_secs": 254.44,
+      "check_secs": 55.38,
+      "verified": true
+    },
+    {
+      "oid": 4,
+      "canonical_rep": [
+        1,
+        5
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        5
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_09.cnf",
+      "proof": "a3_p13_m78/proofs/cube_09.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "d76a7df200c4adf411d8ab2c258b25b46c68b20f3bbf849c8dbd992e8b49429c",
+      "proof_sha256": "23e8c267facdbd3d860e5eca3037700447d706a47cd76cbefafcc2f54c6ce2bf",
+      "proof_bytes": 190882347,
+      "solve_secs": 287.174,
+      "check_secs": 96.879,
+      "verified": true
+    },
+    {
+      "oid": 5,
+      "canonical_rep": [
+        1,
+        6
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        6
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_13.cnf",
+      "proof": "a3_p13_m78/proofs/cube_13.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "42a9785007bb0c09d1a67c4bf6b11ebb117a90d16c44dfdb56c6cbf43f88397d",
+      "proof_sha256": "34a9d2fdc0787d125e29fc1298b7e6e064fa9d8c5c9243e2978c00d4af5d1b3d",
+      "proof_bytes": 190882346,
+      "solve_secs": 433.409,
+      "check_secs": 93.062,
+      "verified": true
+    },
+    {
+      "oid": 6,
+      "canonical_rep": [
+        1,
+        12
+      ],
+      "orbit_size": 6,
+      "proved_row0": [
+        1,
+        12
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_04.cnf",
+      "proof": "a3_p13_m78/proofs/cube_04.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "2a9746d1e4b2a18e902398fb7d8d9b686496f8da45efbeb88017742a0b6ea34c",
+      "proof_sha256": "309e9bc3c7c365e70c7042f133ccdb8770eff81a17e7ea8b14beef549dc97c67",
+      "proof_bytes": 195830217,
+      "solve_secs": 245.193,
+      "check_secs": 106.89,
+      "verified": true
+    },
+    {
+      "oid": 7,
+      "canonical_rep": [
+        1,
+        2,
+        4
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        4
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_06.cnf",
+      "proof": "a3_p13_m78/proofs/cube_06.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "5ff04725bbabbfba33e2bdc52d4e6573bf91a5a1cfeefc14fbf81e6b5ea70112",
+      "proof_sha256": "0d001cf72087f587a2bc38098df31dc7790fafb65a02117bfea3ae5ff049e9fe",
+      "proof_bytes": 337906876,
+      "solve_secs": 619.877,
+      "check_secs": 260.696,
+      "verified": true
+    },
+    {
+      "oid": 8,
+      "canonical_rep": [
+        1,
+        2,
+        8
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        5,
+        10
+      ],
+      "multiplier_r": 5,
+      "cnf": "a3_p13_m78/proofs/cube_11.cnf",
+      "proof": "a3_p13_m78/proofs/cube_11.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "ba4b776540c670db46c64af538741e0cf0625261abb9b6dbe705959b3e4b29b3",
+      "proof_sha256": "4308ed2a345fd02b23941ca230535ea147b77926feb441b555db60f6ad157f50",
+      "proof_bytes": 336941856,
+      "solve_secs": 1004.471,
+      "check_secs": 305.744,
+      "verified": true
+    },
+    {
+      "oid": 9,
+      "canonical_rep": [
+        1,
+        2,
+        10
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        10
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_07.cnf",
+      "proof": "a3_p13_m78/proofs/cube_07.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "6665a6ac2d67d71ce1fe72a141e258e27f79e86f83f7e132bf78c6a249a9f895",
+      "proof_sha256": "65ecb5922280e3a0baa541804b949ae609de27a8cc30fa3c052ef62a8b0be451",
+      "proof_bytes": 320071477,
+      "solve_secs": 855.213,
+      "check_secs": 247.747,
+      "verified": true
+    },
+    {
+      "oid": 10,
+      "canonical_rep": [
+        1,
+        2,
+        11
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        6,
+        12
+      ],
+      "multiplier_r": 6,
+      "cnf": "a3_p13_m78/proofs/cube_16.cnf",
+      "proof": "a3_p13_m78/proofs/cube_16.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "16f8c0a980a9c24e2ff5cd7564c2650466b5628e279ab622c99591cac1d8e9e9",
+      "proof_sha256": "e43381e8ec2c8756c20fbd54ef0fcb00b67b7ed3697d12455896716eb4e6ffd7",
+      "proof_bytes": 402122707,
+      "solve_secs": 1019.573,
+      "check_secs": 376.623,
+      "verified": true
+    },
+    {
+      "oid": 11,
+      "canonical_rep": [
+        1,
+        2,
+        12
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        12
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_11.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_11.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "c5fefdaeeae550e0b04daefd94606969fb6d32f29c23c5c25fca7112fd9602f9",
+      "proof_sha256": "318e2b7b96ecbd0778622acc67cfd138e91b716890203df1558a4a4a27f92b1a",
+      "proof_bytes": 1571485019,
+      "solve_secs": 311.76,
+      "check_secs": 43.292,
+      "verified": true
+    },
+    {
+      "oid": 12,
+      "canonical_rep": [
+        1,
+        4,
+        5
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        4,
+        5
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_10.cnf",
+      "proof": "a3_p13_m78/proofs/cube_10.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "3adf149406f2278d7345028134c9828cfd1f768741ad445edc4d70cb05895b33",
+      "proof_sha256": "442457dbaafc79c42e383e78e9b1741c37f00a90048daf1e85989abe64db2aaf",
+      "proof_bytes": 331151156,
+      "solve_secs": 592.55,
+      "check_secs": 213.5,
+      "verified": true
+    },
+    {
+      "oid": 13,
+      "canonical_rep": [
+        1,
+        4,
+        6
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        4,
+        6
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78/proofs/cube_14.cnf",
+      "proof": "a3_p13_m78/proofs/cube_14.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "7d61442c9d053dee21d437f5efee600a1b54b76030a75ad28b09bf5065e2ee57",
+      "proof_sha256": "592e0900400a676416003c580cf4233950ab5dd9532b5189941bc67c06f5fa0b",
+      "proof_bytes": 346671841,
+      "solve_secs": 1308.059,
+      "check_secs": 335.646,
+      "verified": true
+    },
+    {
+      "oid": 14,
+      "canonical_rep": [
+        1,
+        4,
+        11
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        6,
+        10
+      ],
+      "multiplier_r": 10,
+      "cnf": "a3_p13_m78/proofs/cube_15.cnf",
+      "proof": "a3_p13_m78/proofs/cube_15.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "b79db9fdbee5cc10f9be44579f169c15446233d45bcd8098c10ede621ebab3d8",
+      "proof_sha256": "7876fce247f584b0ed769e13a4c77a56ae7690cfa1d16ca2ea8072051c5e9a8f",
+      "proof_bytes": 305938333,
+      "solve_secs": 870.781,
+      "check_secs": 267.539,
+      "verified": true
+    },
+    {
+      "oid": 15,
+      "canonical_rep": [
+        1,
+        5,
+        8
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        5,
+        12
+      ],
+      "multiplier_r": 5,
+      "cnf": "a3_p13_m78/proofs/cube_12.cnf",
+      "proof": "a3_p13_m78/proofs/cube_12.drat",
+      "solver": "kissat",
+      "checker": "drat-trim",
+      "cnf_sha256": "693d14efd7253ee4eac5a6ba0463420d2a67bea25f2cf13dbe29004b9bfb93c2",
+      "proof_sha256": "f802f39acfb0a32469e4daa5ed10bfaf7e206d669ad29fc8f4b8c569bf7edc54",
+      "proof_bytes": 443614924,
+      "solve_secs": 1397.234,
+      "check_secs": 427.931,
+      "verified": true
+    },
+    {
+      "oid": 16,
+      "canonical_rep": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_16.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_16.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "37ea55fecbbf58d45fad9bb615f182afa84e37bbb1fbd1ef405e754fa788fd29",
+      "proof_sha256": "d8256a0ad950097e9d2f458472b65d4d13e7ef3bbc622b857167fad3acc85011",
+      "proof_bytes": 1906563884,
+      "solve_secs": 425.684,
+      "check_secs": 49.173,
+      "verified": true
+    },
+    {
+      "oid": 17,
+      "canonical_rep": [
+        1,
+        2,
+        4,
+        11
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        4,
+        11
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_17.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_17.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "ea7db7c3e61457c1a1cb654ee8aa9edcb3ee707e784981bbe22e6404a3a4b360",
+      "proof_sha256": "6c4e6090491e99f9cda2192f1fc93d8195af8a16ad3f03de37f57afb36ef7aa6",
+      "proof_bytes": 1594417350,
+      "solve_secs": 331.854,
+      "check_secs": 44.329,
+      "verified": true
+    },
+    {
+      "oid": 18,
+      "canonical_rep": [
+        1,
+        2,
+        8,
+        10
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        8,
+        10
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_18.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_18.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "b9c1d3418f1fdb1fe690f3919c9136dc333864e5466fe98b1bacef89473c251d",
+      "proof_sha256": "9162c18379e6a7aa14c155894643cb580977592307516c739394428a5e7c8bb1",
+      "proof_bytes": 1776152897,
+      "solve_secs": 392.224,
+      "check_secs": 46.484,
+      "verified": true
+    },
+    {
+      "oid": 19,
+      "canonical_rep": [
+        1,
+        2,
+        8,
+        12
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        8,
+        12
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_19.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_19.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "47998fe578dc76e894356fa5a4484b6d9151f2bc862818e81916f3ae82fbf404",
+      "proof_sha256": "b41da993c5add0d69dff2be811152a3e8b0d22a87a8e5660f4770011a50001f3",
+      "proof_bytes": 1906536809,
+      "solve_secs": 448.503,
+      "check_secs": 53.512,
+      "verified": true
+    },
+    {
+      "oid": 20,
+      "canonical_rep": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_20.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_20.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "4e23acb15382dd650c3039130cf0c4e2c0b65cde8d72cde6c41ceea0784a792d",
+      "proof_sha256": "97e450b4c83012e2cc3770c884b1ae0bfa635c09e65055bfebabfa81242737c3",
+      "proof_bytes": 1632722292,
+      "solve_secs": 350.549,
+      "check_secs": 43.316,
+      "verified": true
+    },
+    {
+      "oid": 21,
+      "canonical_rep": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "orbit_size": 6,
+      "proved_row0": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_21.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_21.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "4b46e86f50cba93b993cdadba3fed335f1f4f1c4b96bc61170ba5cca72ef5ae0",
+      "proof_sha256": "2f5024bd129a091de0b1fcaf5657f9f099e1c012c66918a9286076915489df73",
+      "proof_bytes": 1780822347,
+      "solve_secs": 434.338,
+      "check_secs": 47.764,
+      "verified": true
+    },
+    {
+      "oid": 22,
+      "canonical_rep": [
+        1,
+        4,
+        5,
+        11
+      ],
+      "orbit_size": 12,
+      "proved_row0": [
+        1,
+        4,
+        5,
+        11
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_22.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_22.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "28b1578eab747bda464720b0181c06a41f335cf5add07c72de365da77fcb41a6",
+      "proof_sha256": "85396d87819727af63eb6a1a929c2f6c5f59945b288ca4397541bdfae4416b3d",
+      "proof_bytes": 1767392968,
+      "solve_secs": 396.312,
+      "check_secs": 46.897,
+      "verified": true
+    },
+    {
+      "oid": 23,
+      "canonical_rep": [
+        1,
+        5,
+        8,
+        12
+      ],
+      "orbit_size": 3,
+      "proved_row0": [
+        1,
+        5,
+        8,
+        12
+      ],
+      "multiplier_r": 1,
+      "cnf": "a3_p13_m78_orbits/proofs/orb_23.cnf",
+      "proof": "a3_p13_m78_orbits/proofs/orb_23.lrat",
+      "solver": "cadical",
+      "checker": "cake_lpr",
+      "cnf_sha256": "8c89bb209aec0d6da56440dcc6c7374bc38ab6046f67331337e66ae5cd0586ce",
+      "proof_sha256": "0360db20d4197b746b77913d4a1f5147226939b4afbacd1ca30faed280660996",
+      "proof_bytes": 2217640170,
+      "solve_secs": 536.555,
+      "check_secs": 65.023,
+      "verified": true
+    }
+  ]
+}

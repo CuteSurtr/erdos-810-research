@@ -1,0 +1,69 @@
+{
+  "n": 7,
+  "target": 29,
+  "min_row0_weight": 5,
+  "proof_mode": "lrat",
+  "total_cubes": 3,
+  "wall_secs": 0.031,
+  "sat_count": 0,
+  "unsat_verified_count": 3,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cnf_sha256": "526185b73f7a524ba1d4260342c47f076808efaec677972fb94ede643848f96e",
+      "res": "UNSAT",
+      "solve_secs": 0.015,
+      "check_secs": 0.014,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 162135,
+      "proof_sha256": "60a93ed99da1bb8c0b8bda2cf6791896f02c1c2b6aabd0d076becb16e459bf2a"
+    },
+    {
+      "cid": 1,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cnf_sha256": "c3981e4bac3ffcdc2dede56ea197f8ff8925534aec25032245038f9698bdaec8",
+      "res": "UNSAT",
+      "solve_secs": 0.013,
+      "check_secs": 0.011,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 65710,
+      "proof_sha256": "9ac3bb4a6275c967c4f41e48673faf5f700d988a7a94bc4bba007fae5f5e0aa0"
+    },
+    {
+      "cid": 2,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cnf_sha256": "c980bb59b94573581f9e6138ee4a8dd700cf819adeb0f1fa9efaf14b595b88a2",
+      "res": "UNSAT",
+      "solve_secs": 0.008,
+      "check_secs": 0.009,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 14072,
+      "proof_sha256": "7ccd2385dd3b9676babfc429178a89cc576bab854e67ee4f5886bfbae9031f05"
+    }
+  ]
+}

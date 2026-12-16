@@ -20,14 +20,19 @@ $`m=o(p^2)`$, with arbitrary intercepts $`\beta(a)`$. The same conclusion
 holds when the color–row incidence bigraph omits a fixed induced
 bipartite pattern.
 
-### Nearly common supports
+### Nearly common supports and sharpened monomial / quadratic operators
 
 If $`D_a\subseteq X`$ and $`\sum_a|X\setminus D_a|=o(p^2)`$, then
-$`m=o(p^2)`$. For polynomial intercepts of fixed degree $`D\ge2`$,
+$`m=o(p^2)`$. For arbitrary polynomial intercepts of fixed degree $`D\ge2`$,
 
 ```math
 m\le C_Dp^{19/10}+\sqrt{2}\,p\sqrt{\sum_a|X\setminus D_a|}.
 ```
+
+Sharp operator-norm bounds break the $`O_D(p^{7/8})`$ and $`O_D(p^{19/10})`$ barriers for quadratic, hyperbolic, and higher-degree monomial / Laurent-monomial intercepts $`\beta(a)=ca^d+c_1a+c_0`$ ($`c\ne0`$, $`d\in\mathbb Z\setminus\{0,1\}`$):
+- **Quadratic ($`d=2`$) and hyperbolic ($`d=-1`$, all odd $`p\ge3`$):** $`\|S_w-(\sum w)P\|_{2\to2}\le (5p)^{1/4}\|w\|_2\le 5^{1/4}p^{3/4}\|w\|_\infty`$, giving $`m\le (1+5^{1/4})p^{11/6}+\sqrt{2}\,p\sqrt R`$ ($`O_\delta(p^{7/4})`$ for dense palettes $`d_A\ge\delta p`$) and doubling all growing-complexity factorization/rank/trace/Fourier-majorant thresholds.
+- **Higher-degree monomials ($`d\ge3`$ or $`d\le-2`$, effective degree $`D=\max(d,1-d)\ge3`$, $`p\nmid D(D-1)`$):** via a 3-variable toric Newton-polyhedron bound (Adolphson–Sperber / Denef–Loeser / Deligne Weil II), $`\|S_w-(\sum w)P\|_{2\to2}\le \kappa_D p^{5/16}\|w\|_2\le \kappa_D p^{13/16}\|w\|_\infty`$ with explicit $`\kappa_D<1.19\,D^{5/16}`$ ($`\kappa_3<1.63`$ for cubic $`D=3`$, all $`p\ge5`$), giving $`m\le (1+\kappa_D)p^{15/8}+\sqrt{2}\,p\sqrt R`$ ($`O_{D,\delta}(p^{29/16})`$ for $`d_A\ge\delta p`$).
+- **Weil-free $`L^4`$-restriction bound:** for arbitrary (non-monomial) degree-$`D`$ polynomials, exact hyperbola fourth-moment algebra yields $`\|S_w-(\sum w)P\|_{2\to2}\le (1+\sqrt{3D})^{1/4}p^{3/8}\|w\|_2`$ with zero Weil/Kloosterman input.
 
 ### Oscillatory affine operators
 
@@ -37,14 +42,7 @@ For $`s\ne0`$ and arbitrary complex weights $`|w(a)|\le1`$, the operator
 C_{s,w}f(x)=\sum_{a\ne0}w(a)e_p\!\left(s(a^2x+a^3)\right)f(ax+a^2)
 ```
 
-satisfies
-
-```math
-\|C_{s,w}\|_{2\to2}=O(p^{7/8}).
-```
-
-An exact decomposition gives the same bound for the corresponding
-two-dimensional crossed operator.
+satisfies $`\|C_{s,w}\|_{2\to2}=O(p^{7/8})`$. A pure-Parseval $`\ell^2`$-weighted bound (extending to general degree $`2\le k<p`$ and arbitrary auxiliary phase $`\psi`$) strengthens this to $`\|C_{s,w}\|_{2\to2}\le 2p^{3/8}\|w\|_2`$ (strictly beating $`O(p^{7/8})`$ for all sparse palettes $`d=o(p)`$, nontrivial for $`d>4p^{3/4}`$). An exact decomposition gives the same bound for the corresponding two-dimensional crossed operator.
 
 ### Fixed-formula quadratic palettes or potential sets
 
@@ -77,15 +75,37 @@ analytic framework and exponent come from Tao's algebraic expansion
 argument; the extension verifies compatibility of the specific finite
 covers. Historical novelty remains unestablished.
 
-## Proofs
+For multiplicative cosets of index $`\ell`$ (on either the palette or potential side, with the other set arbitrary), an explicit Mellin fourth-moment and curve character-sum proof replaces the non-effective algebraic-regularity step and sharpens the exponent from $`O_L(p^{2-1/32})`$ to an explicit bound $`m\le 41\ell^{5/3}p^{23/12}+41\ell^{4/3}p^{4/3}(R+pD)^{1/3}`$, admitting growing index $`\ell=o(p^{1/20})`$.
 
-| Note | Contents |
+### Cyclic orbit rules, Lean 4 formalizations, and settled `AFFQ` / torus bounds
+
+- **Cyclic orbit rules:** Arbitrary $`n`$-dependent piecewise-affine offset rules give $`|D|=o(n)`$, and $`K`$-invariant coset rules on $`\mathbb Z_p`$ ($`p\ge5`$) satisfy explicit power savings $`O(p^{5/6})`$ (general) and $`O(p^{3/4})`$ (even $`|K|`$ or $`b=2^{-1}`$).
+- **Pure Lean 4.24.0 formalizations (`computational/lean/`):** 20 zero-`sorry`, zero-`native_decide`, standard-axiom-only theorems/witnesses covering the `AFFARB` pair/global counting bounds, 4-literal SAT encoding soundness, full affine symmetry group, $`m_{\max}(\beta\equiv0,p)=1+\mathrm{sq}(p-1)`$ torus reduction, orbit-cubing reduction for $`\mathrm{sq}(n)`$, simultaneous diamond-recoloring reduction, and cyclic-orbit `paper/main.tex` §5 Lemmas 2–3.
+- **Machine-checked finite SAT settlements (`computational/sat/`):**
+  - Exact torus square-free values $`\mathrm{sq}(2..10)=3,6,10,16,21,28,37,45,58`$ (`cake_lpr` LRAT + explicit witnesses), settling `AFFQ` open $`\beta\equiv0, p=11`$ to **`m_max(β ≡ 0, 11) = 59`** (prior `[59, 65]`).
+  - Tightened bounds **`sq(11) ∈ [64, 66]`** and **`sq(12) ≤ 83`** (`cake_lpr` LRAT), slashing `AFFQ` $`\beta\equiv0, p=13`$ from `[78, 102]` to **`[78, 84]`**.
+  - Exact settlement of `AFFQ` open $`\beta(a)=a^3, p=13`$ to **`m_max(a^3, 13) = 77`** (prior `[77, 78]`, 24/24 canonical row-0 orbits verified UNSAT: 9 `cake_lpr` LRAT + 15 `drat-trim` DRAT, plus verified 26-vertex $`m=77`$ witness).
+
+## Proofs and deliverables
+
+| Note / Artifact | Contents |
 |---|---|
 | [Bounded-VC supports](bounded-vc-supports.md) | Thin limits, finite bracketing, and extraction of nearly complete support rectangles |
 | [Common affine supports](common-affine-supports.md) | Arbitrary intercepts, the affine-energy estimate, group-table reduction, and an explicit common-support rate |
 | [Polynomial affine supports](polynomial-affine-supports.md) | Crossed involutions, Fourier fourth moments, and a power saving |
 | [Oscillatory affine operators](oscillatory-affine-operator.md) | Uniform weighted norm estimate and exact Fourier–character decomposition |
 | [Quadratic palettes and potential sets](quadratic-coset-palettes.md) | A power saving when either set has fixed formula complexity, finite-cover compatibility, robust omission bounds, and comparisons with the primary literature |
+| [Quadratic operator sharpening](analytic/quadratic-affine-operator-sharpening.md) | Sharp $`\|K\|_{2\to2}\le2\sqrt p`$, $`O(p^{3/4})`$ weighted $`S_w`$ bound, $`O(p^{11/6})`$ common support, and doubled factorization/rank/Fourier-majorant thresholds |
+| [Higher-degree monomial sharpening](analytic/monomial-degree-d-operator-sharpening.md) | Newton-polyhedron $`O_D(p^{13/16})`$ weighted $`S_w`$ and $`O_D(p^{15/8})`$ common-support bounds for $`\beta(a)=ca^d+c_1a+c_0`$ ($`D\ge3`$), hyperbolic $`d=-1`$ $`O(p^{3/4})`$ duality, Weil-free $`L^4`$-restriction proof, and documented obstructions |
+| [Explicit quadratic-coset power saving](analytic/quadratic-coset-explicit-power-saving.md) | Effective $`O(\ell^{5/3}p^{23/12})`$ coset-palette/potential bound via Mellin fourth moments and curve character sums (growing index $`\ell=o(p^{1/20})`$) |
+| [Oscillatory $`\ell^2`$ and higher-degree bound](analytic/oscillatory-operator-l2-and-higher-degree.md) | Pure-Parseval $`2p^{3/8}\|w\|_2`$ bound for $`C_{s,w}^{(k,\psi)}`$ ($`2\le k<p`$) beating $`O(p^{7/8})`$ on sparse palettes |
+| [Cyclic orbit rules and cosets](analytic/cyclic-orbit-arbitrary-slopes-and-cosets.md) | Arbitrary $`n`$-dependent piecewise-affine cyclic rules ($`|D|=o(n)`$) and explicit $`O(p^{5/6})`$ / $`O(p^{3/4})`$ coset-rule power savings |
+| [Computational & Lean 4 report](computational/REPORT.md) | Pure Lean 4.24.0 formalizations (`computational/lean/`), settled `AFFQ`/`sq(n)` SAT manifests (`computational/sat/`), and operator/support diagnostics (`computational/experiments/`) |
+
+### Verification scripts
+
+- Analytic sanity suites (pure Python 3 stdlib): `python3 analytic/verify_all.py`, `python3 analytic/verify_coset_power_saving.py`, `python3 analytic/verify_monomial_degree_d.py`
+- Computational & Lean 4 verification suite: `python3 computational/verify_all.py` (compiles & axiom-audits all 3 Lean 4.24.0 modules, verifies all witnesses/lifted graphs/4-cycle enumerations, and checks full orbit coverage & manifest SHA-256 records; multi-GB `.lrat`/`.drat`/`.cnf` proof archives are omitted from Git and SHA-256-pinned in the committed `summary.json` manifests).
 
 The bounded-VC result uses the common-support theorem. Its spectral
 calculation is expanded in the polynomial-support note. The oscillatory
@@ -94,10 +114,11 @@ sums. Published inputs and their precise roles are cited in the notes.
 
 ## Status
 
-These are analytic research proofs, not Lean-certified results.
-Historical novelty has not been established, and external review is
-pending. No solution of unrestricted Erdős #810, universal $`o(N^2)`$
-bound, or new record is claimed.
+- **Analytic notes** (root `*.md` and `analytic/*.md`): analytic research proofs (unrefereed, not Lean-certified; numerical sanity scripts check identities and bounds on small primes).
+- **Lean 4 modules** (`computational/lean/*.lean`): kernel-checked in pure Lean 4.24.0 with zero `sorry`, zero `native_decide`, and standard axioms only (`propext`, `Classical.choice`, `Quot.sound`), formalizing the restricted affine, torus, cyclic-orbit, and diamond-recoloring results.
+- **SAT/LRAT/DRAT settlements** (`computational/sat/`): machine-checked (`cake_lpr` / `drat-trim`) finite bounds for restricted affine ($\beta\equiv0$, $\beta(a)=a^3$) and torus square-free models; external multi-GB proof archives are SHA-256-pinned in `summary.json` manifests and omitted from Git.
+
+Historical novelty has not been established (including external/OEIS priority for $\mathrm{sq}(n)$), and external review is pending. No solution of unrestricted Erdős #810, universal $`o(N^2)`$ bound, or new unrestricted record is claimed.
 
 The remaining obstacle is controlling arbitrary actual support sets.
 A bound for each nonzero Fourier slice does not by itself justify

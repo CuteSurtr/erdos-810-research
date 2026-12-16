@@ -1,0 +1,152 @@
+{
+  "n": 9,
+  "target": 46,
+  "min_row0_weight": 6,
+  "proof_mode": "lrat",
+  "total_cubes": 7,
+  "wall_secs": 1.392,
+  "sat_count": 0,
+  "unsat_verified_count": 7,
+  "results": [
+    {
+      "cid": 0,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cnf_sha256": "a6c5df2aa37eec3335d96b682c025ca494b7bd2316e5c6dda07c5b66dcb94712",
+      "res": "UNSAT",
+      "solve_secs": 0.623,
+      "check_secs": 0.304,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 7427564,
+      "proof_sha256": "e425dd32f55ed1d9a2bfbd97a010d48c600c705b4e3d7a28c443d1bb927d8f02"
+    },
+    {
+      "cid": 1,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "cnf_sha256": "a01464ac1fdca1ffbbd2afc2d3b0ea9cbd37a7d236596b45886413d9983ea1a7",
+      "res": "UNSAT",
+      "solve_secs": 0.908,
+      "check_secs": 0.467,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 11808861,
+      "proof_sha256": "230a191409e936af71eb36471acabad7f67f5e4d9fba2805b3071877e25e613e"
+    },
+    {
+      "cid": 2,
+      "row0": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "cnf_sha256": "7b9b2d9bdc425f1c3405ccb08ba3ad9d2b952cf629f545b2d5ab623d6590045a",
+      "res": "UNSAT",
+      "solve_secs": 0.168,
+      "check_secs": 0.096,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 2098717,
+      "proof_sha256": "1f80043033aee56f7db54eaf2b566b2bb8cc22f8f5a3264d1905d998bb391a43"
+    },
+    {
+      "cid": 3,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cnf_sha256": "30a4bf790aa57b769b5d2193baeca914fe9992b7541b0fbb0423e150836102c0",
+      "res": "UNSAT",
+      "solve_secs": 0.154,
+      "check_secs": 0.109,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1196933,
+      "proof_sha256": "77790358748d5f98f5beed33b030af0b6e0f8d51db9f91b4623ee635953909d5"
+    },
+    {
+      "cid": 4,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "cnf_sha256": "4f1b2fffc56092506f095bdda2834a2ea57d0a34edeb64ea7c8448d6d37dc901",
+      "res": "UNSAT",
+      "solve_secs": 0.133,
+      "check_secs": 0.055,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 1375938,
+      "proof_sha256": "e402ac280edccab0082103658a0503cf1e3f1f4c798ebc108926b910974a166c"
+    },
+    {
+      "cid": 5,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cnf_sha256": "2cd6e452c1ad584de9cd04872e06f8cd7a29ceacf6ee1f0fdd87453541b8b486",
+      "res": "UNSAT",
+      "solve_secs": 0.042,
+      "check_secs": 0.019,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 352759,
+      "proof_sha256": "6c6d54ef1d8feb0dcd4c58b95b027902032ec42c969c4356181f5e88cfa645d4"
+    },
+    {
+      "cid": 6,
+      "row0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cnf_sha256": "3e06dfe9c4665182b4918b961bce718eef0f77e7a9748b6bac5cb967ada3fef6",
+      "res": "UNSAT",
+      "solve_secs": 0.007,
+      "check_secs": 0.007,
+      "verified": true,
+      "checker": "cake_lpr",
+      "proof_bytes": 83773,
+      "proof_sha256": "3e3cf327edc19fd24c9f692cd872818799ea8f2fc0dcd835c9614cf036dcd600"
+    }
+  ]
+}
