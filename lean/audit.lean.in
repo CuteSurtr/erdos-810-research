@@ -1,0 +1,18 @@
+
+-- Fails unless every constant of every listed module uses only the three standard axioms.
+run_cmd do
+  let env ← getEnv
+  let allowed := [``propext, ``Classical.choice, ``Quot.sound]
+  let mut total := 0
+  let mut used : Array Name := #[]
+  for name in auditModules do
+    let some idx := env.getModuleIdx? name | throwError "unloaded module {name}"
+    let constants := env.header.moduleData[idx]!.constNames
+    if constants.isEmpty then throwError "empty constant table for {name}"
+    for decl in constants do
+      if let some (.axiomInfo _) := env.find? decl then throwError "{name}: declares axiom {decl}"
+      for ax in ← Lean.collectAxioms decl do
+        unless allowed.contains ax do throwError "{name}, {decl}: unexpected axiom {ax}"
+        unless used.contains ax do used := used.push ax
+    total := total + constants.size
+  logInfo m!"PASS {total} constants in {auditModules.length} modules; axioms used: {used}"
