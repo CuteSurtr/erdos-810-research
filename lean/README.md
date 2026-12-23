@@ -25,8 +25,10 @@ The bounds `7/32` (`F3Used`) and `1/√24` (`F6ThmB`) are weaker steps on the wa
 
 ## Build and audit
 
-You need Lean 4.33.1 (`lean` and `leanchecker` on the path) and a built checkout of
-[erdos-810-lean](https://github.com/CuteSurtr/erdos-810-lean) at commit `534bc36`, which supplies the definitions and Mathlib.
+A full build needs the `erdos-810-lean` package, which supplies the definitions and Mathlib. **That package is not public yet, so the
+files here can be read, but the full build cannot be run without it.**
+
+With a built checkout of that package at commit `534bc36`, and Lean 4.33.1 (`lean` and `leanchecker`) on the path, run:
 
 ```
 ERDOS810_LEAN=/path/to/erdos-810-lean ./build.sh /path/to/empty/output/directory
