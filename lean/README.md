@@ -1,6 +1,10 @@
 # Lean 4.33.1 proofs for Erdős problem #810
 
-**Partial results only. Not refereed. Novelty not yet confirmed.**
+**Partial results only. Not refereed.** To our knowledge, this repository contains the first public proof that the (7,4) density is at most
+1/18, for all triple systems (commit 657e01a3, 20 November 2026). The previous best bound we know of was 2/27, by Gishboliner and Solymosi,
+for linear triple systems (arXiv:2606.25931). The 1/18 bound also appears in a later preprint by Wu and Peng (Zenodo, December 2026,
+doi:10.5281/zenodo.25067086). The stability rates O(δ) and O(√δ) near 1/18 are also new to our knowledge (commit 2a536269; proved on paper,
+not part of these Lean files). For all other results, including the 1/5 bound, novelty has not been confirmed.
 
 Problem #810 is **open**, and nothing here settles it. These files prove upper bounds for the problem and for restricted versions of it.
 
@@ -20,8 +24,7 @@ colours. Every bound below holds for all `n ≥ n₀(ε)`, where `n₀(ε)` is n
 
 The bounds `7/32` (`F3Used`) and `1/√24` (`F6ThmB`) are weaker steps on the way to `1/5`.
 
-**Novelty has not been established.** The literature check is not finished. The 1/18 bound also appears in a preprint by Peiwei Wu and Qian Peng
-(Zenodo, 11 December 2026, doi:10.5281/zenodo.25067086).
+The literature check is not finished.
 
 ## Build and audit
 
