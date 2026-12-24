@@ -15,8 +15,12 @@ I also checked whether small values or the cyclic constructions have appeared be
 - On C4, §6 gives a construction through triple systems: χ_S(n, c·g(n;7,4), C4) ≤ n.
   They note that it is not known whether g(n;7,4) = o(n²). Even if it were, "it is
   conceivable (but unlikely)" that χ_S(n, εn², C4) ≤ n for small ε.
-- In §8 (open questions) they call C4 "one of the most vexing questions". In the two densest
-  ranges of their Table 1, χ_S(n, e, C4) is known only to within a factor of about n.
+- In §8 (open questions, p. 277) they call "the true behavior of C5", not C4, "one of the most
+  vexing questions". In the last two ranges of their Table 1, χ_S(n, e, C5) is known only to
+  within "a trifle better than a factor of n". C4 is not in Table 1. (Corrected 2026-12-25 against
+  the page scan; this note and main.tex previously said C4.)
+- The §8 question that covers C4 is on p. 278: for connected bipartite L that is not a star, does
+  χ_S(n, εn², L)/n → ∞?
 - For P4, Theorem 6.3 shows χ_S(n, c·n·r3(n), P4) ≤ n via Ruzsa–Szemerédi, and
   χ_S(n, εn², P4) > cn for every c once n is large (that is, /n → ∞; checked against the text of (6.4)).
 - The closing note links the topic to Berkowitz's question about S ⊂ GF(2)^{3n} with
